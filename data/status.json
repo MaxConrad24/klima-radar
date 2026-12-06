@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-06T17:24:29.394984+00:00",
+ "updated": "2026-12-06T17:31:22.282584+00:00",
  "sources": [
-  {
-   "name": "DW – Umwelt",
-   "url": "https://rss.dw.com/xml/rss-de-umwelt",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "ParseError: syntax error: line 1, column 0"
-  },
   {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
@@ -18,44 +10,12 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "ReliefWeb – Disasters",
-   "url": "https://reliefweb.int/disasters/rss.xml",
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "ParseError: no element found: line 1, column 0"
-  },
-  {
-   "name": "Rosa-Luxemburg-Stiftung",
-   "url": "https://www.rosalux.de/rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "name": "YouTube – Planet Wissen / ARD alpha",
-   "url": "https://www.youtube.com/@ardalpha",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "YouTube-Kanal-ID nicht gefunden"
-  },
-  {
-   "name": "YouTube – maiLab / MaiThink X",
-   "url": "https://www.youtube.com/@maiLab",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "YouTube-Kanal-ID nicht gefunden"
-  },
-  {
-   "name": "Zeit – Umwelt",
-   "url": "https://newsfeed.zeit.de/wissen/umwelt/index",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
    "name": "BBC – Science & Environment",
@@ -76,7 +36,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "Climate Home News",
@@ -118,7 +78,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 66,
-   "kept": 3
+   "kept": 9
   },
   {
    "name": "Grist",
@@ -181,21 +141,14 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 2
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": true,
-   "items": 8,
-   "kept": 2
+   "kept": 8
   },
   {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 7
+   "kept": 15
   },
   {
    "name": "New York Times – Climate",
@@ -209,7 +162,7 @@
    "url": "https://www.realclimate.org/index.php/feed/",
    "ok": true,
    "items": 10,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Science",
@@ -223,7 +176,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "ok": true,
    "items": 80,
-   "kept": 4
+   "kept": 6
   },
   {
    "name": "ScienceDaily – Climate",
@@ -258,7 +211,7 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 2
+   "kept": 10
   },
   {
    "name": "The Guardian – Climate crisis",
@@ -272,7 +225,7 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 3
+   "kept": 7
   },
   {
    "name": "Yale Climate Connections",
@@ -293,7 +246,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCu5wtZ5uOWZp_roz7wHPfg",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "YouTube – Climate Town",
@@ -307,21 +260,21 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb72Gn5LXaLEcsOuPKGfQOg",
    "ok": true,
    "items": 15,
-   "kept": 2
+   "kept": 9
   },
   {
    "name": "YouTube – Just Have a Think",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 2
   },
   {
    "name": "YouTube – Our Changing Climate",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "YouTube – Quarks",
@@ -342,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 2
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",

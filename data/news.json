@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T17:24:29.394984+00:00",
- "count": 126,
+ "updated": "2026-12-06T17:31:22.282584+00:00",
+ "count": 176,
  "items": [
   {
    "id": "https://taz.de/Streit-ueber-die-Meinungsfreiheit/!6236425",
@@ -1914,6 +1914,762 @@
    "image": "https://truthout.org/app/uploads/2026/12/GettyImages-1229023226-1200x900.jpg",
    "published": "2026-12-02T17:37:44+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/77pDKUWsORw",
+   "title": "A law to plant trees",
+   "url": "https://www.youtube.com/shorts/77pDKUWsORw",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "A citizens' initiative made Berlin pass a law to plant hundreds of thousands of trees in the city. #DWEnvironment #Berlin #Trees #CityPlanning #Urban #ClimateResilience #PlanetA",
+   "image": "https://i4.ytimg.com/vi/77pDKUWsORw/hqdefault.jpg",
+   "published": "2026-12-02T16:00:12+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/-kvc3J4ZuYY",
+   "title": "We joined Truth Social to talk about climate change...",
+   "url": "https://www.youtube.com/shorts/-kvc3J4ZuYY",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "This is the story of how we got banned from Truth Social. All we wanted to do was spread the word about climate change... Watch the full video!",
+   "image": "https://i2.ytimg.com/vi/-kvc3J4ZuYY/hqdefault.jpg",
+   "published": "2026-12-02T15:00:34+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei2684?af=R",
+   "title": "CO2-mediated synthesis of defective MgZn-ZrO2 aerogel for efficient LPG production from CO2 hydrogenation",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei2684?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+   "image": null,
+   "published": "2026-12-02T08:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej1024?af=R",
+   "title": "Top predator contributes synergies of biodiversity and ecosystem service but depends on efficient governance",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej1024?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+   "image": null,
+   "published": "2026-12-02T08:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127813?af=R",
+   "title": "How Astronomical Cycles can Exacerbate El Niño Impacts",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127813?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-12-02T07:55:06-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123869?af=R",
+   "title": "Extreme Wildfire‐Related CO Anomalies in Southeast Australia Linked to Indian Ocean Dipole Variability",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123869?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-12-02T07:44:11-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126356?af=R",
+   "title": "Strong Ku‐band Altimetric Backscatter From Above the Waterline After Flooding on Antarctic Sea Ice",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126356?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-12-02T07:15:15-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/02/end-game",
+   "title": "End game",
+   "url": "https://theecologist.org/2026/dec/02/end-game",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "End game Channel News brendan 2nd December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-02T07:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02838-z",
+   "title": "Global vulnerability of Indigenous children",
+   "url": "https://www.nature.com/articles/s41558-026-02838-z",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03931-1",
+   "title": "Cracked: researchers solve the paradox of eggshells’ strength",
+   "url": "https://www.nature.com/articles/d41586-026-03931-1",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03685-w",
+   "title": "Microbes remain stable in a changing Arctic",
+   "url": "https://www.nature.com/articles/d41586-026-03685-w",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-w Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04181-9",
+   "title": "Runoff biases affect confidence in CMIP6 projections of the Colorado River flow",
+   "url": "https://www.nature.com/articles/s43247-026-04181-9",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03917-z",
+   "title": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+   "url": "https://www.nature.com/articles/d41586-026-03917-z",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03917-z The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving seabirds and sea lions starving.",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-79497-3",
+   "title": "Two-layered deep-ocean carbon storage and Pacific–Atlantic redistribution drive glacial CO₂ drawdowns",
+   "url": "https://www.nature.com/articles/s41467-026-79497-3",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03868-5",
+   "title": "How centuries of peatland drainage have heated Earth",
+   "url": "https://www.nature.com/articles/d41586-026-03868-5",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic global warming. This induced warming …",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11359-w",
+   "title": "Stable microbial states in an unstable Arctic landscape",
+   "url": "https://www.nature.com/articles/s41586-026-11359-w",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11359-w Seven years of multi-omics analysis across thawing permafrost peatland habitats revealed strong microbiome stability under warming, maintained by dispersal and functional redundancy, highlighting habitat transitions as key future research …",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/X-i_9FMvgFQ",
+   "title": "Penguin poop science to the rescue!",
+   "url": "https://www.youtube.com/shorts/X-i_9FMvgFQ",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "To support the WWF, check out my Jingle Jam fundraiser: https://tiltify.com/@drsimonclark/drsimonclark-jingle-jam-2026",
+   "image": "https://i1.ytimg.com/vi/X-i_9FMvgFQ/hqdefault.jpg",
+   "published": "2026-12-01T22:22:15+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/U_3DisJAtrc",
+   "title": "Can moss make cities cooler?",
+   "url": "https://www.youtube.com/shorts/U_3DisJAtrc",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "The answer to healthier cities might be growing under our feet. Scientists are experimenting with moss to help cool buildings and trap air pollutants. #DWEnvironment #Moss #GreenTechnology #AirPollution #UrbanCooling #SustainableCities",
+   "image": "https://i2.ytimg.com/vi/U_3DisJAtrc/hqdefault.jpg",
+   "published": "2026-12-01T16:01:15+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+   "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate… The post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-12-01T13:12:09+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.realclimate.org/index.php/archives/2026/12/unforced-variations-dec-2026",
+   "title": "Unforced Variations: Dec 2026",
+   "url": "https://www.realclimate.org/index.php/archives/2026/12/unforced-variations-dec-2026/?utm_source=rss&utm_medium=rss&utm_campaign=unforced-variations-dec-2026",
+   "source": "RealClimate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "This month’s open thread for climate topics. The surface temperature horse race is hotting up (as they say) – will 2026 edge out 2024 as the warmest year? AGU is almost upon us and so expect a lot of new results to be publicized. But it’s also the holiday season, so take some extra care […] The post Unforced …",
+   "image": null,
+   "published": "2026-12-01T11:00:55+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/01/bred-suffer",
+   "title": "Bred to suffer",
+   "url": "https://theecologist.org/2026/dec/01/bred-suffer",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Bred to suffer Channel Comment brendan 1st December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-01T07:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03909-z",
+   "title": "Protected areas must take future ecosystem change into account",
+   "url": "https://www.nature.com/articles/d41586-026-03909-z",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02817-4",
+   "title": "Warming erodes predictability belowground",
+   "url": "https://www.nature.com/articles/s41558-026-02817-4",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03726-4",
+   "title": "Warning: this product contains fluorocarbons",
+   "url": "https://www.nature.com/articles/d41586-026-03726-4",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4 The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive.",
+   "image": null,
+   "published": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/data-centers-are-set-to-undo-15-years-of-us-climate-progress-report",
+   "title": "Data Centers Are Set to Undo 15 Years of US Climate Progress — Report",
+   "url": "https://truthout.org/articles/data-centers-are-set-to-undo-15-years-of-us-climate-progress-report/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "The Sierra Club recommends that data center construction be slowed, with renewable energy made the new standard.",
+   "image": "https://truthout.org/app/uploads/2026/12/2026-1130-data-centers-1200x900.jpg",
+   "published": "2026-11-30T19:48:35+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127620?af=R",
+   "title": "Indispensable Role of Barents‐Kara Seas Atmospheric Processes in 2022 Record‐Breaking Yangtze River Heatwave",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127620?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-11-30T18:56:14-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+   "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-11-30T16:53:56+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/30/children-face-hunger-amid-climate-chaos",
+   "title": "Children face hunger amid climate chaos",
+   "url": "https://theecologist.org/2026/nov/30/children-face-hunger-amid-climate-chaos",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Children face hunger amid climate chaos Channel News brendan 30th November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-30T07:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124083?af=R",
+   "title": "Mid‐Latitude Wave Activity Shapes Six Distinct Heat Wave Regimes Across the Contiguous United States",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124083?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-11-29T18:56:11-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126118?af=R",
+   "title": "Improving Global Sea Level Prediction With Hard Physical Constraints in Neural Networks",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126118?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+   "image": null,
+   "published": "2026-11-29T18:46:04-08:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=hy_M_jNGFDM",
+   "title": "The IEA's new energy outlook reveals a terrifying contradiction!",
+   "url": "https://www.youtube.com/watch?v=hy_M_jNGFDM",
+   "source": "YouTube – Just Have a Think",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "The IEA’s latest World Energy Outlook reveals an extraordinary contradiction. The economics of clean energy have never been more compelling, electrification is accelerating, and emerging technologies are increasingly threatening the dominance of fossil fuels. Yet, against the backdrop of a failed COP31 and the IPCC’s …",
+   "image": "https://i1.ytimg.com/vi/hy_M_jNGFDM/hqdefault.jpg",
+   "published": "2026-11-29T18:00:39+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/Rg64TOmNZdo",
+   "title": "Why cities are uncovering their buried rivers",
+   "url": "https://www.youtube.com/shorts/Rg64TOmNZdo",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video",
+    "extremwetter"
+   ],
+   "summary": "For decades, cities have buried rivers to make room for roads and buildings, and to get rid of pollution. Now, places worldwide are uncovering them. #DWEnvironment #Daylighting #Floods #Rivers #RiverRestoration #Naturebasedsolutions",
+   "image": "https://i3.ytimg.com/vi/Rg64TOmNZdo/hqdefault.jpg",
+   "published": "2026-11-29T14:00:17+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/record-breaking-week-for-global-temperatures-is-exacerbating-historic-el-nino",
+   "title": "Record-Breaking Week for Global Temperatures Is Exacerbating Historic El Niño",
+   "url": "https://truthout.org/articles/record-breaking-week-for-global-temperatures-is-exacerbating-historic-el-nino/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "For the first time on record, temperatures have exceeded and remained 2°C above preindustrial levels for a full week.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2306280990-1200x900.jpg",
+   "published": "2026-11-28T17:44:04+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/jOpVqlJYPA0",
+   "title": "Can high-speed rail be both fast and safe?",
+   "url": "https://www.youtube.com/shorts/jOpVqlJYPA0",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "After two high-speed train crashes in Spain this year, people are wary of traveling by train. But don't get off just yet. #Sustainabletransport #Spain #Train #Crash #DWEnvironment",
+   "image": "https://i3.ytimg.com/vi/jOpVqlJYPA0/hqdefault.jpg",
+   "published": "2026-11-28T14:00:26+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/this-supreme-court-case-could-open-the-floodgates-to-anti-trans-lawsuits",
+   "title": "This Supreme Court Case Could Open the Floodgates to Anti-Trans Lawsuits",
+   "url": "https://truthout.org/articles/this-supreme-court-case-could-open-the-floodgates-to-anti-trans-lawsuits/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse",
+    "extremwetter"
+   ],
+   "summary": "The case illustrates just how deeply trans health care and reproductive rights are intertwined.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2303407329-1200x900.jpg",
+   "published": "2026-11-27T16:15:06+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=ZTHAAucIme8",
+   "title": "The one way solar ACTUALLY works on vehicles",
+   "url": "https://www.youtube.com/watch?v=ZTHAAucIme8",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Most attempts to power vehicles with solar energy have failed. But now it looks they have finally found their place: on trucks. #SolarPower #SolarTransport #PlanetA Credits: Reporter: Amanda Coulson-Drasner Camera: Henning Goll Video Editor: Amanda Coulson-Drasner Supervising Editors: Malte Rohwer-Kahlmann, Adam …",
+   "image": "https://i3.ytimg.com/vi/ZTHAAucIme8/hqdefault.jpg",
+   "published": "2026-11-27T13:00:04+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=dJa5zjQtFpI",
+   "title": "I posted about climate on Truth Social for 30 days",
+   "url": "https://www.youtube.com/watch?v=dJa5zjQtFpI",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Help rainforest communities with Cool Earth WITH DONATIONS MATCHED TO EOY: https://donate.coolearth.org/page/YearEndMatch2026?utm_source=Simon%20Clark%20MC%20T&utm_campaign=EOY_2026&utm_medium=social Huge thanks to @hatfilms for voicing the Facebook comments. You can watch this video on Nebula ad-free: …",
+   "image": "https://i1.ytimg.com/vi/dJa5zjQtFpI/hqdefault.jpg",
+   "published": "2026-11-27T11:17:49+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/27/putting-cop-collapse",
+   "title": "Putting the COP into collapse",
+   "url": "https://theecologist.org/2026/nov/27/putting-cop-collapse",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Putting the COP into collapse Channel Comment brendan 27th November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-27T08:47:46+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/genocide-displacement-and-malnutrition-threaten-pregnancies-in-gaza",
+   "title": "Genocide, Displacement and Malnutrition Threaten Pregnancies in Gaza",
+   "url": "https://truthout.org/articles/genocide-displacement-and-malnutrition-threaten-pregnancies-in-gaza/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Doctors in Gaza report rising congenital abnormalities as pregnant women face exposure to bombs and toxic substances.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2296886739-1200x900.jpg",
+   "published": "2026-11-26T20:30:07+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/AoU5U7Cy_ao",
+   "title": "Where did COP31 go so wrong?",
+   "url": "https://www.youtube.com/shorts/AoU5U7Cy_ao",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Where did COP31 go so wrong? The climate talks all but collapsed over the weekend. But why?",
+   "image": "https://i2.ytimg.com/vi/AoU5U7Cy_ao/hqdefault.jpg",
+   "published": "2026-11-26T17:30:29+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/26/bbc-must-curb-suv-love-affair",
+   "title": "BBC must curb SUV love affair",
+   "url": "https://theecologist.org/2026/nov/26/bbc-must-curb-suv-love-affair",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "BBC must curb SUV love affair Channel Comment brendan 26th November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-26T12:16:18+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/QPXfVIG9NZk",
+   "title": "Does your citrus hold onto pesticides?",
+   "url": "https://www.youtube.com/shorts/QPXfVIG9NZk",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "A warning on citrus fruit went viral. Should you be worried about your peel? #Pesticides #FoodSafety #FoodLabels #UK #Lidl #DWEnvironment",
+   "image": "https://i2.ytimg.com/vi/QPXfVIG9NZk/hqdefault.jpg",
+   "published": "2026-11-25T16:00:33+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/25/completely-lacking-teeth",
+   "title": "'Completely lacking in teeth'",
+   "url": "https://theecologist.org/2026/nov/25/completely-lacking-teeth",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "'Completely lacking in teeth' Channel News brendan 25th November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-25T07:57:03+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/-2qIEGowWkQ",
+   "title": "Your guacamole has a biodiversity problem",
+   "url": "https://www.youtube.com/shorts/-2qIEGowWkQ",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "The US loves guacamole. But feeding that demand has led to avocado tree monoculture in Mexico. And that has now led to a major crop loss. #Avocados #Mexico #NAFTA #US #FoodSecurity #Biodiversity #DWEnvironment",
+   "image": "https://i2.ytimg.com/vi/-2qIEGowWkQ/hqdefault.jpg",
+   "published": "2026-11-24T16:00:20+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/_Ccb9BZqMx0",
+   "title": "This year's El Niño is looking scary... watch the long form video on Patreon #elnino #climate",
+   "url": "https://www.youtube.com/shorts/_Ccb9BZqMx0",
+   "source": "YouTube – Our Changing Climate",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Help me make more videos like this by supporting the channel on Patreon: https://www.patreon.com/OurChangingClimate This year's El Niño is looking scary... watch the long form video on Patreon. The video looks at what’s in store for us with this record-breaking El Niño (link in the biooo!!!) #elnino #enso #weather …",
+   "image": "https://i4.ytimg.com/vi/_Ccb9BZqMx0/hqdefault.jpg",
+   "published": "2026-11-24T15:00:01+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/ehaOZz2bsew",
+   "title": "Should Frodo Baggins get life insurance?",
+   "url": "https://www.youtube.com/shorts/ehaOZz2bsew",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "How much would it cost Frodo Baggins to get life insurance for his journey through Middle Earth? Would it be worth it? Let's do the maths... Check out the book: https://linktr.ee/HowManyPikachus",
+   "image": "https://i2.ytimg.com/vi/ehaOZz2bsew/hqdefault.jpg",
+   "published": "2026-11-24T12:00:13+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/24/nature-quango-facing-extinction",
+   "title": "Nature quango facing extinction",
+   "url": "https://theecologist.org/2026/nov/24/nature-quango-facing-extinction",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Nature quango facing extinction Channel News brendan 24th November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-24T07:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=iqPg_JJqz68",
+   "title": "COP31 Talks Were A Climate Catastrophe",
+   "url": "https://www.youtube.com/watch?v=iqPg_JJqz68",
+   "source": "YouTube – Climate Adam",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "The COP31 climate negotiations have just drawn to a close in Turkey. And the headline is... that these were the worst talks in many years, failing to reach a cover decision. Despite supposedly tackling climate change, the talks were held up by a fear of naming the culprit - fossil fuels. So what does it mean for our …",
+   "image": "https://i2.ytimg.com/vi/iqPg_JJqz68/hqdefault.jpg",
+   "published": "2026-11-23T18:24:53+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/nov/23/brazils-colonial-hangover",
+   "title": "Brazil’s colonial hangover",
+   "url": "https://theecologist.org/2026/nov/23/brazils-colonial-hangover",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Brazil’s colonial hangover Channel Comment brendan 23rd November 2026 Teaser Media",
+   "image": null,
+   "published": "2026-11-23T07:00:00+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=6gzNQZU2ulQ",
+   "title": "Nature's Surprising Answer to Uranium Contamination.",
+   "url": "https://www.youtube.com/watch?v=6gzNQZU2ulQ",
+   "source": "YouTube – Just Have a Think",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Uranium mining has left a legacy of contaminated groundwater that can take decades to clean up. But new research published in Nature Communications suggests that naturally occurring bacteria could offer a surprising solution. By changing the chemical form of dissolved uranium, these microorganisms helped remove around …",
+   "image": "https://i3.ytimg.com/vi/6gzNQZU2ulQ/hqdefault.jpg",
+   "published": "2026-11-22T18:00:09+00:00",
+   "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]
 }
