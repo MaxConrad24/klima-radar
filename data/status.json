@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:31:22.282584+00:00",
+ "updated": "2026-12-06T23:25:00.092783+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -8,14 +8,6 @@
    "items": 0,
    "kept": 0,
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
    "name": "BBC – Science & Environment",
@@ -144,6 +136,13 @@
    "kept": 8
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 8
+  },
+  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -154,8 +153,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 39,
-   "kept": 14
+   "items": 38,
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -316,7 +315,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 7
+   "kept": 8
   }
  ]
 }

@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-06T17:31:22.282584+00:00",
- "count": 176,
+ "updated": "2026-12-06T23:25:00.092783+00:00",
+ "count": 179,
  "items": [
+  {
+   "id": "https://taz.de/Klimaphysikerin-ueber-planetare-Grenzen/!6216295",
+   "title": "Klimaphysikerin über planetare Grenzen: „Zum ersten Mal sind wir eine geologische Kraft“",
+   "url": "https://taz.de/Klimaphysikerin-ueber-planetare-Grenzen/!6216295/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Der Planetare Gesundheitscheck misst den Zustand der Erde. Die Diagnose: verheerend. Mitautorin Levke Caesar erklärt, was jetzt noch möglich ist. mehr...",
+   "image": "https://taz.de/picture/8762563/948/42190878.jpeg",
+   "published": "2026-12-06T20:06:00+01:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=1-SiY5tl5rs",
+   "title": "My EV home charging nightmare is FINALLY over!",
+   "url": "https://www.youtube.com/watch?v=1-SiY5tl5rs",
+   "source": "YouTube – Just Have a Think",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "After two years owning an electric vehicle with no driveway to park it on, I can now FINALLY charge my car at home thanks to a simple but ingenious piece of kit that could unlock the same freedom for literally millions of potential new EV owners, not just in the UK but across Europe and the world. Help support this …",
+   "image": "https://i2.ytimg.com/vi/1-SiY5tl5rs/hqdefault.jpg",
+   "published": "2026-12-06T18:00:01+00:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
+  },
   {
    "id": "https://taz.de/Streit-ueber-die-Meinungsfreiheit/!6236425",
    "title": "Streit über die Meinungsfreiheit: Frankreich weist Klimaaktivist Andreas Malm aus",
@@ -1871,36 +1901,6 @@
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
-   "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
-   "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The findings support earlier E.P.A. claims that the explosion didn’t launch a toxic plume of lead dust downwind over homes and farms, as the Army had initially warned.",
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/CLI-IOWA-BLAST-FALLOUT-01-mljt/CLI-IOWA-BLAST-FALLOUT-01-mljt-mediumSquareAt3X.jpg",
-   "published": "2026-12-02T21:52:35+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-   "title": "E.P.A. Limits States’ Ability to Block Pipelines Using Clean Water Act",
-   "url": "https://www.nytimes.com/2026/12/02/climate/epa-states-clean-water-act.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The final rule would curtail a section of the Clean Water Act that some Democratic governors have used to restrict fossil fuel development.",
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02cli-water-states-jtvw/02cli-water-states-jtvw-mediumSquareAt3X.jpg",
-   "published": "2026-12-02T21:38:17+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
    "id": "https://truthout.org/articles/a-green-new-deal-should-be-back-on-the-table-heres-what-it-could-look-like",
    "title": "A Green New Deal Should Be Back on the Table. Here’s What It Could Look Like.",
    "url": "https://truthout.org/articles/a-green-new-deal-should-be-back-on-the-table-heres-what-it-could-look-like/",
@@ -2158,6 +2158,52 @@
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s41558-026-02840-5",
+   "title": "Warmer oceans and wetter monsoon",
+   "url": "https://www.nature.com/articles/s41558-026-02840-5",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02840-5 Warmer oceans and wetter monsoon",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02839-y",
+   "title": "Carbon technology’s scalable deployment",
+   "url": "https://www.nature.com/articles/s41558-026-02839-y",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02839-y Carbon technology’s scalable deployment",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02837-0",
+   "title": "Plant and microbial contributions to soil carbon",
+   "url": "https://www.nature.com/articles/s41558-026-02837-0",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02837-0 Plant and microbial contributions to soil carbon",
+   "image": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
+  },
+  {
    "id": "https://www.youtube.com/shorts/X-i_9FMvgFQ",
    "title": "Penguin poop science to the rescue!",
    "url": "https://www.youtube.com/shorts/X-i_9FMvgFQ",
@@ -2276,6 +2322,21 @@
    "image": null,
    "published": "2026-12-01T00:00:00+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02813-8",
+   "title": "Warming-amplified soil community dispersion impairs grassland ecosystem functioning",
+   "url": "https://www.nature.com/articles/s41558-026-02813-8",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 01 December 2026; doi:10.1038/s41558-026-02813-8 The authors use 12 years of experimental data to show impacts of altered temperature, precipitation and biomass on grassland soil communities. Warming increased community dispersion of bacteria, fungi, protists and nematodes, …",
+   "image": null,
+   "published": "2026-12-01T00:00:00+00:00",
+   "first_seen": "2026-12-06T23:25:00.092783+00:00"
   },
   {
    "id": "https://truthout.org/articles/data-centers-are-set-to-undo-15-years-of-us-climate-progress-report",
@@ -2654,21 +2715,6 @@
    "summary": "Brazil’s colonial hangover Channel Comment brendan 23rd November 2026 Teaser Media",
    "image": null,
    "published": "2026-11-23T07:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=6gzNQZU2ulQ",
-   "title": "Nature's Surprising Answer to Uranium Contamination.",
-   "url": "https://www.youtube.com/watch?v=6gzNQZU2ulQ",
-   "source": "YouTube – Just Have a Think",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Uranium mining has left a legacy of contaminated groundwater that can take decades to clean up. But new research published in Nature Communications suggests that naturally occurring bacteria could offer a surprising solution. By changing the chemical form of dissolved uranium, these microorganisms helped remove around …",
-   "image": "https://i3.ytimg.com/vi/6gzNQZU2ulQ/hqdefault.jpg",
-   "published": "2026-11-22T18:00:09+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]
