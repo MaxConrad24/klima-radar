@@ -300,7 +300,7 @@
       renderCurated(cur);
       if (news) {
         ALL = news.items || [];
-        $("#feed-meta").textContent = `Automatisch aus ${status ? status.sources.filter((x) => x.ok).length : "vielen"} Quellen gesammelt, letzte vier Tage · Abruf ${rel(news.updated)}`;
+        $("#feed-meta").textContent = `Automatisch aus ${status ? status.sources.filter((x) => x.ok).length : "vielen"} Quellen gesammelt · Abruf ${rel(news.updated)}`;
       }
       renderFeed();
       renderStatus(status);

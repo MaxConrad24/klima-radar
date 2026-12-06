@@ -20,7 +20,8 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-KEEP_DAYS = 4          # so lange bleibt ein Eintrag im Feed
+KEEP_DAYS = 4          # Standard-Haltedauer im Feed (Tage)
+KEEP_BY_CAT = {"news": 4, "extremwetter": 4, "wissenschaft": 7, "analyse": 14, "video": 14}
 MAX_PER_SOURCE = 15    # pro Quelle und Lauf
 MAX_ITEMS = 450
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
@@ -112,9 +113,19 @@ def image_of(el) -> str | None:
     return None
 
 
-def parse_feed(raw: bytes) -> list[dict]:
+def parse_xml(raw: bytes):
     raw = raw.lstrip()
-    root = ET.fromstring(raw)
+    try:
+        return ET.fromstring(raw)
+    except ET.ParseError:
+        # häufiger Fehler in Feeds: unmaskierte & oder Steuerzeichen
+        fixed = re.sub(rb"&(?!#?\w+;)", b"&amp;", raw)
+        fixed = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", fixed)
+        return ET.fromstring(fixed)
+
+
+def parse_feed(raw: bytes) -> list[dict]:
+    root = parse_xml(raw)
     tag = root.tag.lower()
     out = []
     if tag.endswith("feed"):  # Atom
@@ -185,7 +196,7 @@ def process_source(src: dict, cfg: dict) -> tuple[dict, list[dict]]:
     status["ok"] = True
     status["items"] = len(entries)
     kept = []
-    cutoff = NOW - timedelta(days=KEEP_DAYS)
+    cutoff = NOW - timedelta(days=KEEP_BY_CAT.get(src["category"], KEEP_DAYS))
     for e in entries:
         title = clean_text(e.get("title"), 240)
         link = (e.get("link") or "").strip()
@@ -265,11 +276,10 @@ def main() -> int:
             new_today.append(it)
         by_id[it["id"]] = it
 
-    cutoff = NOW - timedelta(days=KEEP_DAYS)
     items = []
     for it in by_id.values():
         ref = parse_date(it.get("published")) or parse_date(it["first_seen"])
-        if ref < cutoff:
+        if ref < NOW - timedelta(days=KEEP_BY_CAT.get(it["category"], KEEP_DAYS)):
             continue
         key = re.sub(r"\W+", "", it["title"].lower())[:80]
         if key in seen_titles:
