@@ -1,0 +1,74 @@
+{
+  "_info": "Quellenliste für den nächtlichen Feed-Abruf. filter=true: nur Einträge mit Klima-Stichworten übernehmen (für allgemeine Feeds). category: wissenschaft | news | extremwetter | analyse | video",
+  "feeds": [
+    {"name": "Nature Climate Change", "url": "https://www.nature.com/nclimate.rss", "lang": "en", "category": "wissenschaft", "filter": false},
+    {"name": "Nature – Climate change", "url": "https://www.nature.com/subjects/climate-change.rss", "lang": "en", "category": "wissenschaft", "filter": false},
+    {"name": "Nature", "url": "https://www.nature.com/nature.rss", "lang": "en", "category": "wissenschaft", "filter": true},
+    {"name": "Science", "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", "lang": "en", "category": "wissenschaft", "filter": true},
+    {"name": "Science Advances", "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv", "lang": "en", "category": "wissenschaft", "filter": true},
+    {"name": "Geophysical Research Letters", "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent", "lang": "en", "category": "wissenschaft", "filter": true},
+    {"name": "ScienceDaily – Climate", "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml", "lang": "en", "category": "wissenschaft", "filter": false},
+    {"name": "RealClimate", "url": "https://www.realclimate.org/index.php/feed/", "lang": "en", "category": "wissenschaft", "filter": false},
+    {"name": "Carbon Brief", "url": "https://www.carbonbrief.org/feed/", "lang": "en", "category": "wissenschaft", "filter": false},
+
+    {"name": "The Guardian – Climate crisis", "url": "https://www.theguardian.com/environment/climate-crisis/rss", "lang": "en", "category": "news", "filter": false},
+    {"name": "Inside Climate News", "url": "https://insideclimatenews.org/feed/", "lang": "en", "category": "news", "filter": false},
+    {"name": "Climate Home News", "url": "https://www.climatechangenews.com/feed/", "lang": "en", "category": "news", "filter": false},
+    {"name": "Yale Climate Connections", "url": "https://yaleclimateconnections.org/feed/", "lang": "en", "category": "news", "filter": false},
+    {"name": "Grist", "url": "https://grist.org/feed/", "lang": "en", "category": "news", "filter": false},
+    {"name": "New York Times – Climate", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml", "lang": "en", "category": "news", "filter": false},
+    {"name": "BBC – Science & Environment", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "category": "news", "filter": true},
+    {"name": "Mongabay", "url": "https://news.mongabay.com/feed/", "lang": "en", "category": "news", "filter": false},
+    {"name": "DeSmog", "url": "https://www.desmog.com/feed/", "lang": "en", "category": "news", "filter": false},
+
+    {"name": "Spiegel – Klimawandel", "url": "https://www.spiegel.de/thema/klimawandel/index.rss", "lang": "de", "category": "news", "filter": false},
+    {"name": "Zeit – Umwelt", "url": "https://newsfeed.zeit.de/wissen/umwelt/index", "lang": "de", "category": "news", "filter": true},
+    {"name": "Süddeutsche – Wissen", "url": "https://rss.sueddeutsche.de/rss/Wissen", "lang": "de", "category": "news", "filter": true},
+    {"name": "tagesschau – Wissen", "url": "https://www.tagesschau.de/wissen/index~rss2.xml", "lang": "de", "category": "news", "filter": true},
+    {"name": "taz – Öko", "url": "https://taz.de/Oeko/!p4610;rss/", "lang": "de", "category": "news", "filter": true},
+    {"name": "Klimareporter°", "url": "https://www.klimareporter.de/?format=feed&type=rss", "lang": "de", "category": "news", "filter": false},
+    {"name": "Deutschlandfunk – Umwelt", "url": "https://www.deutschlandfunk.de/umwelt-und-verbraucher-100.rss", "lang": "de", "category": "news", "filter": true},
+    {"name": "DW – Umwelt", "url": "https://rss.dw.com/xml/rss-de-umwelt", "lang": "de", "category": "news", "filter": false},
+
+    {"name": "NASA Earth Observatory – Natural Hazards", "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss", "lang": "en", "category": "extremwetter", "filter": false},
+    {"name": "ReliefWeb – Disasters", "url": "https://reliefweb.int/disasters/rss.xml", "lang": "en", "category": "extremwetter", "filter": false},
+    {"name": "Copernicus Climate Change Service", "url": "https://climate.copernicus.eu/rss.xml", "lang": "en", "category": "extremwetter", "filter": false},
+    {"name": "Severe Weather Europe", "url": "https://www.severe-weather.eu/feed/", "lang": "en", "category": "extremwetter", "filter": false},
+
+    {"name": "Jacobin", "url": "https://jacobin.com/feed/", "lang": "en", "category": "analyse", "filter": true},
+    {"name": "Monthly Review", "url": "https://monthlyreview.org/feed/", "lang": "en", "category": "analyse", "filter": true},
+    {"name": "Common Dreams", "url": "https://www.commondreams.org/feeds/feed.rss", "lang": "en", "category": "analyse", "filter": true},
+    {"name": "Truthout", "url": "https://truthout.org/feed/", "lang": "en", "category": "analyse", "filter": true},
+    {"name": "Le Monde diplomatique (EN)", "url": "https://mondediplo.com/backend", "lang": "en", "category": "analyse", "filter": true},
+    {"name": "The Ecologist", "url": "https://theecologist.org/whats_new/feed", "lang": "en", "category": "analyse", "filter": false},
+    {"name": "Jacobin (DE)", "url": "https://jacobin.de/rss", "lang": "de", "category": "analyse", "filter": true},
+    {"name": "Blätter für deutsche und internationale Politik", "url": "https://www.blaetter.de/rss.xml", "lang": "de", "category": "analyse", "filter": true},
+    {"name": "Rosa-Luxemburg-Stiftung", "url": "https://www.rosalux.de/rss", "lang": "de", "category": "analyse", "filter": true}
+  ],
+  "youtube": [
+    {"name": "DW Planet A", "handle": "DWPlanetA", "lang": "en", "filter": false},
+    {"name": "Climate Town", "handle": "ClimateTown", "lang": "en", "filter": false},
+    {"name": "Simon Clark", "handle": "SimonClark", "lang": "en", "filter": false},
+    {"name": "Just Have a Think", "handle": "JustHaveaThink", "lang": "en", "filter": false},
+    {"name": "Climate Adam", "handle": "ClimateAdam", "lang": "en", "filter": false},
+    {"name": "Our Changing Climate", "handle": "OurChangingClimate", "lang": "en", "filter": false},
+    {"name": "Second Thought", "handle": "SecondThought", "lang": "en", "filter": true},
+    {"name": "Andrewism", "handle": "Andrewism", "lang": "en", "filter": false},
+    {"name": "Quarks", "handle": "quarks", "lang": "de", "filter": true},
+    {"name": "Terra X Lesch & Co", "handle": "TerraXLeschundCo", "lang": "de", "filter": true},
+    {"name": "maiLab / MaiThink X", "handle": "maiLab", "lang": "de", "filter": true},
+    {"name": "Planet Wissen / ARD alpha", "handle": "ardalpha", "lang": "de", "filter": true}
+  ],
+  "keywords": [
+    "klima", "climat", "erderwärm", "erderhitz", "treibhaus", "co2", "co₂", "kohlendioxid", "emission", "methan", "fossil", "kohle", "erdgas",
+    "hitze", "dürre", "flut", "hochwasser", "überschwemm", "starkregen", "sturm", "orkan", "hurrikan", "taifun", "zyklon", "waldbr", "gletscher", "meeresspiegel", "permafrost", "extremwetter", "unwetter",
+    "energiewende", "erneuerbar", "kohleausstieg", "artensterben", "biodiversität", "ökozid", "degrowth", "postwachstum", "ipcc", "cop3",
+    "climate", "warming", "greenhouse", "carbon", "methane", "fossil fuel", "coal", "oil and gas", "drilling", "pipeline",
+    "heatwave", "heat wave", "drought", "flood", "wildfire", "hurricane", "typhoon", "cyclone", "storm surge", "glacier", "ice sheet", "sea level", "sea-level", "arctic", "antarctic", "permafrost", "el niño", "el nino", "monsoon", "extreme weather",
+    "renewable", "solar", "wind power", "decarboni", "net zero", "net-zero", "biodiversity", "deforestation", "amazon rainforest", "ecocide", "ecosocialis", "ecological", "planetary boundar", "anthropocene", "capitalocene", "just transition", "climate refugee", "displacement"
+  ],
+  "extreme_keywords": [
+    "hitzewelle", "dürre", "flut", "hochwasser", "überschwemm", "starkregen", "sturm", "orkan", "hurrikan", "taifun", "zyklon", "waldbr", "unwetter", "extremwetter", "tornado", "erdrutsch",
+    "heatwave", "heat wave", "drought", "flood", "wildfire", "bushfire", "hurricane", "typhoon", "cyclone", "storm", "tornado", "landslide", "extreme weather", "record heat", "monsoon"
+  ]
+}

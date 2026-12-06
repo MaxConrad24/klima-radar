@@ -1,0 +1,30 @@
+{
+  "_info": "Verbleibendes CO2-Budget und aktuelle Jahresrate. Wird von Hand bzw. von der täglichen Claude-Aufgabe aktualisiert, wenn neue Berichte erscheinen (IGCC jeweils im Juni, Global Carbon Budget jeweils im November).",
+  "remaining_budget": {
+    "from": "2026-01-01",
+    "unit": "Gt CO2",
+    "likelihoods": ["33%", "50%", "67%", "83%"],
+    "targets": {
+      "1.5": {"33%": 210, "50%": 130, "67%": 80, "83%": 30},
+      "1.7": {"33%": 650, "50%": 500, "67%": 390, "83%": 300},
+      "2.0": {"33%": 1310, "50%": 1050, "67%": 860, "83%": 690}
+    },
+    "source": "Forster et al., Indicators of Global Climate Change 2025, Earth System Science Data 18 (2026), veröffentlicht 11.06.2026",
+    "source_url": "https://indicators.climate.copernicus.eu/"
+  },
+  "current_rate": {
+    "year": 2026,
+    "total": 43.3,
+    "fossil": 38.2,
+    "previous_year": 2025,
+    "previous_total": 42.8,
+    "previous_fossil": 38.4,
+    "status": "Projektion",
+    "source": "Global Carbon Budget 2026 (Global Carbon Project), veröffentlicht 10.11.2026",
+    "source_url": "https://globalcarbonbudget.org/"
+  },
+  "warming": {
+    "human_induced_2025": 1.37,
+    "source": "Forster et al., Indicators of Global Climate Change 2025"
+  }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klima-Radar – tägliche Klimanachrichten und CO₂-Budget</title>
+<meta name="description" content="Tagesaktuelle Nachrichten, Studien, Videos und Analysen zu Klimawandel und Extremwetter – mit Emissionen und verbleibendem CO₂-Budget.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23b5361d'/><path d='M6 19c4-6 8 2 12-3s6-1 8-4' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div>
+      <h1 class="brand">Klima<span>·</span>Radar</h1>
+      <div class="dateline" id="dateline">&nbsp;</div>
+    </div>
+    <nav class="nav" aria-label="Bereiche">
+      <a href="#tageslage">Tageslage</a>
+      <a href="#meldungen">Alle Meldungen</a>
+      <a href="#daten">Emissionen &amp; Budget</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-label="Kennzahlen">
+  <div class="wrap">
+    <div class="tick"><div class="k">CO₂-Budget 1,5 °C (50 %)</div><div class="v" id="t-budget">–</div><div class="s">Gt CO₂ verbleibend, live geschätzt</div></div>
+    <div class="tick"><div class="k">Ausstoß gerade</div><div class="v" id="t-rate">–</div><div class="s">Tonnen CO₂ pro Sekunde, weltweit</div></div>
+    <div class="tick"><div class="k">Emissionen <span id="t-year">2026</span></div><div class="v" id="t-annual">–</div><div class="s" id="t-annual-s">Gt CO₂ (Projektion)</div></div>
+    <div class="tick"><div class="k">Menschengemachte Erwärmung</div><div class="v" id="t-warm">–</div><div class="s" id="t-warm-s">gegenüber 1850–1900</div></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="tageslage" aria-labelledby="h-tageslage">
+    <h2 id="h-tageslage">Tageslage</h2>
+    <p class="section-sub" id="curated-meta">Von Claude ausgewählt und zusammengefasst</p>
+    <div class="briefing">
+      <div class="lede" id="lede"><p class="empty">Die heutige Auswahl wird noch erstellt.</p></div>
+      <div class="picks" id="picks"></div>
+    </div>
+  </section>
+
+  <section id="meldungen" aria-labelledby="h-meldungen">
+    <h2 id="h-meldungen">Alle Meldungen</h2>
+    <p class="section-sub" id="feed-meta">Automatisch aus RSS-Feeds gesammelt, letzte vier Tage</p>
+    <div class="filters">
+      <div class="seg" role="group" aria-label="Kategorie" id="f-cat">
+        <button aria-pressed="true" data-v="alle">Alle</button>
+        <button aria-pressed="false" data-v="wissenschaft">Wissenschaft</button>
+        <button aria-pressed="false" data-v="news">Nachrichten</button>
+        <button aria-pressed="false" data-v="extremwetter">Extremwetter</button>
+        <button aria-pressed="false" data-v="analyse">Analyse &amp; Kritik</button>
+        <button aria-pressed="false" data-v="video">Videos</button>
+      </div>
+      <div class="seg" role="group" aria-label="Sprache" id="f-lang">
+        <button aria-pressed="true" data-v="alle">DE + EN</button>
+        <button aria-pressed="false" data-v="de">DE</button>
+        <button aria-pressed="false" data-v="en">EN</button>
+      </div>
+      <input class="search" id="f-q" type="search" placeholder="Suchen, z. B. Hitzewelle, Amazonas, COP" aria-label="Meldungen durchsuchen">
+      <span class="count" id="f-count"></span>
+    </div>
+    <div class="feed" id="feed"></div>
+    <button class="more" id="more" hidden>Mehr anzeigen</button>
+  </section>
+
+  <section id="daten" aria-labelledby="h-daten">
+    <h2 id="h-daten">Emissionen &amp; CO₂-Budget</h2>
+    <p class="section-sub">Wie viel CO₂ die Welt ausstößt – und wie viel noch bleibt, um eine bestimmte Erwärmung nicht zu überschreiten</p>
+
+    <div class="budget-head">
+      <div>
+        <div class="hero-label" id="hero-label">Verbleibendes Budget für 1,5 °C (50 % Wahrscheinlichkeit)</div>
+        <div class="hero-num" id="hero-num">–<small> Gt CO₂</small></div>
+        <div class="hero-sub" id="hero-sub"></div>
+      </div>
+      <div class="controls">
+        <label>Erwärmungsgrenze</label>
+        <div class="seg" role="group" aria-label="Erwärmungsgrenze" id="c-target">
+          <button aria-pressed="true" data-v="1.5">1,5 °C</button>
+          <button aria-pressed="false" data-v="1.7">1,7 °C</button>
+          <button aria-pressed="false" data-v="2.0">2,0 °C</button>
+        </div>
+        <label>Wahrscheinlichkeit, die Grenze einzuhalten</label>
+        <div class="seg" role="group" aria-label="Wahrscheinlichkeit" id="c-like">
+          <button aria-pressed="false" data-v="33%">33 %</button>
+          <button aria-pressed="true" data-v="50%">50 %</button>
+          <button aria-pressed="false" data-v="67%">67 %</button>
+          <button aria-pressed="false" data-v="83%">83 %</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="charts">
+      <div class="card">
+        <h3>Jährliche CO₂-Emissionen</h3>
+        <p class="sub">Gt CO₂ pro Jahr, weltweit</p>
+        <div class="legend" id="lg-annual"></div>
+        <div class="chart-box"><canvas id="ch-annual" role="img" aria-label="Liniendiagramm der jährlichen globalen CO₂-Emissionen seit 1850"></canvas></div>
+        <details class="table"><summary>Als Tabelle</summary><div class="tablescroll" id="tb-annual"></div></details>
+      </div>
+      <div class="card">
+        <h3>Kumulierte Emissionen und Budgetgrenze</h3>
+        <p class="sub">Gt CO₂ seit 1850 – gestrichelt: Fortschreibung bei heutigem Ausstoß</p>
+        <div class="legend" id="lg-cum"></div>
+        <div class="chart-box"><canvas id="ch-cum" role="img" aria-label="Kumulierte CO₂-Emissionen seit 1850 mit der Grenze des CO₂-Budgets"></canvas></div>
+        <details class="table"><summary>Als Tabelle</summary><div class="tablescroll" id="tb-cum"></div></details>
+      </div>
+    </div>
+    <p class="srcnote" id="srcnote"></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Klima-Radar aktualisiert sich jede Nacht automatisch aus RSS-Feeds; die Tageslage wählt Claude jeden Morgen aus. Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Medien.</p>
+    <details id="status"><summary>Quellenstatus</summary><div id="status-body"></div></details>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
