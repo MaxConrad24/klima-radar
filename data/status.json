@@ -1,0 +1,369 @@
+{
+ "updated": "2026-12-06T17:24:29.394984+00:00",
+ "sources": [
+  {
+   "name": "DW – Umwelt",
+   "url": "https://rss.dw.com/xml/rss-de-umwelt",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "ParseError: syntax error: line 1, column 0"
+  },
+  {
+   "name": "NASA Earth Observatory – Natural Hazards",
+   "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "ParseError: not well-formed (invalid token): line 8, column 45"
+  },
+  {
+   "name": "ReliefWeb – Disasters",
+   "url": "https://reliefweb.int/disasters/rss.xml",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "ParseError: no element found: line 1, column 0"
+  },
+  {
+   "name": "Rosa-Luxemburg-Stiftung",
+   "url": "https://www.rosalux.de/rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "YouTube – Planet Wissen / ARD alpha",
+   "url": "https://www.youtube.com/@ardalpha",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "YouTube-Kanal-ID nicht gefunden"
+  },
+  {
+   "name": "YouTube – maiLab / MaiThink X",
+   "url": "https://www.youtube.com/@maiLab",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "YouTube-Kanal-ID nicht gefunden"
+  },
+  {
+   "name": "Zeit – Umwelt",
+   "url": "https://newsfeed.zeit.de/wissen/umwelt/index",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "BBC – Science & Environment",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+   "ok": true,
+   "items": 42,
+   "kept": 10
+  },
+  {
+   "name": "Blätter für deutsche und internationale Politik",
+   "url": "https://www.blaetter.de/rss.xml",
+   "ok": true,
+   "items": 50,
+   "kept": 0
+  },
+  {
+   "name": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/feed/",
+   "ok": true,
+   "items": 12,
+   "kept": 1
+  },
+  {
+   "name": "Climate Home News",
+   "url": "https://www.climatechangenews.com/feed/",
+   "ok": true,
+   "items": 40,
+   "kept": 4
+  },
+  {
+   "name": "Common Dreams",
+   "url": "https://www.commondreams.org/feeds/feed.rss",
+   "ok": true,
+   "items": 30,
+   "kept": 0
+  },
+  {
+   "name": "Copernicus Climate Change Service",
+   "url": "https://climate.copernicus.eu/rss.xml",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "name": "DeSmog",
+   "url": "https://www.desmog.com/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "name": "Deutschlandfunk – Umwelt",
+   "url": "https://www.deutschlandfunk.de/umwelt-und-verbraucher-100.rss",
+   "ok": true,
+   "items": 280,
+   "kept": 0
+  },
+  {
+   "name": "Geophysical Research Letters",
+   "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
+   "ok": true,
+   "items": 66,
+   "kept": 3
+  },
+  {
+   "name": "Grist",
+   "url": "https://grist.org/feed/",
+   "ok": true,
+   "items": 20,
+   "kept": 6
+  },
+  {
+   "name": "Inside Climate News",
+   "url": "https://insideclimatenews.org/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 10
+  },
+  {
+   "name": "Jacobin",
+   "url": "https://jacobin.com/feed/",
+   "ok": true,
+   "items": 20,
+   "kept": 0
+  },
+  {
+   "name": "Jacobin (DE)",
+   "url": "https://jacobin.de/rss",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "Klimareporter°",
+   "url": "https://www.klimareporter.de/?format=feed&type=rss",
+   "ok": true,
+   "items": 11,
+   "kept": 8
+  },
+  {
+   "name": "Le Monde diplomatique (EN)",
+   "url": "https://mondediplo.com/backend",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "name": "Mongabay",
+   "url": "https://news.mongabay.com/feed/",
+   "ok": true,
+   "items": 32,
+   "kept": 15
+  },
+  {
+   "name": "Monthly Review",
+   "url": "https://monthlyreview.org/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
+   "ok": true,
+   "items": 75,
+   "kept": 2
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 2
+  },
+  {
+   "name": "Nature – Climate change",
+   "url": "https://www.nature.com/subjects/climate-change.rss",
+   "ok": true,
+   "items": 30,
+   "kept": 7
+  },
+  {
+   "name": "New York Times – Climate",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
+   "ok": true,
+   "items": 39,
+   "kept": 14
+  },
+  {
+   "name": "RealClimate",
+   "url": "https://www.realclimate.org/index.php/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
+   "name": "Science",
+   "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+   "ok": true,
+   "items": 39,
+   "kept": 1
+  },
+  {
+   "name": "Science Advances",
+   "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+   "ok": true,
+   "items": 80,
+   "kept": 4
+  },
+  {
+   "name": "ScienceDaily – Climate",
+   "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
+   "ok": true,
+   "items": 60,
+   "kept": 0
+  },
+  {
+   "name": "Severe Weather Europe",
+   "url": "https://www.severe-weather.eu/feed/",
+   "ok": true,
+   "items": 15,
+   "kept": 1
+  },
+  {
+   "name": "Spiegel – Klimawandel",
+   "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
+   "ok": true,
+   "items": 50,
+   "kept": 6
+  },
+  {
+   "name": "Süddeutsche – Wissen",
+   "url": "https://rss.sueddeutsche.de/rss/Wissen",
+   "ok": true,
+   "items": 15,
+   "kept": 2
+  },
+  {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 2
+  },
+  {
+   "name": "The Guardian – Climate crisis",
+   "url": "https://www.theguardian.com/environment/climate-crisis/rss",
+   "ok": true,
+   "items": 13,
+   "kept": 13
+  },
+  {
+   "name": "Truthout",
+   "url": "https://truthout.org/feed/",
+   "ok": true,
+   "items": 100,
+   "kept": 3
+  },
+  {
+   "name": "Yale Climate Connections",
+   "url": "https://yaleclimateconnections.org/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 4
+  },
+  {
+   "name": "YouTube – Andrewism",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Climate Adam",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCu5wtZ5uOWZp_roz7wHPfg",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Climate Town",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuVLG9pThvBABcYCm7pkNkA",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – DW Planet A",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb72Gn5LXaLEcsOuPKGfQOg",
+   "ok": true,
+   "items": 15,
+   "kept": 2
+  },
+  {
+   "name": "YouTube – Just Have a Think",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Our Changing Climate",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Quarks",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1Y7onDsPyfP-lu--SXF-ew",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Second Thought",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJm2TgUqtK1_NLBrjNQ1P-w",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "YouTube – Simon Clark",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
+   "ok": true,
+   "items": 15,
+   "kept": 2
+  },
+  {
+   "name": "YouTube – Terra X Lesch & Co",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5E9-r42JlymhLPnDv2wHuA",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
+   "name": "tagesschau – Wissen",
+   "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
+   "ok": true,
+   "items": 49,
+   "kept": 1
+  },
+  {
+   "name": "taz – Öko",
+   "url": "https://taz.de/Oeko/!p4610;rss/",
+   "ok": true,
+   "items": 50,
+   "kept": 7
+  }
+ ]
+}

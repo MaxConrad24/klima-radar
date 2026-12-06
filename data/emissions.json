@@ -1,0 +1,1067 @@
+{
+ "updated": "2026-12-06T17:24:39.695792+00:00",
+ "unit": "Gt CO2",
+ "source": "Global Carbon Budget (Friedlingstein et al.), aufbereitet von Our World in Data",
+ "source_url": "https://github.com/owid/co2-data",
+ "data_url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+ "latest_year": 2025,
+ "latest_total_year": 2025,
+ "series": [
+  {
+   "year": 1850,
+   "fossil": 0.197,
+   "total": 2.786,
+   "cumulative_total": 2.8
+  },
+  {
+   "year": 1851,
+   "fossil": 0.199,
+   "total": 2.938,
+   "cumulative_total": 5.7
+  },
+  {
+   "year": 1852,
+   "fossil": 0.208,
+   "total": 2.925,
+   "cumulative_total": 8.6
+  },
+  {
+   "year": 1853,
+   "fossil": 0.217,
+   "total": 3.099,
+   "cumulative_total": 11.7
+  },
+  {
+   "year": 1854,
+   "fossil": 0.255,
+   "total": 3.137,
+   "cumulative_total": 14.9
+  },
+  {
+   "year": 1855,
+   "fossil": 0.26,
+   "total": 3.115,
+   "cumulative_total": 18.0
+  },
+  {
+   "year": 1856,
+   "fossil": 0.278,
+   "total": 3.136,
+   "cumulative_total": 21.1
+  },
+  {
+   "year": 1857,
+   "fossil": 0.281,
+   "total": 3.192,
+   "cumulative_total": 24.3
+  },
+  {
+   "year": 1858,
+   "fossil": 0.286,
+   "total": 3.24,
+   "cumulative_total": 27.6
+  },
+  {
+   "year": 1859,
+   "fossil": 0.303,
+   "total": 3.381,
+   "cumulative_total": 31.0
+  },
+  {
+   "year": 1860,
+   "fossil": 0.332,
+   "total": 3.118,
+   "cumulative_total": 34.1
+  },
+  {
+   "year": 1861,
+   "fossil": 0.349,
+   "total": 2.983,
+   "cumulative_total": 37.1
+  },
+  {
+   "year": 1862,
+   "fossil": 0.356,
+   "total": 2.946,
+   "cumulative_total": 40.0
+  },
+  {
+   "year": 1863,
+   "fossil": 0.38,
+   "total": 2.972,
+   "cumulative_total": 43.0
+  },
+  {
+   "year": 1864,
+   "fossil": 0.41,
+   "total": 2.92,
+   "cumulative_total": 45.9
+  },
+  {
+   "year": 1865,
+   "fossil": 0.435,
+   "total": 2.937,
+   "cumulative_total": 48.8
+  },
+  {
+   "year": 1866,
+   "fossil": 0.449,
+   "total": 2.896,
+   "cumulative_total": 51.7
+  },
+  {
+   "year": 1867,
+   "fossil": 0.481,
+   "total": 2.912,
+   "cumulative_total": 54.6
+  },
+  {
+   "year": 1868,
+   "fossil": 0.495,
+   "total": 2.927,
+   "cumulative_total": 57.6
+  },
+  {
+   "year": 1869,
+   "fossil": 0.525,
+   "total": 2.999,
+   "cumulative_total": 60.6
+  },
+  {
+   "year": 1870,
+   "fossil": 0.536,
+   "total": 3.339,
+   "cumulative_total": 63.9
+  },
+  {
+   "year": 1871,
+   "fossil": 0.57,
+   "total": 3.474,
+   "cumulative_total": 67.4
+  },
+  {
+   "year": 1872,
+   "fossil": 0.631,
+   "total": 3.684,
+   "cumulative_total": 71.1
+  },
+  {
+   "year": 1873,
+   "fossil": 0.671,
+   "total": 3.701,
+   "cumulative_total": 74.8
+  },
+  {
+   "year": 1874,
+   "fossil": 0.629,
+   "total": 3.795,
+   "cumulative_total": 78.6
+  },
+  {
+   "year": 1875,
+   "fossil": 0.681,
+   "total": 3.883,
+   "cumulative_total": 82.4
+  },
+  {
+   "year": 1876,
+   "fossil": 0.691,
+   "total": 3.955,
+   "cumulative_total": 86.4
+  },
+  {
+   "year": 1877,
+   "fossil": 0.704,
+   "total": 4.087,
+   "cumulative_total": 90.5
+  },
+  {
+   "year": 1878,
+   "fossil": 0.71,
+   "total": 4.078,
+   "cumulative_total": 94.6
+  },
+  {
+   "year": 1879,
+   "fossil": 0.76,
+   "total": 4.254,
+   "cumulative_total": 98.8
+  },
+  {
+   "year": 1880,
+   "fossil": 0.858,
+   "total": 4.36,
+   "cumulative_total": 103.2
+  },
+  {
+   "year": 1881,
+   "fossil": 0.888,
+   "total": 4.303,
+   "cumulative_total": 107.5
+  },
+  {
+   "year": 1882,
+   "fossil": 0.938,
+   "total": 4.449,
+   "cumulative_total": 111.9
+  },
+  {
+   "year": 1883,
+   "fossil": 0.998,
+   "total": 4.554,
+   "cumulative_total": 116.5
+  },
+  {
+   "year": 1884,
+   "fossil": 1.01,
+   "total": 4.642,
+   "cumulative_total": 121.1
+  },
+  {
+   "year": 1885,
+   "fossil": 1.018,
+   "total": 4.574,
+   "cumulative_total": 125.7
+  },
+  {
+   "year": 1886,
+   "fossil": 1.033,
+   "total": 4.693,
+   "cumulative_total": 130.4
+  },
+  {
+   "year": 1887,
+   "fossil": 1.085,
+   "total": 4.767,
+   "cumulative_total": 135.2
+  },
+  {
+   "year": 1888,
+   "fossil": 1.202,
+   "total": 4.872,
+   "cumulative_total": 140.0
+  },
+  {
+   "year": 1889,
+   "fossil": 1.203,
+   "total": 4.885,
+   "cumulative_total": 144.9
+  },
+  {
+   "year": 1890,
+   "fossil": 1.308,
+   "total": 5.218,
+   "cumulative_total": 150.1
+  },
+  {
+   "year": 1891,
+   "fossil": 1.371,
+   "total": 5.387,
+   "cumulative_total": 155.5
+  },
+  {
+   "year": 1892,
+   "fossil": 1.382,
+   "total": 5.454,
+   "cumulative_total": 161.0
+  },
+  {
+   "year": 1893,
+   "fossil": 1.364,
+   "total": 5.471,
+   "cumulative_total": 166.4
+  },
+  {
+   "year": 1894,
+   "fossil": 1.413,
+   "total": 5.536,
+   "cumulative_total": 172.0
+  },
+  {
+   "year": 1895,
+   "fossil": 1.499,
+   "total": 5.679,
+   "cumulative_total": 177.7
+  },
+  {
+   "year": 1896,
+   "fossil": 1.548,
+   "total": 5.673,
+   "cumulative_total": 183.3
+  },
+  {
+   "year": 1897,
+   "fossil": 1.622,
+   "total": 5.769,
+   "cumulative_total": 189.1
+  },
+  {
+   "year": 1898,
+   "fossil": 1.71,
+   "total": 5.97,
+   "cumulative_total": 195.1
+  },
+  {
+   "year": 1899,
+   "fossil": 1.868,
+   "total": 6.183,
+   "cumulative_total": 201.2
+  },
+  {
+   "year": 1900,
+   "fossil": 1.967,
+   "total": 6.266,
+   "cumulative_total": 207.5
+  },
+  {
+   "year": 1901,
+   "fossil": 2.03,
+   "total": 6.374,
+   "cumulative_total": 213.9
+  },
+  {
+   "year": 1902,
+   "fossil": 2.081,
+   "total": 6.526,
+   "cumulative_total": 220.4
+  },
+  {
+   "year": 1903,
+   "fossil": 2.269,
+   "total": 6.717,
+   "cumulative_total": 227.1
+  },
+  {
+   "year": 1904,
+   "fossil": 2.294,
+   "total": 6.923,
+   "cumulative_total": 234.1
+  },
+  {
+   "year": 1905,
+   "fossil": 2.445,
+   "total": 7.061,
+   "cumulative_total": 241.1
+  },
+  {
+   "year": 1906,
+   "fossil": 2.554,
+   "total": 7.136,
+   "cumulative_total": 248.3
+  },
+  {
+   "year": 1907,
+   "fossil": 2.91,
+   "total": 7.63,
+   "cumulative_total": 255.9
+  },
+  {
+   "year": 1908,
+   "fossil": 2.796,
+   "total": 7.541,
+   "cumulative_total": 263.4
+  },
+  {
+   "year": 1909,
+   "fossil": 2.913,
+   "total": 7.663,
+   "cumulative_total": 271.1
+  },
+  {
+   "year": 1910,
+   "fossil": 3.057,
+   "total": 7.692,
+   "cumulative_total": 278.8
+  },
+  {
+   "year": 1911,
+   "fossil": 3.104,
+   "total": 7.623,
+   "cumulative_total": 286.4
+  },
+  {
+   "year": 1912,
+   "fossil": 3.261,
+   "total": 7.808,
+   "cumulative_total": 294.2
+  },
+  {
+   "year": 1913,
+   "fossil": 3.533,
+   "total": 8.067,
+   "cumulative_total": 302.3
+  },
+  {
+   "year": 1914,
+   "fossil": 3.204,
+   "total": 7.686,
+   "cumulative_total": 310.0
+  },
+  {
+   "year": 1915,
+   "fossil": 3.153,
+   "total": 7.516,
+   "cumulative_total": 317.5
+  },
+  {
+   "year": 1916,
+   "fossil": 3.405,
+   "total": 7.774,
+   "cumulative_total": 325.3
+  },
+  {
+   "year": 1917,
+   "fossil": 3.559,
+   "total": 7.964,
+   "cumulative_total": 333.2
+  },
+  {
+   "year": 1918,
+   "fossil": 3.509,
+   "total": 7.86,
+   "cumulative_total": 341.1
+  },
+  {
+   "year": 1919,
+   "fossil": 3.045,
+   "total": 7.385,
+   "cumulative_total": 348.5
+  },
+  {
+   "year": 1920,
+   "fossil": 3.552,
+   "total": 8.219,
+   "cumulative_total": 356.7
+  },
+  {
+   "year": 1921,
+   "fossil": 3.121,
+   "total": 7.947,
+   "cumulative_total": 364.6
+  },
+  {
+   "year": 1922,
+   "fossil": 3.272,
+   "total": 8.165,
+   "cumulative_total": 372.8
+  },
+  {
+   "year": 1923,
+   "fossil": 3.716,
+   "total": 8.661,
+   "cumulative_total": 381.5
+  },
+  {
+   "year": 1924,
+   "fossil": 3.731,
+   "total": 8.726,
+   "cumulative_total": 390.2
+  },
+  {
+   "year": 1925,
+   "fossil": 3.756,
+   "total": 8.816,
+   "cumulative_total": 399.0
+  },
+  {
+   "year": 1926,
+   "fossil": 3.694,
+   "total": 8.803,
+   "cumulative_total": 407.8
+  },
+  {
+   "year": 1927,
+   "fossil": 4.033,
+   "total": 9.137,
+   "cumulative_total": 416.9
+  },
+  {
+   "year": 1928,
+   "fossil": 4.001,
+   "total": 9.173,
+   "cumulative_total": 426.1
+  },
+  {
+   "year": 1929,
+   "fossil": 4.293,
+   "total": 9.42,
+   "cumulative_total": 435.5
+  },
+  {
+   "year": 1930,
+   "fossil": 3.964,
+   "total": 9.18,
+   "cumulative_total": 444.7
+  },
+  {
+   "year": 1931,
+   "fossil": 3.543,
+   "total": 8.803,
+   "cumulative_total": 453.5
+  },
+  {
+   "year": 1932,
+   "fossil": 3.196,
+   "total": 8.475,
+   "cumulative_total": 462.0
+  },
+  {
+   "year": 1933,
+   "fossil": 3.366,
+   "total": 8.594,
+   "cumulative_total": 470.6
+  },
+  {
+   "year": 1934,
+   "fossil": 3.66,
+   "total": 9.016,
+   "cumulative_total": 479.6
+  },
+  {
+   "year": 1935,
+   "fossil": 3.84,
+   "total": 9.211,
+   "cumulative_total": 488.8
+  },
+  {
+   "year": 1936,
+   "fossil": 4.212,
+   "total": 9.564,
+   "cumulative_total": 498.4
+  },
+  {
+   "year": 1937,
+   "fossil": 4.502,
+   "total": 9.928,
+   "cumulative_total": 508.3
+  },
+  {
+   "year": 1938,
+   "fossil": 4.239,
+   "total": 9.63,
+   "cumulative_total": 517.9
+  },
+  {
+   "year": 1939,
+   "fossil": 4.484,
+   "total": 9.823,
+   "cumulative_total": 527.8
+  },
+  {
+   "year": 1940,
+   "fossil": 4.898,
+   "total": 10.524,
+   "cumulative_total": 538.3
+  },
+  {
+   "year": 1941,
+   "fossil": 5.006,
+   "total": 10.851,
+   "cumulative_total": 549.1
+  },
+  {
+   "year": 1942,
+   "fossil": 4.987,
+   "total": 10.956,
+   "cumulative_total": 560.1
+  },
+  {
+   "year": 1943,
+   "fossil": 5.078,
+   "total": 11.084,
+   "cumulative_total": 571.2
+  },
+  {
+   "year": 1944,
+   "fossil": 5.169,
+   "total": 11.149,
+   "cumulative_total": 582.3
+  },
+  {
+   "year": 1945,
+   "fossil": 4.295,
+   "total": 10.231,
+   "cumulative_total": 592.5
+  },
+  {
+   "year": 1946,
+   "fossil": 4.619,
+   "total": 10.653,
+   "cumulative_total": 603.2
+  },
+  {
+   "year": 1947,
+   "fossil": 5.177,
+   "total": 11.144,
+   "cumulative_total": 614.3
+  },
+  {
+   "year": 1948,
+   "fossil": 5.462,
+   "total": 11.374,
+   "cumulative_total": 625.7
+  },
+  {
+   "year": 1949,
+   "fossil": 5.214,
+   "total": 11.21,
+   "cumulative_total": 636.9
+  },
+  {
+   "year": 1950,
+   "fossil": 5.924,
+   "total": 12.831,
+   "cumulative_total": 649.8
+  },
+  {
+   "year": 1951,
+   "fossil": 6.378,
+   "total": 13.826,
+   "cumulative_total": 663.6
+  },
+  {
+   "year": 1952,
+   "fossil": 6.459,
+   "total": 13.927,
+   "cumulative_total": 677.5
+  },
+  {
+   "year": 1953,
+   "fossil": 6.64,
+   "total": 14.194,
+   "cumulative_total": 691.7
+  },
+  {
+   "year": 1954,
+   "fossil": 6.776,
+   "total": 14.759,
+   "cumulative_total": 706.5
+  },
+  {
+   "year": 1955,
+   "fossil": 7.431,
+   "total": 15.559,
+   "cumulative_total": 722.0
+  },
+  {
+   "year": 1956,
+   "fossil": 7.915,
+   "total": 16.161,
+   "cumulative_total": 738.2
+  },
+  {
+   "year": 1957,
+   "fossil": 8.17,
+   "total": 16.609,
+   "cumulative_total": 754.8
+  },
+  {
+   "year": 1958,
+   "fossil": 8.404,
+   "total": 16.772,
+   "cumulative_total": 771.6
+  },
+  {
+   "year": 1959,
+   "fossil": 8.845,
+   "total": 17.597,
+   "cumulative_total": 789.2
+  },
+  {
+   "year": 1960,
+   "fossil": 9.385,
+   "total": 16.974,
+   "cumulative_total": 806.1
+  },
+  {
+   "year": 1961,
+   "fossil": 9.423,
+   "total": 16.837,
+   "cumulative_total": 823.0
+  },
+  {
+   "year": 1962,
+   "fossil": 9.761,
+   "total": 16.915,
+   "cumulative_total": 839.9
+  },
+  {
+   "year": 1963,
+   "fossil": 10.314,
+   "total": 17.233,
+   "cumulative_total": 857.1
+  },
+  {
+   "year": 1964,
+   "fossil": 10.882,
+   "total": 17.625,
+   "cumulative_total": 874.7
+  },
+  {
+   "year": 1965,
+   "fossil": 11.362,
+   "total": 17.723,
+   "cumulative_total": 892.5
+  },
+  {
+   "year": 1966,
+   "fossil": 11.921,
+   "total": 17.875,
+   "cumulative_total": 910.3
+  },
+  {
+   "year": 1967,
+   "fossil": 12.295,
+   "total": 18.589,
+   "cumulative_total": 928.9
+  },
+  {
+   "year": 1968,
+   "fossil": 12.978,
+   "total": 19.376,
+   "cumulative_total": 948.3
+  },
+  {
+   "year": 1969,
+   "fossil": 13.846,
+   "total": 20.779,
+   "cumulative_total": 969.1
+  },
+  {
+   "year": 1970,
+   "fossil": 14.693,
+   "total": 21.189,
+   "cumulative_total": 990.3
+  },
+  {
+   "year": 1971,
+   "fossil": 15.283,
+   "total": 21.416,
+   "cumulative_total": 1011.7
+  },
+  {
+   "year": 1972,
+   "fossil": 15.989,
+   "total": 22.566,
+   "cumulative_total": 1034.3
+  },
+  {
+   "year": 1973,
+   "fossil": 16.857,
+   "total": 23.223,
+   "cumulative_total": 1057.5
+  },
+  {
+   "year": 1974,
+   "fossil": 16.766,
+   "total": 22.957,
+   "cumulative_total": 1080.4
+  },
+  {
+   "year": 1975,
+   "fossil": 16.724,
+   "total": 22.934,
+   "cumulative_total": 1103.4
+  },
+  {
+   "year": 1976,
+   "fossil": 17.715,
+   "total": 23.734,
+   "cumulative_total": 1127.1
+  },
+  {
+   "year": 1977,
+   "fossil": 18.211,
+   "total": 24.391,
+   "cumulative_total": 1151.5
+  },
+  {
+   "year": 1978,
+   "fossil": 18.879,
+   "total": 24.717,
+   "cumulative_total": 1176.2
+  },
+  {
+   "year": 1979,
+   "fossil": 19.368,
+   "total": 25.107,
+   "cumulative_total": 1201.3
+  },
+  {
+   "year": 1980,
+   "fossil": 19.229,
+   "total": 24.925,
+   "cumulative_total": 1226.2
+  },
+  {
+   "year": 1981,
+   "fossil": 18.731,
+   "total": 24.483,
+   "cumulative_total": 1250.7
+  },
+  {
+   "year": 1982,
+   "fossil": 18.583,
+   "total": 24.026,
+   "cumulative_total": 1274.8
+  },
+  {
+   "year": 1983,
+   "fossil": 18.787,
+   "total": 24.537,
+   "cumulative_total": 1299.3
+  },
+  {
+   "year": 1984,
+   "fossil": 19.359,
+   "total": 25.648,
+   "cumulative_total": 1324.9
+  },
+  {
+   "year": 1985,
+   "fossil": 20.048,
+   "total": 26.36,
+   "cumulative_total": 1351.3
+  },
+  {
+   "year": 1986,
+   "fossil": 20.346,
+   "total": 26.949,
+   "cumulative_total": 1378.3
+  },
+  {
+   "year": 1987,
+   "fossil": 21.098,
+   "total": 27.414,
+   "cumulative_total": 1405.7
+  },
+  {
+   "year": 1988,
+   "fossil": 21.928,
+   "total": 28.044,
+   "cumulative_total": 1433.7
+  },
+  {
+   "year": 1989,
+   "fossil": 22.236,
+   "total": 28.138,
+   "cumulative_total": 1461.8
+  },
+  {
+   "year": 1990,
+   "fossil": 22.78,
+   "total": 28.82,
+   "cumulative_total": 1490.7
+  },
+  {
+   "year": 1991,
+   "fossil": 23.238,
+   "total": 29.526,
+   "cumulative_total": 1520.2
+  },
+  {
+   "year": 1992,
+   "fossil": 22.547,
+   "total": 28.734,
+   "cumulative_total": 1548.9
+  },
+  {
+   "year": 1993,
+   "fossil": 22.78,
+   "total": 28.612,
+   "cumulative_total": 1577.5
+  },
+  {
+   "year": 1994,
+   "fossil": 23.014,
+   "total": 29.6,
+   "cumulative_total": 1607.1
+  },
+  {
+   "year": 1995,
+   "fossil": 23.559,
+   "total": 29.816,
+   "cumulative_total": 1637.0
+  },
+  {
+   "year": 1996,
+   "fossil": 24.273,
+   "total": 30.971,
+   "cumulative_total": 1667.9
+  },
+  {
+   "year": 1997,
+   "fossil": 24.432,
+   "total": 32.608,
+   "cumulative_total": 1700.5
+  },
+  {
+   "year": 1998,
+   "fossil": 24.345,
+   "total": 31.484,
+   "cumulative_total": 1732.0
+  },
+  {
+   "year": 1999,
+   "fossil": 24.852,
+   "total": 31.582,
+   "cumulative_total": 1763.6
+  },
+  {
+   "year": 2000,
+   "fossil": 25.508,
+   "total": 31.806,
+   "cumulative_total": 1795.4
+  },
+  {
+   "year": 2001,
+   "fossil": 25.681,
+   "total": 31.302,
+   "cumulative_total": 1826.7
+  },
+  {
+   "year": 2002,
+   "fossil": 26.253,
+   "total": 31.986,
+   "cumulative_total": 1858.7
+  },
+  {
+   "year": 2003,
+   "fossil": 27.641,
+   "total": 34.827,
+   "cumulative_total": 1893.5
+  },
+  {
+   "year": 2004,
+   "fossil": 28.61,
+   "total": 35.008,
+   "cumulative_total": 1928.5
+  },
+  {
+   "year": 2005,
+   "fossil": 29.633,
+   "total": 35.45,
+   "cumulative_total": 1964.0
+  },
+  {
+   "year": 2006,
+   "fossil": 30.574,
+   "total": 36.777,
+   "cumulative_total": 2000.8
+  },
+  {
+   "year": 2007,
+   "fossil": 31.517,
+   "total": 37.056,
+   "cumulative_total": 2037.8
+  },
+  {
+   "year": 2008,
+   "fossil": 32.048,
+   "total": 37.929,
+   "cumulative_total": 2075.7
+  },
+  {
+   "year": 2009,
+   "fossil": 31.508,
+   "total": 37.716,
+   "cumulative_total": 2113.5
+  },
+  {
+   "year": 2010,
+   "fossil": 33.324,
+   "total": 39.57,
+   "cumulative_total": 2153.0
+  },
+  {
+   "year": 2011,
+   "fossil": 34.511,
+   "total": 40.89,
+   "cumulative_total": 2193.9
+  },
+  {
+   "year": 2012,
+   "fossil": 34.925,
+   "total": 41.316,
+   "cumulative_total": 2235.2
+  },
+  {
+   "year": 2013,
+   "fossil": 35.265,
+   "total": 41.205,
+   "cumulative_total": 2276.4
+  },
+  {
+   "year": 2014,
+   "fossil": 35.522,
+   "total": 41.853,
+   "cumulative_total": 2318.3
+  },
+  {
+   "year": 2015,
+   "fossil": 35.486,
+   "total": 41.978,
+   "cumulative_total": 2360.3
+  },
+  {
+   "year": 2016,
+   "fossil": 35.488,
+   "total": 40.926,
+   "cumulative_total": 2401.2
+  },
+  {
+   "year": 2017,
+   "fossil": 36.074,
+   "total": 41.268,
+   "cumulative_total": 2442.5
+  },
+  {
+   "year": 2018,
+   "fossil": 36.863,
+   "total": 42.944,
+   "cumulative_total": 2485.4
+  },
+  {
+   "year": 2019,
+   "fossil": 37.061,
+   "total": 42.581,
+   "cumulative_total": 2528.0
+  },
+  {
+   "year": 2020,
+   "fossil": 35.095,
+   "total": 39.616,
+   "cumulative_total": 2567.6
+  },
+  {
+   "year": 2021,
+   "fossil": 36.889,
+   "total": 41.57,
+   "cumulative_total": 2609.2
+  },
+  {
+   "year": 2022,
+   "fossil": 37.471,
+   "total": 41.802,
+   "cumulative_total": 2651.0
+  },
+  {
+   "year": 2023,
+   "fossil": 38.139,
+   "total": 42.559,
+   "cumulative_total": 2693.5
+  },
+  {
+   "year": 2024,
+   "fossil": 38.647,
+   "total": 42.93,
+   "cumulative_total": 2736.5
+  },
+  {
+   "year": 2025,
+   "fossil": 38.995,
+   "total": 43.347,
+   "cumulative_total": 2779.8
+  }
+ ]
+}
