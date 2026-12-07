@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:25:00.092783+00:00",
+ "updated": "2026-12-07T13:08:32.889707+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -10,11 +10,19 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -70,7 +78,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 66,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "Grist",
@@ -136,13 +144,6 @@
    "kept": 8
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": true,
-   "items": 8,
-   "kept": 8
-  },
-  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -153,8 +154,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 38,
-   "kept": 12
+   "items": 40,
+   "kept": 13
   },
   {
    "name": "RealClimate",
@@ -196,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -308,7 +309,7 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "taz – Öko",
