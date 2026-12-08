@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:05:00+01:00",
+  "lede": "Der Rekord-El-Niño bleibt das bestimmende Klimathema: Die Weltorganisation für Meteorologie erwartet, dass das stärkste Ereignis seit Beginn moderner Messungen erst um den Jahreswechsel seinen Höhepunkt erreicht und mindestens bis März 2027 anhält – mit Folgen für Ernten, Ernährungssicherheit und Wiederaufbau von Chile bis Ostafrika. Gleichzeitig zeigt eine neue PNAS-Studie, wie schnell der Meeresspiegelanstieg tropische Atolle unbewohnbar macht – selbst bei sehr ehrgeizigem Klimaschutz.\n\nPolitisch reiht sich Rückschlag an Rückschlag: Bei der Internationalen Seeschifffahrtsorganisation wurde der bereits beschlossene Netto-Null-Rahmen faktisch auf Eis gelegt, in Berlin hat die Unionsfraktion den mühsam ausgehandelten Kompromiss zu EEG und Netzpaket wieder gestoppt – kurz bevor die EU-Beihilfegenehmigung ausläuft. In Florida kürzt ein Steuer-Referendum ausgerechnet das Geld für Hochwasserschutz.\n\nIn den Analysen geht es um Macht: um die Ausweisung des Klimaforschers Andreas Malm aus Frankreich und um die Frage, warum die Marshallinseln lieber gar keinen COP-Beschluss wollten als einen schlechten.",
+  "items": [
+    {
+      "title": "Record-breaking El Niño set to continue until at least March 2027",
+      "url": "https://wmo.int/node/39318",
+      "source": "World Meteorological Organization (WMO)",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Laut dem neuen El-Niño-Update der WMO nähert sich das Ereignis im Dezember/Januar seinem Höhepunkt; El-Niño-Bedingungen gelten bis März 2027 als nahezu sicher. Für den zentralen und östlichen Pazifik werden Rekordabweichungen der Meerestemperatur von rund 3,6 °C erwartet. Erste Schätzungen von FAO und WFP rechnen bis Ende 2027 mit 49 Millionen zusätzlichen Menschen in akuter Ernährungsunsicherheit.",
+      "why": "Primärquelle zur Frage, wie lange die Ausnahmelage bei Wetterextremen und Ernährungskrisen noch anhält."
+    },
+    {
+      "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+      "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "source": "Carbon Brief (zu einer Studie in PNAS)",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Eine PNAS-Studie unter Leitung des IIASA hat 162 Atolle in zwölf Ländern untersucht: Selbst im Szenario mit sehr niedrigen Emissionen werden bis 2100 rund 35 % des heute sicheren Landes unsicher, bei mittleren Emissionen 45 %. Jeder Zentimeter Meeresspiegelanstieg kostet etwa ein Prozent sicheren Bodens. Wellengetriebene Überflutungen nehmen dabei deutlich schneller zu als dauerhafte Überschwemmung.",
+      "why": "Zeigt, dass Atollstaaten wie Kiribati oder die Marshallinseln auch bei 1,5-Grad-Pfaden massiv Land verlieren."
+    },
+    {
+      "title": "Heat perceptions embodied in social media",
+      "url": "https://www.nature.com/articles/s41558-026-02788-6",
+      "source": "Nature Climate Change (News & Views)",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Der Kommentar ordnet zwei neue Studien ein, die Hitzebelastung nicht über Temperaturdaten, sondern über Social-Media-Beiträge messen. So werden Alltagsstörungen und emotionale Reaktionen auf Hitze in Städten sichtbar, die physikalische Indikatoren übersehen. Eine der Studien untersucht die körperliche und emotionale Hitzeresilienz chinesischer Städte.",
+      "why": "Neuer methodischer Zugang, um die menschlichen Folgen von Hitzewellen genauer zu erfassen."
+    },
+    {
+      "title": "Nations shelve landmark shipping climate deal and restart talks ‘at square one’",
+      "url": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "news",
+      "summary": "Beim Umweltausschuss der IMO in London wurde über den Netto-Null-Rahmen für die Schifffahrt gar nicht mehr abgestimmt, weil die Unterstützung geschwunden war. Stattdessen gibt es nur ein vages Konzeptpapier; frühestens 2030 könnte eine erste Verpflichtungsperiode beginnen. Die Schifffahrt verursacht rund 3 % der globalen Treibhausgasemissionen.",
+      "why": "Der einzige globale, verbindliche Ansatz für einen ganzen Wirtschaftssektor ist vorerst gescheitert."
+    },
+    {
+      "title": "Schwarz-Rot im Stromstreit",
+      "url": "https://klimareporter.de/deutschland/schwarz-rot-im-stromstreit",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die Unionsfraktion hat den zwischen Union und SPD ausgehandelten Kompromiss zum Erneuerbare-Energien-Gesetz und zum Netzpaket wieder gestoppt. Die kritisierten Mehrkosten von knapp 20 Milliarden Euro gehen laut Ministeriumsrechnung größtenteils auf Unionswünsche wie mehr Biogas-Förderung zurück. Weil die EU-Beihilfegenehmigung für das EEG zum Jahresende ausläuft, droht der Branche eine Förderlücke.",
+      "why": "Entscheidet darüber, ob der Ausbau von Wind und Solar in Deutschland 2027 ins Stocken gerät."
+    },
+    {
+      "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Per Informationsfreiheitsanfrage erlangte Dokumente zeigen, dass Chevrons Gorgon-Flüssiggasanlage vor der Pilbara-Küste ein deutlich größeres Treibhausgas-Problem hat als angegeben. Dort wurde sechsmal mehr Gas abgefackelt als erwartet, zudem entwich unverbranntes Methan.",
+      "why": "Ein konkreter Beleg dafür, wie Emissionen großer fossiler Projekte systematisch unterschätzt werden."
+    },
+    {
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Umweltverbände kritisieren den neuen Klimaanpassungsplan der britischen Regierung als unzureichend. Bis 2050 könnte demnach jede vierte Immobilie in England durch Überflutung oder Küstenerosion gefährdet sein.",
+      "why": "Zeigt die Lücke zwischen wachsenden Klimarisiken und politischer Anpassungsvorsorge in Europa."
+    },
+    {
+      "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
+      "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
+      "source": "Mongabay (AP)",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Glatteis legte in Serbien den Unterricht vieler Schulen und Hochschulen lahm, nachdem es Hunderte Unfälle gegeben hatte und Notaufnahmen überfüllt waren. In Nordgriechenland fiel die Temperatur auf minus 12 Grad, stellenweise lag über ein Meter Schnee, und selbst die Hügel um Athen wurden weiß.",
+      "why": "Wetterextreme in Südosteuropa im Rekord-El-Niño-Winter – ein Kälteeinbruch ist kein Widerspruch zur Erwärmung."
+    },
+    {
+      "title": "Floridians just voted to kneecap their state’s climate defenses",
+      "url": "https://grist.org/elections/florida-property-tax-amendment-3-climate-adaptation-disaster/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "news",
+      "summary": "Mit 62 % haben Floridas Wählerinnen und Wähler eine massive Senkung der Grundsteuer beschlossen, die Kommunen ab 2028 rund 12 Milliarden Dollar jährlich kosten dürfte. Damit wackelt die Finanzierung von Hochwasserschutz und Katastrophenhilfe – etwa in Broward County, wo im November Hunderte Häuser überflutet wurden.",
+      "why": "Lehrstück dafür, wie Steuerpolitik die Klimaanpassung gerade dort aushöhlt, wo die Risiken am größten sind."
+    },
+    {
+      "title": "Andreas Malm’s Expulsion Shows Who the State Protects",
+      "url": "https://jacobin.com/2026/12/malm-arrest-france-palestine-climate",
+      "source": "Jacobin",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der schwedische Klimaforscher Andreas Malm wurde in Paris festgenommen und per Verwaltungsentscheidung ausgewiesen, eine Konferenz zum „fossilen Kapital“ an der Sorbonne sollte abgesagt werden. Die Autorinnen sehen darin ein Muster: Europäische Regierungen behandelten Kritiker des fossilen Kapitalismus und der israelischen Kriegsführung als Sicherheitsrisiko.",
+      "why": "Polit-ökonomische Deutung staatlicher Reaktionen auf radikale Klimakritik (Meinungsbeitrag)."
+    },
+    {
+      "title": "For the Marshall Islands, no COP deal was better than a bad deal",
+      "url": "https://www.climatechangenews.com/2026/12/07/for-the-marshall-islands-no-cop-deal-was-better-than-a-bad-deal/",
+      "source": "Climate Home News",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die Autorin erklärt aus Sicht der Marshallinseln, warum ihr Land in Antalya den Konsens blockierte und die COP31 ohne Abschlusserklärung endete. Da ein Überschreiten von 1,5 Grad laut UNEP unvermeidlich sei, hätte der Gipfel eine glaubwürdige Antwort auf dieses Overshoot liefern müssen – ein Kompromiss ohne sie sei für Inselstaaten keine Option.",
+      "why": "Stimme eines unmittelbar betroffenen Staates – passt zur neuen Atoll-Studie (Meinungsbeitrag)."
+    }
+  ]
+}
