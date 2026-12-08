@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:40:57.644150+00:00",
+ "updated": "2026-12-08T14:15:32.746272+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -10,19 +10,19 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 5
+   "kept": 3
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -43,7 +43,7 @@
    "url": "https://www.climatechangenews.com/feed/",
    "ok": true,
    "items": 40,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Common Dreams",
@@ -77,8 +77,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 66,
-   "kept": 6
+   "items": 69,
+   "kept": 7
   },
   {
    "name": "Grist",
@@ -92,7 +92,7 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 10
   },
   {
    "name": "Jacobin",
@@ -106,14 +106,14 @@
    "url": "https://jacobin.de/rss",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Klimareporter°",
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -141,7 +141,14 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 10
+   "kept": 9
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 8
   },
   {
    "name": "Nature – Climate change",
@@ -162,7 +169,7 @@
    "url": "https://www.realclimate.org/index.php/feed/",
    "ok": true,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Science",
@@ -183,7 +190,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Severe Weather Europe",
@@ -197,7 +204,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 5
+   "kept": 3
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -205,13 +212,6 @@
    "ok": true,
    "items": 15,
    "kept": 1
-  },
-  {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 10
   },
   {
    "name": "The Guardian – Climate crisis",
@@ -232,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "YouTube – Andrewism",
@@ -295,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -315,7 +315,7 @@
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
-   "items": 50,
+   "items": 48,
    "kept": 5
   }
  ]
