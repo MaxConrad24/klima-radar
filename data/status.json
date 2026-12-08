@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:15:32.746272+00:00",
+ "updated": "2026-12-08T22:22:28.591516+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -10,19 +10,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
-   "items": 42,
-   "kept": 3
+   "items": 40,
+   "kept": 1
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -113,7 +105,7 @@
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -161,7 +153,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 38,
+   "items": 37,
    "kept": 12
   },
   {
@@ -204,35 +196,42 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Süddeutsche – Wissen",
    "url": "https://rss.sueddeutsche.de/rss/Wissen",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 0
+  },
+  {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 10
   },
   {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 13
+   "kept": 12
   },
   {
    "name": "Truthout",
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Yale Climate Connections",
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "YouTube – Andrewism",
@@ -274,7 +273,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "YouTube – Quarks",
@@ -316,7 +315,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 48,
-   "kept": 5
+   "kept": 4
   }
  ]
 }
