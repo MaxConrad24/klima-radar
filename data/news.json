@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-08T00:30:23.296618+00:00",
- "count": 191,
+ "updated": "2026-12-08T05:40:57.644150+00:00",
+ "count": 190,
  "items": [
+  {
+   "id": "https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09",
+   "title": "Sind Mehrwegbecher wirklich immer umweltfreundlicher?",
+   "url": "https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Viele greifen zu To-Go-Bechern aus Edelstahl oder Pfandbechern, weil sie glauben, damit das Klima zu schonen. Doch die Ökobilanz zeigt: Entscheidend ist nicht allein der Becher, sondern vor allem, wie man ihn nutzt.",
+   "image": "https://cdn.prod.www.spiegel.de/images/7b4756af-580d-4396-aed0-d912b1612572_w520_r2.08_fpx33.34_fpy50.jpg",
+   "published": "2026-12-08T06:16:00+01:00",
+   "first_seen": "2026-12-08T05:40:57.644150+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined",
+   "title": "How Mongabay became more than I imagined",
+   "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "I grew up in a family that prioritized travel. It was by no means extravagant: my mother was a travel agent, enabling us to have opportunities that we wouldn’t otherwise have had. My favorite places tended to be the ones with lots of frogs and lizards, though the garden pots on our porch were where […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08042630/mongabay-staff-2026-768x512.jpg",
+   "published": "2026-12-08T04:28:34+00:00",
+   "first_seen": "2026-12-08T05:40:57.644150+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation",
+   "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+   "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple learned that there was …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
+   "published": "2026-12-08T04:00:58+00:00",
+   "first_seen": "2026-12-08T05:40:57.644150+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
+   "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
+   "url": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Researchers are using seabirds equipped with GPS and audio gear to detect vessels that operate with no tracking signals and to assess the environmental hazards they pose.",
+   "image": "https://static01.nyt.com/images/2026/11/26/science/26CLI-SPYING-SEABIRDS-02/26CLI-SPYING-SEABIRDS-02-mediumSquareAt3X-v2.jpg",
+   "published": "2026-12-08T03:14:12+00:00",
+   "first_seen": "2026-12-08T05:40:57.644150+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status",
+   "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
+   "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few places in central Alabama. The decision comes in the wake of an announcement by Alabama nonprofits …",
+   "image": null,
+   "published": "2026-12-08T00:30:22+00:00",
+   "first_seen": "2026-12-08T05:40:57.644150+00:00"
+  },
   {
    "id": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
    "title": "Government failing to protect homes in England from chronic flooding, green groups say",
@@ -1976,82 +2051,6 @@
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
-   "id": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-   "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. …",
-   "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81",
-   "published": "2026-12-04T05:24:32+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia",
-   "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
-   "url": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia, and the efforts to surmount them. South Africa’s free-roaming cheetahs are in steep decline, the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/08102947/Kooshki_the_Cheetah_in_Miandasht_Wildlife_Refuge_27.tiff-enhance-4x-768x512.jpg",
-   "published": "2026-12-04T05:04:24+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
-   "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact opposite On Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government approved the largest coalmine …",
-   "image": "https://i.guim.co.uk/img/media/182a9cf889d2ff7369d700096160087c147ace75/0_0_1218_974/master/1218.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a45a76c1386ca1c7d883caaa8d186",
-   "published": "2026-12-04T04:21:26+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
-   "title": "Carney abandons 2030 climate target as his major projects bill advances",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-   "published": "2026-12-04T01:41:18+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o",
-   "title": "How 2026 became one of the most extraordinary weather years on record",
-   "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
-   "published": "2026-12-04T00:56:00+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
    "id": "https://www.nature.com/articles/s41558-026-02819-2",
    "title": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
    "url": "https://www.nature.com/articles/s41558-026-02819-2",
@@ -2608,22 +2607,6 @@
    "summary": "The Sierra Club recommends that data center construction be slowed, with renewable energy made the new standard.",
    "image": "https://truthout.org/app/uploads/2026/12/2026-1130-data-centers-1200x900.jpg",
    "published": "2026-11-30T19:48:35+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127620?af=R",
-   "title": "Indispensable Role of Barents‐Kara Seas Atmospheric Processes in 2022 Record‐Breaking Yangtze River Heatwave",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127620?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-   "image": null,
-   "published": "2026-11-30T18:56:14-08:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   },
   {
