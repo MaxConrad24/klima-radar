@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:20:00+01:00",
+  "lede": "Die Nachwirkungen des ersten Monats über zwei Grad prägen auch heute die Lage: Während an der US-Ostküste im Dezember T-Shirt-Wetter herrscht und die USA den wärmsten Herbst ihrer Geschichte bilanzieren, ordnet die deutsche Presse den Rekord-November als Vorgeschmack auf eine Zwei-Grad-Welt ein. Der vom Menschen verstärkte Rekord-El-Niño hält dabei weiter an.\n\nDie Wissenschaft liefert ernüchternde Befunde aus mehreren Erdsystemen: Die Arktis war 2026 so grün wie nie, ein erstes Meeresbecken gilt als versauert, das Aussterberisiko riffbildender Korallen wächst, und in Indien treiben Treibhausgase inzwischen stärker als Aerosole die gefährliche feuchte Hitze. Carbon Brief erklärt, wie die Erwärmung die natürlichen Kohlenstoffsenken schwächt – und Satellitendaten entlarven unterschätzte Methanlecks der Ölindustrie.\n\nPolitisch bleibt es zäh: Der Weltklimarat hat sich nur auf ein Teilbudget geeinigt, Chinas Energiewende hängt an Kohleüberschuss und starren Netzen. Zwei Beiträge zeigen, wer die Kosten trägt – Frauen auf einer indonesischen Nickelinsel und die Umwelt in einem US-Gesetzespaket, das Genehmigungsverfahren aufweicht.",
+  "items": [
+    {
+      "title": "Fast-warming Arctic sets record for greenness in 2026",
+      "url": "https://www.nature.com/articles/d41586-026-04018-7",
+      "source": "Nature",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Der diesjährige Arctic Report Card zeigt, dass die Vegetation in der Arktis 2026 einen Rekordwert erreicht hat – ein Zeichen der rasanten Erwärmung im hohen Norden. Zudem beschreibt der Bericht erstmals ein ganzes Meeresbecken als versauert. Bemerkenswert: Der Bericht erschien, obwohl die US-Regierung ihre Unterstützung in diesem Jahr gestrichen hat.",
+      "why": "Die Arktis erwärmt sich mehrfach schneller als der globale Durchschnitt; ihre Veränderungen wirken auf Meeresspiegel, Wetter und Kohlenstoffkreislauf weltweit zurück."
+    },
+    {
+      "title": "Accelerating extinction risk for reef-building corals",
+      "url": "https://www.nature.com/articles/d41586-026-03618-7",
+      "source": "Nature",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Eine Auswertung von rund 25 Jahren an Gefährdungseinstufungen zeigt, dass das Aussterberisiko riffbildender Korallen weltweit deutlich zunimmt. Hauptgrund sind Meereshitzewellen und Versauerung durch steigende CO2-Konzentrationen. Die Autoren sehen darin einen weiteren dringlichen Grund für rasche Emissionssenkungen.",
+      "why": "Korallenriffe sind Lebensgrundlage für Hunderte Millionen Menschen und gehören zu den ersten Ökosystemen, die bei 1,5 bis 2 Grad großflächig verloren gehen."
+    },
+    {
+      "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+      "url": "https://www.nature.com/articles/s43247-026-04182-8",
+      "source": "Communications Earth & Environment",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die Studie untersucht, was die Schwankungen feuchter Hitze – also der Kombination aus Temperatur und Luftfeuchte – während des indischen Sommermonsuns antreibt. Ihr Ergebnis: Der Einfluss der Treibhausgase hat den kühlenden Effekt von Aerosolen inzwischen überholt. Damit dürfte gesundheitsgefährdende Schwülhitze in Indien weiter zunehmen, zumal Luftreinhaltung die Aerosolkühlung weiter verringert.",
+      "why": "Feuchte Hitze ist für den menschlichen Körper besonders gefährlich und betrifft in Indien Hunderte Millionen Menschen, die oft im Freien arbeiten."
+    },
+    {
+      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "source": "Carbon Brief",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein interaktiver Erklärtext von Carbon Brief zeigt, wie Ozeane, Wälder und Böden jedes Jahr einen großen Teil der menschengemachten CO2-Emissionen aufnehmen. Er erläutert, wie Hitze, Dürren und Brände diese natürlichen Senken zunehmend schwächen. Damit wächst das Risiko, dass mehr CO2 in der Atmosphäre verbleibt als bisher angenommen.",
+      "why": "Schwächere Senken verkleinern das verbleibende CO2-Budget – ein zentraler, oft unterschätzter Faktor für alle Klimaziele."
+    },
+    {
+      "title": "Klimawandel: „Verrückt“: ein Vorgeschmack auf die Zwei-Grad-Welt",
+      "url": "https://www.sueddeutsche.de/wissen/klimawandel-zwei-grad-ziel-erderwaermung-el-nino-2026-li.3592507",
+      "source": "Süddeutsche Zeitung",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die SZ ordnet ein, warum der November 2026 weltweit erstmals mehr als zwei Grad wärmer war als in vorindustrieller Zeit. Der Text beschreibt das Zusammenspiel aus langfristiger Erwärmung und dem außergewöhnlich starken El Niño. Und er fragt, was dieser Monat über die Welt verrät, auf die wir zusteuern.",
+      "why": "Hilft, den historischen Monatsrekord richtig einzuordnen: kein Überschreiten des Paris-Ziels, aber ein deutliches Warnsignal."
+    },
+    {
+      "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "An der US-Ostküste genießen Menschen Anfang Dezember sonniges Wetter in T-Shirts, eine weiße Weihnacht in New York gilt als unwahrscheinlich. Fachleute führen das ungewöhnlich kräftige Wettermuster auf den Rekord-El-Niño zurück, der durch die Klimakrise zusätzlich angeheizt wird.",
+      "why": "Zeigt im Alltag, wie El Niño und Erderhitzung zusammen die Jahreszeiten verschieben."
+    },
+    {
+      "title": "A mild November wraps up the warmest autumn in U.S. history",
+      "url": "https://yaleclimateconnections.org/2026/12/a-mild-november-wraps-up-the-warmest-autumn-in-u-s-history/",
+      "source": "Yale Climate Connections",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Nach dem fünftwärmsten November seit Beginn der Aufzeichnungen war der Herbst 2026 der wärmste in der Geschichte der USA. Damit ist 2026 nahezu sicher das wärmste Jahr für das US-Festland seit Messbeginn.",
+      "why": "Ein weiterer nationaler Rekord in einem Jahr, das global auf neue Temperaturhöchststände zusteuert."
+    },
+    {
+      "title": "Satellite data reveals more than a hundred methane leaks in New Mexico oil fields",
+      "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
+      "source": "Yale Climate Connections",
+      "lang": "en",
+      "category": "news",
+      "summary": "Forschende haben per Satellit 166 große Methanaustritte an 121 Öl- und Gasanlagen im Perm-Becken entdeckt. Viele davon setzten offenbar weit mehr Methan frei, als die Unternehmen den Behörden gemeldet hatten.",
+      "why": "Methan ist kurzfristig ein sehr starkes Treibhausgas – unterschätzte Lecks bedeuten, dass offizielle Emissionsbilanzen der Fossilindustrie zu niedrig sind."
+    },
+    {
+      "title": "Kleiner Erfolg: Weltklimarat einigt sich auf Teilbudget",
+      "url": "https://klimareporter.de/erdsystem/kleiner-erfolg-weltklimarat-einigt-sich-auf-teilbudget",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Bei einem angespannten Online-Treffen haben sich die Staaten auf einen Teil des IPCC-Haushalts geeinigt, sodass der Weltklimarat 2027 weiterarbeiten kann. Der Streit um den Zeitplan für den nächsten Sachstandsbericht wurde jedoch nur vertagt.",
+      "why": "Ob der nächste IPCC-Bericht rechtzeitig zur globalen Bestandsaufnahme vorliegt, ist für die internationale Klimapolitik entscheidend."
+    },
+    {
+      "title": "Coal glut, rigid power system hold back China’s energy transition",
+      "url": "https://www.climatechangenews.com/2026/12/08/coal-glut-rigid-power-system-hold-back-chinas-energy-transition/",
+      "source": "Climate Home News",
+      "lang": "en",
+      "category": "news",
+      "summary": "Globale Energiekrisen geben Chinas Ausbau sauberer Energie zusätzlichen Schwung. Doch Fachleute zufolge bremsen ein Überangebot an Kohle und ein unflexibles Stromsystem den Ausstieg aus fossiler Stromerzeugung.",
+      "why": "Wie schnell China von der Kohle loskommt, entscheidet maßgeblich über den Verlauf der globalen Emissionen."
+    },
+    {
+      "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
+      "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die Reportage zeigt, wie die weltweite Nachfrage nach Nickel – unter anderem für Batterien – die indonesische Insel Kabaena binnen weniger Jahre verändert hat. Verschlammtes Küstenwasser zerstört die Lebensgrundlagen von Fischerdörfern, und besonders Frauen tragen die sozialen und wirtschaftlichen Folgen.",
+      "why": "Macht sichtbar, dass auch die Energiewende Lasten in den globalen Süden verlagern kann, wenn Rohstoffabbau ohne Rücksicht auf Betroffene erfolgt."
+    },
+    {
+      "title": "The Baaja law is a preview of Democratic betrayals",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
+      "source": "The Guardian (Judith Levine)",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die Autorin kritisiert das parteiübergreifende US-Gesetzespaket Baaja, das in der Lame-Duck-Sitzung durch den Kongress gepeitscht wurde. Es verspreche bezahlbare Preise und Jobs, liefere aber vor allem eine Lockerung von Genehmigungsverfahren, die der Umwelt massiv schaden könne – und Demokraten hätten dabei mitgemacht.",
+      "why": "Kritische Sicht darauf, wie Wirtschafts- und Infrastrukturinteressen Umweltschutz in den USA aushebeln (Meinungsbeitrag)."
+    }
+  ]
+}
