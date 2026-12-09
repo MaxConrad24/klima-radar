@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-09T02:37:57.144910+00:00",
+ "updated": "2026-12-09T16:28:21.711347+00:00",
  "sources": [
-  {
-   "name": "Klimareporter°",
-   "url": "https://www.klimareporter.de/?format=feed&type=rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "TimeoutError: The read operation timed out"
-  },
   {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
@@ -18,19 +10,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -44,7 +28,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Climate Home News",
@@ -58,7 +42,7 @@
    "url": "https://www.commondreams.org/feeds/feed.rss",
    "ok": true,
    "items": 30,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Copernicus Climate Change Service",
@@ -85,8 +69,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 69,
-   "kept": 7
+   "items": 74,
+   "kept": 5
   },
   {
    "name": "Grist",
@@ -100,14 +84,14 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Jacobin",
    "url": "https://jacobin.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Jacobin (DE)",
@@ -115,6 +99,13 @@
    "ok": true,
    "items": 15,
    "kept": 1
+  },
+  {
+   "name": "Klimareporter°",
+   "url": "https://www.klimareporter.de/?format=feed&type=rss",
+   "ok": true,
+   "items": 11,
+   "kept": 8
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -145,6 +136,13 @@
    "kept": 7
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 5
+  },
+  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -155,7 +153,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 36,
+   "items": 35,
    "kept": 10
   },
   {
@@ -177,7 +175,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "ok": true,
    "items": 80,
-   "kept": 6
+   "kept": 4
   },
   {
    "name": "ScienceDaily – Climate",
@@ -219,7 +217,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 12
+   "kept": 10
   },
   {
    "name": "Truthout",
@@ -233,7 +231,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "YouTube – Andrewism",
@@ -296,7 +294,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -316,8 +314,8 @@
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
-   "items": 48,
-   "kept": 4
+   "items": 50,
+   "kept": 7
   }
  ]
 }
