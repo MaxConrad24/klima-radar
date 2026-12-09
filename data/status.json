@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T22:22:28.591516+00:00",
+ "updated": "2026-12-09T02:37:57.144910+00:00",
  "sources": [
+  {
+   "name": "Klimareporter°",
+   "url": "https://www.klimareporter.de/?format=feed&type=rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "TimeoutError: The read operation timed out"
+  },
   {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
@@ -8,6 +16,14 @@
    "items": 0,
    "kept": 0,
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
    "name": "BBC – Science & Environment",
@@ -101,13 +117,6 @@
    "kept": 1
   },
   {
-   "name": "Klimareporter°",
-   "url": "https://www.klimareporter.de/?format=feed&type=rss",
-   "ok": true,
-   "items": 11,
-   "kept": 8
-  },
-  {
    "name": "Le Monde diplomatique (EN)",
    "url": "https://mondediplo.com/backend",
    "ok": true,
@@ -133,14 +142,7 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 9
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": true,
-   "items": 8,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Nature – Climate change",
@@ -153,8 +155,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 37,
-   "kept": 12
+   "items": 36,
+   "kept": 10
   },
   {
    "name": "RealClimate",
@@ -203,7 +205,7 @@
    "url": "https://rss.sueddeutsche.de/rss/Wissen",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "The Ecologist",

@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-08T22:22:28.591516+00:00",
- "count": 184,
+ "updated": "2026-12-09T02:37:57.144910+00:00",
+ "count": 171,
  "items": [
+  {
+   "id": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills",
+   "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
+   "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Maryland Office of People’s Counsel warns that Maryland residential electricity customers could pay an additional $10 to $20 a month beginning in June 2029 because of data center demand. The agency is basing that estimate off figures factored into an auction the regional grid operator, PJM Interconnection, is …",
+   "image": null,
+   "published": "2026-12-09T01:12:45+00:00",
+   "first_seen": "2026-12-09T02:37:57.144910+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future",
+   "title": "Pakistan’s prized palla: A marine expert on threats to the fish and its future",
+   "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In southern Pakistan’s Sindh province, few riverine species carry as much cultural and culinary weight as the palla (Tenualosa ilisha), a migratory shad known across India and Bangladesh as hilsa. Every year, adult palla enter the Indus River from the Arabian Sea to swim upstream and spawn in freshwater channels. …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08101802/Palla-7-768x512.jpeg",
+   "published": "2026-12-08T23:25:15+00:00",
+   "first_seen": "2026-12-09T02:37:57.144910+00:00"
+  },
+  {
+   "id": "https://www.sueddeutsche.de/wissen/klimawandel-zwei-grad-ziel-erderwaermung-el-nino-2026-li.3592507",
+   "title": "Klimawandel: „Verrückt“: ein Vorgeschmack auf die Zwei-Grad-Welt",
+   "url": "https://www.sueddeutsche.de/wissen/klimawandel-zwei-grad-ziel-erderwaermung-el-nino-2026-li.3592507",
+   "source": "Süddeutsche – Wissen",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Der November war weltweit erstmals mehr als zwei Grad Celsius zu warm, und noch immer sind Luft und Meere extrem erhitzt. Wie es dazu kam, und was es bedeutet.",
+   "image": null,
+   "published": "2026-12-08T22:25:04+00:00",
+   "first_seen": "2026-12-09T02:37:57.144910+00:00"
+  },
   {
    "id": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy",
    "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
@@ -1804,66 +1849,6 @@
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
-   "title": "‘A Powder Keg’: New Mexico Orders Urgent Nuclear Cleanup at Los Alamos",
-   "url": "https://www.nytimes.com/2026/12/04/climate/new-mexico-los-alamos-radioactive-waste-barrels.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The order escalates a long-running fight about waste stored at the site and follows last week’s crisis in Iowa over weapons material stored there.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/04CLI-LOS-ALAMOS-WASTE/04CLI-LOS-ALAMOS-WASTE-mediumSquareAt3X.jpg",
-   "published": "2026-12-05T02:31:01+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-   "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-   "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
-   "published": "2026-12-05T01:27:50+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls",
-   "title": "Negotiations Over Illinois Data Center Regulations Stall",
-   "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER Act, seeks to curb massive data centers’ impacts on the environment, water and energy. After it didn’t pass in the spring …",
-   "image": null,
-   "published": "2026-12-05T00:07:19+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us",
-   "title": "World Soil Day: Sustainability for the soil that sustains us",
-   "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable management of soil resources,” according to the United Nations Food and Agriculture Organization. Soils hold more carbon than the Earth’s …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160419/Earthhero.jpg",
-   "published": "2026-12-05T00:06:38+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
    "id": "https://www.nature.com/articles/s43247-026-04254-9",
    "title": "Synergistic coastal flood protection by coral reefs and mangroves",
    "url": "https://www.nature.com/articles/s43247-026-04254-9",
@@ -2332,187 +2317,6 @@
    "image": null,
    "published": "2026-12-02T07:00:00+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02838-z",
-   "title": "Global vulnerability of Indigenous children",
-   "url": "https://www.nature.com/articles/s41558-026-02838-z",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02838-z Global vulnerability of Indigenous children",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03931-1",
-   "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-   "url": "https://www.nature.com/articles/d41586-026-03931-1",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03685-w",
-   "title": "Microbes remain stable in a changing Arctic",
-   "url": "https://www.nature.com/articles/d41586-026-03685-w",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-w Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04181-9",
-   "title": "Runoff biases affect confidence in CMIP6 projections of the Colorado River flow",
-   "url": "https://www.nature.com/articles/s43247-026-04181-9",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03917-z",
-   "title": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
-   "url": "https://www.nature.com/articles/d41586-026-03917-z",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03917-z The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving seabirds and sea lions starving.",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-79497-3",
-   "title": "Two-layered deep-ocean carbon storage and Pacific–Atlantic redistribution drive glacial CO₂ drawdowns",
-   "url": "https://www.nature.com/articles/s41467-026-79497-3",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03868-5",
-   "title": "How centuries of peatland drainage have heated Earth",
-   "url": "https://www.nature.com/articles/d41586-026-03868-5",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic global warming. This induced warming …",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11359-w",
-   "title": "Stable microbial states in an unstable Arctic landscape",
-   "url": "https://www.nature.com/articles/s41586-026-11359-w",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11359-w Seven years of multi-omics analysis across thawing permafrost peatland habitats revealed strong microbiome stability under warming, maintained by dispersal and functional redundancy, highlighting habitat transitions as key future research …",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02840-5",
-   "title": "Warmer oceans and wetter monsoon",
-   "url": "https://www.nature.com/articles/s41558-026-02840-5",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02840-5 Warmer oceans and wetter monsoon",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T23:25:00.092783+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02839-y",
-   "title": "Carbon technology’s scalable deployment",
-   "url": "https://www.nature.com/articles/s41558-026-02839-y",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02839-y Carbon technology’s scalable deployment",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T23:25:00.092783+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02837-0",
-   "title": "Plant and microbial contributions to soil carbon",
-   "url": "https://www.nature.com/articles/s41558-026-02837-0",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 02 December 2026; doi:10.1038/s41558-026-02837-0 Plant and microbial contributions to soil carbon",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-06T23:25:00.092783+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03974-4",
-   "title": "Daily briefing: Super El Niño linked to mass animal die-offs",
-   "url": "https://www.nature.com/articles/d41586-026-03974-4",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03974-4 The weather event is disrupting marine food webs on a huge scale. Plus, why biologists are learning to love quantum and how eavesdropping seabirds could spot covert shipping activity.",
-   "image": null,
-   "published": "2026-12-02T00:00:00+00:00",
-   "first_seen": "2026-12-08T00:30:23.296618+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/X-i_9FMvgFQ",
