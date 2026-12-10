@@ -1,7 +1,144 @@
 {
- "updated": "2026-12-10T01:29:41.547957+00:00",
- "count": 209,
+ "updated": "2026-12-10T06:53:35.593102+00:00",
+ "count": 217,
  "items": [
+  {
+   "id": "https://jacobin.de/otto-neurath-isotype-wissenschaft-utopie",
+   "title": "Otto Neurath: Der wissenschaftliche Utopist",
+   "url": "https://jacobin.de/otto-neurath-isotype-wissenschaft-utopie/",
+   "source": "Jacobin (DE)",
+   "lang": "de",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Am 10. Dezember 1882 wurde Otto Neurath geboren. Seine politischen und pädagogischen Bemühungen, die Wissenschaft, die Wirtschaft und das Glück zu demokratisieren, erlangen in Zeiten der Klimakrise neue Relevanz.",
+   "image": "https://storage.ghost.io/c/1b/9d/1b9d5475-fc8b-4167-bce4-6d6bd12ae6ab/content/images/2026/12/Otto_Neurath-1.jpg",
+   "published": "2026-12-10T06:43:28+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "title": "UN land report: Five key takeaways for climate, food, nature and people",
+   "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-12-10T06:00:00+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species",
+   "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
+   "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In a high-altitude volcanic region of the Chilean Andes, researchers have identified a new-to-science species of scorpion that’s currently known only from a small area. Like many other scorpions, the newly described species glows under ultraviolet light, which helped researchers spot it at night. The researchers were …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan-768x512.jpg",
+   "published": "2026-12-10T05:57:52+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
+   "title": "Ghana could earn millions from verified reductions in deforestation",
+   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-768x512.jpg",
+   "published": "2026-12-10T05:15:52+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+   "title": "Global Warming Surpassed a Grim Marker in November",
+   "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
+   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-09-cli-monthly-air-anom-index/2026-12-09-cli-monthly-air-anom-index-mediumSquareAt3X-v4.png",
+   "published": "2026-12-10T03:00:29+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november",
+   "title": "The world just got its first taste of life at 2C of warming",
+   "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "November was marked by droughts, floods, and enough heat to pass a major climate milestone, according to a new report.",
+   "image": null,
+   "published": "2026-12-10T03:00:00+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/10/hotter-hell",
+   "title": "Hotter than hell",
+   "url": "https://theecologist.org/2026/dec/10/hotter-hell",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Hotter than hell Channel News brendan 10th December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-10T03:00:00+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia",
+   "title": "APP’s expanding pulp mill raises fears of more forest loss and fires in Indonesia",
+   "url": "https://news.mongabay.com/2026/12/apps-expanding-pulp-mill-raises-fears-of-more-forest-loss-and-fires-in-indonesia/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "As Indonesia’s largest pulp producer prepares to expand its flagship mill in South Sumatra, environmental groups warn that rising demand for wood could put further pressure on natural forests and peatlands already vulnerable to fires. Asia Pulp and Paper (APP) is preparing to open two new pulp lines at its mill in …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2017/07/17151338/riau_5260-768x512.jpg",
+   "published": "2026-12-10T02:26:05+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+   "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Temperatures above 40C expected across NSW by Sunday, as well as much of Victoria, South Australia and southern Queensland Five ways to beat the heatwave as temperatures hit 40C in many Australian states Get our breaking news email , free app or daily news podcast A second major heatwave of a summer that is barely …",
+   "image": "https://i.guim.co.uk/img/media/f4ec33ee9f3837d8267f095b7ab3c9143e9b8ea4/62_0_740_592/master/740.jpg?width=140&quality=85&auto=format&fit=max&s=865e66333ebf3802243cfe6521bf30ee",
+   "published": "2026-12-10T02:00:14+00:00",
+   "first_seen": "2026-12-10T06:53:35.593102+00:00"
+  },
   {
    "id": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
    "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
@@ -2492,21 +2629,6 @@
    "summary": "Der November hat einen historischen globalen Temperaturrekord gebracht. Die Erde war erstmals einen Monat lang zwei Grad wärmer als in vorindustrieller Zeit. Die Klima-Fachwelt ist alarmiert.",
    "image": null,
    "published": "2026-12-06T08:15:08+01:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
-   "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
-   "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.",
-   "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00cli-dems-top2-bltj/00cli-dems-top2-bltj-mediumSquareAt3X.jpg",
-   "published": "2026-12-06T02:33:41+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
