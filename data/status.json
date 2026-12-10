@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:28:21.711347+00:00",
+ "updated": "2026-12-10T01:29:41.547957+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -14,7 +14,7 @@
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 40,
-   "kept": 2
+   "kept": 6
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -42,7 +42,7 @@
    "url": "https://www.commondreams.org/feeds/feed.rss",
    "ok": true,
    "items": 30,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Copernicus Climate Change Service",
@@ -84,7 +84,7 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Jacobin",
@@ -133,7 +133,7 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Nature Climate Change",
@@ -153,8 +153,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 35,
-   "kept": 10
+   "items": 33,
+   "kept": 9
   },
   {
    "name": "RealClimate",
@@ -174,8 +174,8 @@
    "name": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "ok": true,
-   "items": 80,
-   "kept": 4
+   "items": 38,
+   "kept": 2
   },
   {
    "name": "ScienceDaily – Climate",
@@ -196,7 +196,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -231,7 +231,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 10
   },
   {
    "name": "YouTube – Andrewism",

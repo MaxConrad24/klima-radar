@@ -1,7 +1,203 @@
 {
- "updated": "2026-12-09T16:28:21.711347+00:00",
- "count": 188,
+ "updated": "2026-12-10T01:29:41.547957+00:00",
+ "count": 209,
  "items": [
+  {
+   "id": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
+   "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+   "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+   "published": "2026-12-10T00:31:09+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+   "title": "Why this super El Niño is raising new questions about our changing climate",
+   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-10T00:27:23+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+   "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
+   "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Global temperatures expected to average 1.7C above pre-industrial levels, with El Niño adding to warming caused by greenhouse gasses Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said. Prof Adam Scaife, who leads the …",
+   "image": "https://i.guim.co.uk/img/media/397f3fbd9a5eafda5dc75ddd47da2b28e750f7f0/540_0_5419_4335/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=bbfb30db5d184bb2f88127d62ca306a7",
+   "published": "2026-12-10T00:01:12+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/burkina-faso-withdraws-from-extractive-industries-transparency-group",
+   "title": "Burkina Faso withdraws from extractive industries transparency group",
+   "url": "https://news.mongabay.com/short-article/2026/12/burkina-faso-withdraws-from-extractive-industries-transparency-group/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Burkina Faso, a Western African country, has withdrawn from the Extractive Industries Transparency Initiative (EITI), an international organization that promotes revenue transparency in the management of natural resources. “This decision is part of the ongoing institutional reorganization, aimed at strengthening …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09185303/image2_R11-768x512.jpg",
+   "published": "2026-12-09T23:07:19+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage",
+   "title": "Dugongs could play a surprising role in boosting marine carbon storage",
+   "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Dugongs glide through the warm, shallow waters of the Persian Gulf, steering their rotund bodies with smooth sweeps of their paddle-like flippers. Like their manatee cousins, they are often called sea cows and spend much of their days grazing in the seagrass meadows off the coast of Bahrain, their broad, bristly …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09203323/Dugongs_Photo3-768x512.jpg",
+   "published": "2026-12-09T20:37:08+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/human-rights-must-be-at-the-center-of-climate-and-biodiversity-agreements-commentary",
+   "title": "Human rights must be at the center of climate and biodiversity agreements (commentary)",
+   "url": "https://news.mongabay.com/2026/12/human-rights-must-be-at-the-center-of-climate-and-biodiversity-agreements-commentary/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "I recently participated at the Conferences of the Parties (COPs) on biodiversity and climate change, and witnessed increasing resistance — and even backward movement from past advances — toward expressly including human rights in these agreements, especially the human right to a healthy environment. So, while a triple …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03094755/WhatsApp-Image-2026-11-24-at-11.55.53-768x512.jpeg",
+   "published": "2026-12-09T20:07:39+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://truthout.org/video/climate-scholar-speaks-out-after-being-deported-by-france-and-barred-from-the-uk",
+   "title": "Climate Scholar Speaks Out After Being Deported by France and Barred From the UK",
+   "url": "https://truthout.org/video/climate-scholar-speaks-out-after-being-deported-by-france-and-barred-from-the-uk/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "“This is part of a slide into ever more authoritarian politics in Europe and beyond,” says Andreas Malm.",
+   "image": "https://truthout.org/app/uploads/2026/12/SEG3-guest-split3-1200x900.jpg",
+   "published": "2026-12-09T19:53:19+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access",
+   "title": "Trump Administration Takes Landowners to Court Over Big Bend Wall",
+   "url": "https://insideclimatenews.org/news/09122026/trump-administration-sues-landowners-over-border-wall-access/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "EL PASO, Texas—The Trump administration is seeking access to seven properties along the Rio Grande in Texas’ Big Bend region for border wall surveying, according to recent legal filings. The Department of Justice filed the first condemnation suit Thursday against Concepcion Prieto, an 88-year-old veteran, as reported …",
+   "image": null,
+   "published": "2026-12-09T18:52:49+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds",
+   "title": "Chemical exposure can change a zebrafish’s personality, study finds",
+   "url": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Exposure to contaminants in wildlife can have a range of impacts from deformities to reduced fertility and death. Now, a recent study of zebrafish has found that chemical exposure can also produce a more subtle impact – changes to personality. “When you tell people that fish have personality, usually you get people …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09184754/Zebrafish_26436913602-768x512.jpg",
+   "published": "2026-12-09T18:48:56+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/un-noviembre-templado-pone-fin-al-otono-mas-calido-de-la-historia-de-estados-unidos",
+   "title": "Un noviembre templado pone fin al otoño más cálido de la historia de Estados Unidos",
+   "url": "https://yaleclimateconnections.org/2026/12/un-noviembre-templado-pone-fin-al-otono-mas-calido-de-la-historia-de-estados-unidos/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Tras el quinto noviembre más cálido desde que se tienen registros, es casi seguro que 2026 será el año más cálido jamás registrado en los Estados Unidos continentales.",
+   "image": null,
+   "published": "2026-12-09T18:20:07+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21",
+   "title": "Erderwärmung oder Abkühlung vom Atlantik – welcher Effekt wirkt in Europa stärker?",
+   "url": "https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Eine schwächere Atlantikströmung könnte für kalte Luft in Europa sorgen mit potenziell gravierenden Folgen. Eine neue Studie beschreibt, was dagegen spricht – und gibt trotzdem keine Entwarnung.",
+   "image": "https://cdn.prod.www.spiegel.de/images/b85663b8-6ff9-47a1-bc6f-04f21b53063f_w520_r2.08_fpx67.4_fpy50.98.jpg",
+   "published": "2026-12-09T18:07:00+01:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record",
+   "title": "Earth just set a ‘gobsmacking’ new heat record",
+   "url": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "November 2026 is the first month to exceed 2°C above pre-industrial levels.",
+   "image": null,
+   "published": "2026-12-09T17:21:20+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city",
+   "title": "Storms tear through Paraguay’s capital, killing at least 8 and cutting power to most of the city",
+   "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "SANTIAGO, Chile (AP) — Rescuers searched for survivors and crews cleared hundreds of toppled trees Wednesday after violent storms tore through central Paraguay, killing at least eight people and leaving most of the capital without power. Most victims died under falling trees or collapsing buildings, including at least …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09171239/AP26343512396818-768x512.jpg",
+   "published": "2026-12-09T17:17:12+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
   {
    "id": "https://taz.de/Einigung-beim-EEG/!6237232",
    "title": "Einigung beim EEG: Leichte Bremse für Ökostrom",
@@ -16,6 +212,38 @@
    "image": "https://taz.de/picture/8915169/948/42612669.jpeg",
    "published": "2026-12-09T16:39:00+01:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum",
+   "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
+   "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "In mid-August, Hurricane Lala roared along the western coast of Hawai‘i, the big island in the archipelago. It didn’t make landfall, but it triggered flash floods and mudslides that ripped more than a hundred homes away from their foundations. The storm also knocked down powerlines, plunging thousands of households …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09112620/BANNER-a.-%C2%A9-Neptune-X-JuanfraGarcia-Ruiz-Esparza-original-768x512.jpg",
+   "published": "2026-12-09T16:32:10+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas",
+   "title": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas",
+   "url": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Passara, SRI LANKA – When Cyclone Ditwah struck Sri Lanka in November 2025, the most devastating impact was experienced by the island’s Central Highlands. Though Vimalakumar Vishviya, a resident of Passara, a small town in the region’s Badulla district, was fortunate enough to escape a landslide, her house was left …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09152343/1-Landslides-768x512.jpg",
+   "published": "2026-12-09T16:26:37+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/q_A1L_unBgI",
@@ -93,6 +321,21 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
+   "id": "https://www.commondreams.org/newswire/the-uns-integrity-is-at-stake-macron-and-burnham-urged-to-reject-nusseibehs-un-leadership-bid-over-climate-and-human-rights-concerns",
+   "title": "The UN’s integrity is at stake: Macron and Burnham urged to reject Nusseibeh’s UN leadership bid over climate and human rights concerns",
+   "url": "https://www.commondreams.org/newswire/the-uns-integrity-is-at-stake-macron-and-burnham-urged-to-reject-nusseibehs-un-leadership-bid-over-climate-and-human-rights-concerns",
+   "source": "Common Dreams",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Ahead of the next straw poll reportedly planned to take place within the week (opens in a new tab) , 350.org is urging French President Emmanuel Macron and UK Prime Minister Andy Burnham to oppose Lana Nusseibeh’s bid to become the next United Nations Secretary-General, citing grave concerns (opens in a new tab) about …",
+   "image": null,
+   "published": "2026-12-09T14:39:48+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
    "id": "https://www.commondreams.org/newswire/greenpeace-nordic-and-clientearth-are-taking-equinor-to-court-over-global-oil-and-gas-expansion",
    "title": "Greenpeace Nordic and ClientEarth are taking Equinor to court over global oil and gas expansion",
    "url": "https://www.commondreams.org/newswire/greenpeace-nordic-and-clientearth-are-taking-equinor-to-court-over-global-oil-and-gas-expansion",
@@ -109,7 +352,7 @@
   },
   {
    "id": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
-   "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why",
+   "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why | Greg Jericho",
    "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
    "source": "The Guardian – Climate crisis",
    "lang": "en",
@@ -124,7 +367,7 @@
   },
   {
    "id": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation",
-   "title": "In Brazil, restoration projects helps communities lead on conservation",
+   "title": "In Brazil, restoration projects help communities lead on conservation",
    "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
    "source": "Mongabay",
    "lang": "en",
@@ -348,6 +591,36 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R",
+   "title": "CI chondrite carbonates record redox-controlled fluid evolution",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
+   "image": null,
+   "published": "2026-12-09T08:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R",
+   "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
+   "image": null,
+   "published": "2026-12-09T08:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
    "id": "https://taz.de/Klimaschutz-in-Europa/!6236956",
    "title": "Klimaschutz in Europa: Das EU-Parlament rettet den Emissionshandel – vorerst",
    "url": "https://taz.de/Klimaschutz-in-Europa/!6236956/",
@@ -497,6 +770,81 @@
    "image": null,
    "published": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11361-2",
+   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "url": "https://www.nature.com/articles/s41586-026-11361-2",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11361-2 End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
+   "image": null,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03617-8",
+   "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+   "url": "https://www.nature.com/articles/d41586-026-03617-8",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
+   "image": null,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11296-8",
+   "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11296-8",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11296-8 A positional-selective molecular enrichment strategy is used to stabilize wide-bandgap perovskites for high-performance perovskite/silicon tandem solar modules, supporting standard-compliant tandem vehicle-integrated photovoltaics as an …",
+   "image": null,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11307-8",
+   "title": "Reaction-generated Zn 3 (OH) 3 –Cu interfaces for CO 2 hydrogenation to methanol",
+   "url": "https://www.nature.com/articles/s41586-026-11307-8",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11307-8 An integrated approach shows that water in CO2 hydrogenation to methanol converts Zn in a CuZn catalyst surface into mobile Zn3(OH)3 motifs, forming a Zn3(OH)3–Cu interface as the active site.",
+   "image": null,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11444-0",
+   "title": "Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu",
+   "url": "https://www.nature.com/articles/s41586-026-11444-0",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11444-0 Mercury elemental and isotopic measurements from samples of the Ryugu and Bennu asteroids reveal differences between non-carbonaceous and carbonaceous meteorites, which can be used to trace the origin and evolution of Earth’s volatile inventory.",
+   "image": null,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-10T01:29:41.547957+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future",
@@ -1203,7 +1551,7 @@
    "tags": [
     "wissenschaft"
    ],
-   "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04018-7 The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
+   "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04018-7 The Arctic Report Card, which lost US government support this year, also describes the first ocean basin with extensive acidification.",
    "image": null,
    "published": "2026-12-08T00:00:00+00:00",
    "first_seen": "2026-12-08T22:22:28.591516+00:00"
@@ -1922,13 +2270,13 @@
    "id": "https://www.nature.com/articles/d41586-026-03736-2",
    "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
    "url": "https://www.nature.com/articles/d41586-026-03736-2",
-   "source": "Nature",
+   "source": "Nature – Climate change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03736-2 Mohan Bahadur Chand is part of Nature’s 10, a list of people who shaped science in 2026.",
+   "summary": "",
    "image": null,
    "published": "2026-12-07T00:00:00+00:00",
    "first_seen": "2026-12-08T00:30:23.296618+00:00"
@@ -1953,14 +2301,14 @@
    "id": "https://www.nature.com/articles/d41586-026-03731-7",
    "title": "This climate scientist provided cool guidance amid record heat",
    "url": "https://www.nature.com/articles/d41586-026-03731-7",
-   "source": "Nature",
+   "source": "Nature – Climate change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft",
     "extremwetter"
    ],
-   "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03731-7 Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026.",
+   "summary": "",
    "image": null,
    "published": "2026-12-07T00:00:00+00:00",
    "first_seen": "2026-12-08T00:30:23.296618+00:00"
@@ -2175,21 +2523,6 @@
    "summary": "",
    "image": null,
    "published": "2026-12-06T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-   "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-   "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
-   "published": "2026-12-05T19:43:38+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
@@ -2524,21 +2857,6 @@
    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
    "image": null,
    "published": "2026-12-03T04:05:18-08:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41561-026-02134-7",
-   "title": "Warm–wet extremes shift from mitigating to accelerating Greenland surface melt",
-   "url": "https://www.nature.com/articles/s41561-026-02134-7",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-03T00:00:00+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
