@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T11:20:00+01:00",
-  "lede": "Die Nachwirkungen des ersten Monats über zwei Grad prägen auch heute die Lage: Während an der US-Ostküste im Dezember T-Shirt-Wetter herrscht und die USA den wärmsten Herbst ihrer Geschichte bilanzieren, ordnet die deutsche Presse den Rekord-November als Vorgeschmack auf eine Zwei-Grad-Welt ein. Der vom Menschen verstärkte Rekord-El-Niño hält dabei weiter an.\n\nDie Wissenschaft liefert ernüchternde Befunde aus mehreren Erdsystemen: Die Arktis war 2026 so grün wie nie, ein erstes Meeresbecken gilt als versauert, das Aussterberisiko riffbildender Korallen wächst, und in Indien treiben Treibhausgase inzwischen stärker als Aerosole die gefährliche feuchte Hitze. Carbon Brief erklärt, wie die Erwärmung die natürlichen Kohlenstoffsenken schwächt – und Satellitendaten entlarven unterschätzte Methanlecks der Ölindustrie.\n\nPolitisch bleibt es zäh: Der Weltklimarat hat sich nur auf ein Teilbudget geeinigt, Chinas Energiewende hängt an Kohleüberschuss und starren Netzen. Zwei Beiträge zeigen, wer die Kosten trägt – Frauen auf einer indonesischen Nickelinsel und die Umwelt in einem US-Gesetzespaket, das Genehmigungsverfahren aufweicht.",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:25:00+01:00",
+  "lede": "Nach dem ersten Monat über zwei Grad richtet sich der Blick nach vorn: Das britische Met Office hält es für praktisch sicher, dass 2027 das heißeste Jahr seit Messbeginn wird – mit einer Mitte-Schätzung von rund 1,7 Grad über vorindustriellem Niveau. Gleichzeitig zeigen die neuen Carbon-Majors-Daten, wer an diesem Trend verdient: Die Emissionen der größten Öl-, Gas-, Kohle- und Zementkonzerne erreichten 2025 einen Rekord, angeführt von Staatskonzernen.\n\nWissenschaftlich interessant ist eine Nature-Studie, nach der eine schwächere Atlantikzirkulation große Teile Europas in einer sich erwärmenden Welt wohl nicht abkühlen wird – also kein Gegengewicht zur Erhitzung. Der neue Global Land Outlook der UN beschreibt, wie schnell Böden weltweit degradieren. Die Folgen des Rekord-El-Niño zeigen sich derweil in tödlichen Unwettern in Paraguay und einer gefährlichen Hitzewelle in Ostaustralien.\n\nPolitisch ist das Bild gemischt: Das EU-Parlament rettet den Emissionshandel vorerst, allerdings mit mehr Gratiszertifikaten; in Berlin fallen die EEG-Einschnitte milder aus als von Ministerin Reiche geplant. Vor Gericht wird es für Klimasünder enger – in Neuseeland kippte der High Court den Emissionsplan der Regierung, in Norwegen soll Equinor wegen seiner Expansion verklagt werden.",
   "items": [
     {
-      "title": "Fast-warming Arctic sets record for greenness in 2026",
-      "url": "https://www.nature.com/articles/d41586-026-04018-7",
+      "title": "2027: Heading for a global temperature record",
+      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+      "source": "Met Office",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Der britische Wetterdienst erwartet für 2027 eine globale Mitteltemperatur von 1,58 bis 1,82 Grad über dem Niveau von 1850–1900, mit 1,70 Grad als zentraler Schätzung. Damit würde der bisherige Rekord von 2024 (1,55 Grad) deutlich übertroffen. Treiber ist der stärkste El Niño der Messgeschichte auf dem Fundament der steigenden Treibhausgaskonzentration.",
+      "why": "Die Prognose zeigt, dass der Zwei-Grad-November kein Ausreißer war, sondern ein Jahr mit Rekordwärme einleitet."
+    },
+    {
+      "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "url": "https://www.nature.com/articles/s41586-026-11361-2",
       "source": "Nature",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Der diesjährige Arctic Report Card zeigt, dass die Vegetation in der Arktis 2026 einen Rekordwert erreicht hat – ein Zeichen der rasanten Erwärmung im hohen Norden. Zudem beschreibt der Bericht erstmals ein ganzes Meeresbecken als versauert. Bemerkenswert: Der Bericht erschien, obwohl die US-Regierung ihre Unterstützung in diesem Jahr gestrichen hat.",
-      "why": "Die Arktis erwärmt sich mehrfach schneller als der globale Durchschnitt; ihre Veränderungen wirken auf Meeresspiegel, Wetter und Kohlenstoffkreislauf weltweit zurück."
+      "summary": "Die neue Studie untersucht, ob eine sich abschwächende Atlantische Umwälzströmung die Erwärmung Europas ausgleichen könnte. Ergebnis laut Titel: Für große Teile des Kontinents überwiegt die treibhausgasbedingte Erwärmung den kühlenden Effekt einer schwächeren Strömung. Die Arbeit erscheint zeitgleich mit Warnungen Islands, ein Kollaps der Strömung sei eine existenzielle Bedrohung.",
+      "why": "Räumt mit der verbreiteten Vorstellung auf, eine schwächere AMOC könne Europa vor der Erhitzung bewahren."
     },
     {
-      "title": "Accelerating extinction risk for reef-building corals",
-      "url": "https://www.nature.com/articles/d41586-026-03618-7",
-      "source": "Nature",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Eine Auswertung von rund 25 Jahren an Gefährdungseinstufungen zeigt, dass das Aussterberisiko riffbildender Korallen weltweit deutlich zunimmt. Hauptgrund sind Meereshitzewellen und Versauerung durch steigende CO2-Konzentrationen. Die Autoren sehen darin einen weiteren dringlichen Grund für rasche Emissionssenkungen.",
-      "why": "Korallenriffe sind Lebensgrundlage für Hunderte Millionen Menschen und gehören zu den ersten Ökosystemen, die bei 1,5 bis 2 Grad großflächig verloren gehen."
-    },
-    {
-      "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
-      "url": "https://www.nature.com/articles/s43247-026-04182-8",
-      "source": "Communications Earth & Environment",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Die Studie untersucht, was die Schwankungen feuchter Hitze – also der Kombination aus Temperatur und Luftfeuchte – während des indischen Sommermonsuns antreibt. Ihr Ergebnis: Der Einfluss der Treibhausgase hat den kühlenden Effekt von Aerosolen inzwischen überholt. Damit dürfte gesundheitsgefährdende Schwülhitze in Indien weiter zunehmen, zumal Luftreinhaltung die Aerosolkühlung weiter verringert.",
-      "why": "Feuchte Hitze ist für den menschlichen Körper besonders gefährlich und betrifft in Indien Hunderte Millionen Menschen, die oft im Freien arbeiten."
-    },
-    {
-      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "title": "UN land report: Five key takeaways for climate, food, nature and people",
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
       "source": "Carbon Brief",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Ein interaktiver Erklärtext von Carbon Brief zeigt, wie Ozeane, Wälder und Böden jedes Jahr einen großen Teil der menschengemachten CO2-Emissionen aufnehmen. Er erläutert, wie Hitze, Dürren und Brände diese natürlichen Senken zunehmend schwächen. Damit wächst das Risiko, dass mehr CO2 in der Atmosphäre verbleibt als bisher angenommen.",
-      "why": "Schwächere Senken verkleinern das verbleibende CO2-Budget – ein zentraler, oft unterschätzter Faktor für alle Klimaziele."
+      "summary": "Die UN-Wüstenkonvention hat in Abu Dhabi die dritte Ausgabe des Global Land Outlook vorgestellt. Mindestens ein Viertel der Landfläche gilt als degradiert, und jedes Jahr kommen mindestens 100 Millionen Hektar hinzu; Wüstenbildung und Dürre kosten laut Bericht rund 878 Milliarden Dollar jährlich. Etwa 1,7 Milliarden Menschen leben in Regionen, in denen geschädigte Böden bereits die Ernten drücken.",
+      "why": "Verbindet Klimakrise, Ernährungssicherheit und Armut – und betont, dass technische Lösungen allein nicht reichen."
     },
     {
-      "title": "Klimawandel: „Verrückt“: ein Vorgeschmack auf die Zwei-Grad-Welt",
-      "url": "https://www.sueddeutsche.de/wissen/klimawandel-zwei-grad-ziel-erderwaermung-el-nino-2026-li.3592507",
-      "source": "Süddeutsche Zeitung",
-      "lang": "de",
-      "category": "news",
-      "summary": "Die SZ ordnet ein, warum der November 2026 weltweit erstmals mehr als zwei Grad wärmer war als in vorindustrieller Zeit. Der Text beschreibt das Zusammenspiel aus langfristiger Erwärmung und dem außergewöhnlich starken El Niño. Und er fragt, was dieser Monat über die Welt verrät, auf die wir zusteuern.",
-      "why": "Hilft, den historischen Monatsrekord richtig einzuordnen: kein Überschreiten des Paris-Ziels, aber ein deutliches Warnsignal."
+      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay",
+      "source": "Al Jazeera",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Ein nächtliches Unwetter mit Böen von über 100 km/h hat in Paraguay mindestens elf Menschen getötet, vor allem durch umstürzende Bäume, einstürzende Häuser und herabfallende Stromleitungen. Rund 80 Prozent des Großraums Asunción waren ohne Strom, etwa 800.000 Menschen ohne Trinkwasser. Der Präsident rief einen 30-tägigen Notstand aus, weitere Stürme sind angekündigt.",
+      "why": "Eines von mehreren schweren Wetterereignissen in Südamerika während des Rekord-El-Niño."
     },
     {
-      "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-      "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
+      "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
       "source": "The Guardian",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "An der US-Ostküste genießen Menschen Anfang Dezember sonniges Wetter in T-Shirts, eine weiße Weihnacht in New York gilt als unwahrscheinlich. Fachleute führen das ungewöhnlich kräftige Wettermuster auf den Rekord-El-Niño zurück, der durch die Klimakrise zusätzlich angeheizt wird.",
-      "why": "Zeigt im Alltag, wie El Niño und Erderhitzung zusammen die Jahreszeiten verschieben."
+      "summary": "Für die östlichen Bundesstaaten Australiens wird eine außergewöhnliche und gefährliche Hitzewelle vorhergesagt. Behörden warnen vor erheblichen Gesundheitsrisiken, noch bevor der Hochsommer überhaupt begonnen hat.",
+      "why": "Frühe Extremhitze auf der Südhalbkugel passt ins Bild eines vom El Niño zusätzlich aufgeheizten Klimasystems."
     },
     {
-      "title": "A mild November wraps up the warmest autumn in U.S. history",
-      "url": "https://yaleclimateconnections.org/2026/12/a-mild-november-wraps-up-the-warmest-autumn-in-u-s-history/",
-      "source": "Yale Climate Connections",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Nach dem fünftwärmsten November seit Beginn der Aufzeichnungen war der Herbst 2026 der wärmste in der Geschichte der USA. Damit ist 2026 nahezu sicher das wärmste Jahr für das US-Festland seit Messbeginn.",
-      "why": "Ein weiterer nationaler Rekord in einem Jahr, das global auf neue Temperaturhöchststände zusteuert."
-    },
-    {
-      "title": "Satellite data reveals more than a hundred methane leaks in New Mexico oil fields",
-      "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
-      "source": "Yale Climate Connections",
+      "title": "Carbon Majors: 2025 Data Update",
+      "url": "https://influencemap.org/briefing/Carbon-Majors-2025-Data-Update-40872",
+      "source": "InfluenceMap",
       "lang": "en",
       "category": "news",
-      "summary": "Forschende haben per Satellit 166 große Methanaustritte an 121 Öl- und Gasanlagen im Perm-Becken entdeckt. Viele davon setzten offenbar weit mehr Methan frei, als die Unternehmen den Behörden gemeldet hatten.",
-      "why": "Methan ist kurzfristig ein sehr starkes Treibhausgas – unterschätzte Lecks bedeuten, dass offizielle Emissionsbilanzen der Fossilindustrie zu niedrig sind."
+      "summary": "Die Carbon-Majors-Datenbank ordnet 160 großen Öl-, Gas-, Kohle- und Zementproduzenten für 2025 Emissionen von 35 Gigatonnen CO2-Äquivalent zu – der höchste Wert seit Beginn der Erfassung. Nur 33 Unternehmen stehen für mehr als die Hälfte der globalen fossilen Emissionen, die zehn größten sind allesamt Staatskonzerne wie Saudi Aramco und Coal India. Emissionen aus Gas stiegen seit 2015 um mehr als zehn Prozent, aus Kohle um rund sieben Prozent.",
+      "why": "Macht sichtbar, dass sich die Verantwortung für die Erhitzung auf eine kleine Zahl von Konzernen konzentriert – Grundlage für Klimaklagen."
     },
     {
-      "title": "Kleiner Erfolg: Weltklimarat einigt sich auf Teilbudget",
-      "url": "https://klimareporter.de/erdsystem/kleiner-erfolg-weltklimarat-einigt-sich-auf-teilbudget",
-      "source": "Klimareporter°",
+      "title": "Klimaschutz in Europa: Das EU-Parlament rettet den Emissionshandel – vorerst",
+      "url": "https://taz.de/Klimaschutz-in-Europa/!6236956/",
+      "source": "taz",
       "lang": "de",
       "category": "news",
-      "summary": "Bei einem angespannten Online-Treffen haben sich die Staaten auf einen Teil des IPCC-Haushalts geeinigt, sodass der Weltklimarat 2027 weiterarbeiten kann. Der Streit um den Zeitplan für den nächsten Sachstandsbericht wurde jedoch nur vertagt.",
-      "why": "Ob der nächste IPCC-Bericht rechtzeitig zur globalen Bestandsaufnahme vorliegt, ist für die internationale Klimapolitik entscheidend."
+      "summary": "Der Umweltausschuss des EU-Parlaments will den Emissionshandel für die Industrie etwas billiger machen, die Emissionen aber schneller senken. Unternehmen sollen 225 Millionen kostenlose Zertifikate mehr erhalten als von der Kommission geplant, was rund 25 Milliarden Euro entspricht. Plenum und Ministerrat müssen noch zustimmen, Umweltverbände fürchten eine weitere Verwässerung.",
+      "why": "Der Emissionshandel ist das zentrale Klimainstrument der EU – sein Schicksal entscheidet über die Klimaziele 2040."
     },
     {
-      "title": "Coal glut, rigid power system hold back China’s energy transition",
-      "url": "https://www.climatechangenews.com/2026/12/08/coal-glut-rigid-power-system-hold-back-chinas-energy-transition/",
-      "source": "Climate Home News",
+      "title": "Einigung beim EEG: Leichte Bremse für Ökostrom",
+      "url": "https://taz.de/Einigung-beim-EEG/!6237232/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Union und SPD haben sich auf Änderungen am Erneuerbare-Energien-Gesetz geeinigt, die milder ausfallen als von Wirtschaftsministerin Reiche ursprünglich vorgesehen. Kleine Dach-Solaranlagen erhalten ab 2027 eine sinkende Vergütung, die bis 2030 auf sechs Cent pro Kilowattstunde fällt; große Wind- und Solarparks dürfen künftig etwas weniger Strom einspeisen. Biogas wird dagegen besser gefördert.",
+      "why": "Zeigt, wie stark die Bundesregierung den Ausbau der Erneuerbaren bremst – und wo das Parlament gegensteuert."
+    },
+    {
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "source": "The Guardian",
       "lang": "en",
       "category": "news",
-      "summary": "Globale Energiekrisen geben Chinas Ausbau sauberer Energie zusätzlichen Schwung. Doch Fachleute zufolge bremsen ein Überangebot an Kohle und ein unflexibles Stromsystem den Ausstieg aus fossiler Stromerzeugung.",
-      "why": "Wie schnell China von der Kohle loskommt, entscheidet maßgeblich über den Verlauf der globalen Emissionen."
+      "summary": "Neuseelands High Court hat den Emissionsminderungsplan der Regierung für rechtswidrig erklärt, weil er zu vage sei. Geklagt hatten die Gruppen Lawyers for Climate Action NZ und Environmental Law Initiative, die dem Plan vorwarfen, sich auf Technologie und Aufforstung zu verlassen statt auf konkrete Minderungen.",
+      "why": "Ein weiteres Urteil, das Regierungen verpflichtet, Klimapläne mit nachprüfbaren Maßnahmen zu unterlegen."
     },
     {
-      "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
-      "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
-      "source": "Mongabay",
+      "title": "Greenpeace Nordic and ClientEarth are taking Equinor to court over global oil and gas expansion",
+      "url": "https://www.commondreams.org/newswire/greenpeace-nordic-and-clientearth-are-taking-equinor-to-court-over-global-oil-and-gas-expansion",
+      "source": "Common Dreams (Pressemitteilung)",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Die Reportage zeigt, wie die weltweite Nachfrage nach Nickel – unter anderem für Batterien – die indonesische Insel Kabaena binnen weniger Jahre verändert hat. Verschlammtes Küstenwasser zerstört die Lebensgrundlagen von Fischerdörfern, und besonders Frauen tragen die sozialen und wirtschaftlichen Folgen.",
-      "why": "Macht sichtbar, dass auch die Energiewende Lasten in den globalen Süden verlagern kann, wenn Rohstoffabbau ohne Rücksicht auf Betroffene erfolgt."
+      "category": "news",
+      "summary": "Greenpeace Nordic und ClientEarth wollen den norwegischen Staatskonzern Equinor vor norwegischen Gerichten verklagen. Sie argumentieren, das Unternehmen handle fahrlässig, wenn es trotz bekannter Schäden neue Öl- und Gasprojekte entwickle, und stützen sich auf das norwegische Haftungsrecht. Ziel ist ein Stopp neuer fossiler Projekte.",
+      "why": "Neuer Ansatz der Klimaklagen: Konzerne nicht für Emissionen, sondern für ihre Expansionspläne haftbar machen."
     },
     {
-      "title": "The Baaja law is a preview of Democratic betrayals",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-      "source": "The Guardian (Judith Levine)",
+      "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why",
+      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
+      "source": "The Guardian (Greg Jericho)",
       "lang": "en",
       "category": "analyse",
-      "summary": "Die Autorin kritisiert das parteiübergreifende US-Gesetzespaket Baaja, das in der Lame-Duck-Sitzung durch den Kongress gepeitscht wurde. Es verspreche bezahlbare Preise und Jobs, liefere aber vor allem eine Lockerung von Genehmigungsverfahren, die der Umwelt massiv schaden könne – und Demokraten hätten dabei mitgemacht.",
-      "why": "Kritische Sicht darauf, wie Wirtschafts- und Infrastrukturinteressen Umweltschutz in den USA aushebeln (Meinungsbeitrag)."
+      "summary": "Der Ökonom Greg Jericho kritisiert, dass Australiens Labor-Regierung ihre jüngsten Emissionsdaten ohne Aufmerksamkeit veröffentlicht habe. Er argumentiert, die Zahlen zeigten, wie wenig die Klimapolitik des Kohle- und Gasexporteurs tatsächlich bewirke.",
+      "why": "Ökonomische Kritik an der Kluft zwischen Klimarhetorik und fossiler Exportwirtschaft (Meinungsbeitrag)."
+    },
+    {
+      "title": "A cleaner future for ships?",
+      "url": "https://www.youtube.com/shorts/q_A1L_unBgI",
+      "source": "YouTube – DW Planet A",
+      "lang": "en",
+      "category": "video",
+      "summary": "Das Kurzvideo der DW-Klimaredaktion fragt, wie die Schifffahrt ihre Emissionen senken könnte. Es passt zur Nachricht, dass die Staaten das geplante globale Klimaabkommen für die Seefahrt vorerst auf Eis gelegt haben.",
+      "why": "Kompakter Einstieg in einen Sektor, dessen Klimaregulierung gerade gescheitert ist."
     }
   ]
 }
