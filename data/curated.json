@@ -1,115 +1,97 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:25:00+01:00",
-  "lede": "Nach dem ersten Monat über zwei Grad richtet sich der Blick nach vorn: Das britische Met Office hält es für praktisch sicher, dass 2027 das heißeste Jahr seit Messbeginn wird – mit einer Mitte-Schätzung von rund 1,7 Grad über vorindustriellem Niveau. Gleichzeitig zeigen die neuen Carbon-Majors-Daten, wer an diesem Trend verdient: Die Emissionen der größten Öl-, Gas-, Kohle- und Zementkonzerne erreichten 2025 einen Rekord, angeführt von Staatskonzernen.\n\nWissenschaftlich interessant ist eine Nature-Studie, nach der eine schwächere Atlantikzirkulation große Teile Europas in einer sich erwärmenden Welt wohl nicht abkühlen wird – also kein Gegengewicht zur Erhitzung. Der neue Global Land Outlook der UN beschreibt, wie schnell Böden weltweit degradieren. Die Folgen des Rekord-El-Niño zeigen sich derweil in tödlichen Unwettern in Paraguay und einer gefährlichen Hitzewelle in Ostaustralien.\n\nPolitisch ist das Bild gemischt: Das EU-Parlament rettet den Emissionshandel vorerst, allerdings mit mehr Gratiszertifikaten; in Berlin fallen die EEG-Einschnitte milder aus als von Ministerin Reiche geplant. Vor Gericht wird es für Klimasünder enger – in Neuseeland kippte der High Court den Emissionsplan der Regierung, in Norwegen soll Equinor wegen seiner Expansion verklagt werden.",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:55:00+01:00",
+  "lede": "Im Indischen Ozean wird es heute ernst: Zyklon Kaani soll im Laufe des Tages über die Malediven ziehen – laut Prognosen könnte es der erste schwere Wirbelsturm seit fast 150 Jahren sein, der das flache Inselreich trifft. Der Präsident hat bereits den Katastrophenfall ausgerufen. Ein Zyklon so nah am Äquator – parallel zu einem Schwestersturm auf der Südhalbkugel – passt ins Bild eines Rekord-El-Niño auf einem ohnehin stark aufgeheizten Planeten.\n\nWie lange die Folgen menschlicher Eingriffe nachwirken, zeigt die Wissenschaft: Laut einer Nature-Studie geht schon heute knapp drei Prozent der menschengemachten Erwärmung auf trockengelegte Moore zurück – und sie geben weiter CO2 ab, solange sie nicht wiedervernässt werden. Großbritannien bilanziert unterdessen die schlechteste Ernte seit Beginn der Aufzeichnungen, Kalifornien rüstet sich für die nächste warme Meereswelle an seiner Küste.\n\nPolitisch geht es um Geld und Abhängigkeiten: In Deutschland streiten Ministerien und Versicherer, wer künftige Elementarschäden zahlt, und Fachleute warnen davor, beim Gas von Russland in die Abhängigkeit von US-Flüssiggas zu rutschen. Wer die Rechnung der Klimakrise trägt, zeigen auch Pazifikgemeinden, die umsiedeln müssen, aber kaum Klimafinanzierung erhalten – und afrikanische Stimmen, die beim Rohstoffhunger der Energiewende Souveränität einfordern.",
   "items": [
     {
-      "title": "2027: Heading for a global temperature record",
-      "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
-      "source": "Met Office",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Der britische Wetterdienst erwartet für 2027 eine globale Mitteltemperatur von 1,58 bis 1,82 Grad über dem Niveau von 1850–1900, mit 1,70 Grad als zentraler Schätzung. Damit würde der bisherige Rekord von 2024 (1,55 Grad) deutlich übertroffen. Treiber ist der stärkste El Niño der Messgeschichte auf dem Fundament der steigenden Treibhausgaskonzentration.",
-      "why": "Die Prognose zeigt, dass der Zwei-Grad-November kein Ausreißer war, sondern ein Jahr mit Rekordwärme einleitet."
-    },
-    {
-      "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
-      "url": "https://www.nature.com/articles/s41586-026-11361-2",
-      "source": "Nature",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Die neue Studie untersucht, ob eine sich abschwächende Atlantische Umwälzströmung die Erwärmung Europas ausgleichen könnte. Ergebnis laut Titel: Für große Teile des Kontinents überwiegt die treibhausgasbedingte Erwärmung den kühlenden Effekt einer schwächeren Strömung. Die Arbeit erscheint zeitgleich mit Warnungen Islands, ein Kollaps der Strömung sei eine existenzielle Bedrohung.",
-      "why": "Räumt mit der verbreiteten Vorstellung auf, eine schwächere AMOC könne Europa vor der Erhitzung bewahren."
-    },
-    {
-      "title": "UN land report: Five key takeaways for climate, food, nature and people",
-      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-      "source": "Carbon Brief",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Die UN-Wüstenkonvention hat in Abu Dhabi die dritte Ausgabe des Global Land Outlook vorgestellt. Mindestens ein Viertel der Landfläche gilt als degradiert, und jedes Jahr kommen mindestens 100 Millionen Hektar hinzu; Wüstenbildung und Dürre kosten laut Bericht rund 878 Milliarden Dollar jährlich. Etwa 1,7 Milliarden Menschen leben in Regionen, in denen geschädigte Böden bereits die Ernten drücken.",
-      "why": "Verbindet Klimakrise, Ernährungssicherheit und Armut – und betont, dass technische Lösungen allein nicht reichen."
-    },
-    {
-      "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-      "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay",
-      "source": "Al Jazeera",
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+      "source": "Mongabay (AP)",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Ein nächtliches Unwetter mit Böen von über 100 km/h hat in Paraguay mindestens elf Menschen getötet, vor allem durch umstürzende Bäume, einstürzende Häuser und herabfallende Stromleitungen. Rund 80 Prozent des Großraums Asunción waren ohne Strom, etwa 800.000 Menschen ohne Trinkwasser. Der Präsident rief einen 30-tägigen Notstand aus, weitere Stürme sind angekündigt.",
-      "why": "Eines von mehreren schweren Wetterereignissen in Südamerika während des Rekord-El-Niño."
+      "summary": "Vor dem erwarteten Durchzug von Zyklon Kaani hat der Präsident der Malediven den Katastrophenfall erklärt. Die Bevölkerung soll Lebensmittel, Wasser und Medikamente bevorraten, drinnen bleiben und auf nicht notwendige Bootsfahrten verzichten. Prognosen zufolge zieht der Sturm am 11. Dezember mit Windspitzen um 130 km/h über das Inselreich.",
+      "why": "Ein schwerer Zyklon über den extrem tief liegenden Malediven ist historisch selten und trifft eines der verwundbarsten Länder der Klimakrise."
     },
     {
-      "title": "‘Exceptional and dangerous’ heatwave forecast for Australia’s eastern states",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
+      "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
       "source": "The Guardian",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Für die östlichen Bundesstaaten Australiens wird eine außergewöhnliche und gefährliche Hitzewelle vorhergesagt. Behörden warnen vor erheblichen Gesundheitsrisiken, noch bevor der Hochsommer überhaupt begonnen hat.",
-      "why": "Frühe Extremhitze auf der Südhalbkugel passt ins Bild eines vom El Niño zusätzlich aufgeheizten Klimasystems."
+      "summary": "Nach einer Analyse des Thinktanks ECIU hat Großbritannien 2026 die schlechteste Ernte seit Beginn der Aufzeichnungen eingefahren; Rekordhitze und Dürre ließen Pflanzen absterben. Die Verluste werden auf bis zu 322 Millionen Pfund geschätzt, manche Betriebe sind kaum noch wirtschaftlich. Vier der fünf schlechtesten Ernten fielen in die jüngste Vergangenheit.",
+      "why": "Zeigt, dass Klimaschäden an der Lebensmittelversorgung auch in reichen Ländern Nordeuropas angekommen sind."
     },
     {
-      "title": "Carbon Majors: 2025 Data Update",
-      "url": "https://influencemap.org/briefing/Carbon-Majors-2025-Data-Update-40872",
-      "source": "InfluenceMap",
-      "lang": "en",
-      "category": "news",
-      "summary": "Die Carbon-Majors-Datenbank ordnet 160 großen Öl-, Gas-, Kohle- und Zementproduzenten für 2025 Emissionen von 35 Gigatonnen CO2-Äquivalent zu – der höchste Wert seit Beginn der Erfassung. Nur 33 Unternehmen stehen für mehr als die Hälfte der globalen fossilen Emissionen, die zehn größten sind allesamt Staatskonzerne wie Saudi Aramco und Coal India. Emissionen aus Gas stiegen seit 2015 um mehr als zehn Prozent, aus Kohle um rund sieben Prozent.",
-      "why": "Macht sichtbar, dass sich die Verantwortung für die Erhitzung auf eine kleine Zahl von Konzernen konzentriert – Grundlage für Klimaklagen."
-    },
-    {
-      "title": "Klimaschutz in Europa: Das EU-Parlament rettet den Emissionshandel – vorerst",
-      "url": "https://taz.de/Klimaschutz-in-Europa/!6236956/",
-      "source": "taz",
-      "lang": "de",
-      "category": "news",
-      "summary": "Der Umweltausschuss des EU-Parlaments will den Emissionshandel für die Industrie etwas billiger machen, die Emissionen aber schneller senken. Unternehmen sollen 225 Millionen kostenlose Zertifikate mehr erhalten als von der Kommission geplant, was rund 25 Milliarden Euro entspricht. Plenum und Ministerrat müssen noch zustimmen, Umweltverbände fürchten eine weitere Verwässerung.",
-      "why": "Der Emissionshandel ist das zentrale Klimainstrument der EU – sein Schicksal entscheidet über die Klimaziele 2040."
-    },
-    {
-      "title": "Einigung beim EEG: Leichte Bremse für Ökostrom",
-      "url": "https://taz.de/Einigung-beim-EEG/!6237232/",
-      "source": "taz",
-      "lang": "de",
-      "category": "news",
-      "summary": "Union und SPD haben sich auf Änderungen am Erneuerbare-Energien-Gesetz geeinigt, die milder ausfallen als von Wirtschaftsministerin Reiche ursprünglich vorgesehen. Kleine Dach-Solaranlagen erhalten ab 2027 eine sinkende Vergütung, die bis 2030 auf sechs Cent pro Kilowattstunde fällt; große Wind- und Solarparks dürfen künftig etwas weniger Strom einspeisen. Biogas wird dagegen besser gefördert.",
-      "why": "Zeigt, wie stark die Bundesregierung den Ausbau der Erneuerbaren bremst – und wo das Parlament gegensteuert."
-    },
-    {
-      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "title": "New Kelvin wave could bring more devastation to battered California coast",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
       "source": "The Guardian",
       "lang": "en",
-      "category": "news",
-      "summary": "Neuseelands High Court hat den Emissionsminderungsplan der Regierung für rechtswidrig erklärt, weil er zu vage sei. Geklagt hatten die Gruppen Lawyers for Climate Action NZ und Environmental Law Initiative, die dem Plan vorwarfen, sich auf Technologie und Aufforstung zu verlassen statt auf konkrete Minderungen.",
-      "why": "Ein weiteres Urteil, das Regierungen verpflichtet, Klimapläne mit nachprüfbaren Maßnahmen zu unterlegen."
+      "category": "extremwetter",
+      "summary": "Eine weitere Kelvin-Welle – ein Puls warmen Wassers im Pazifik – bewegt sich an der nordamerikanischen Küste entlang. Zusammen mit El Niño und Springfluten drohen Kalifornien erneut Überschwemmungen, Küstenerosion und Sturmfluten an bereits geschädigten Abschnitten.",
+      "why": "Ein Beispiel dafür, wie sich El Niño, steigender Meeresspiegel und Gezeiten zu sich überlagernden Küstenrisiken verbinden."
     },
     {
-      "title": "Greenpeace Nordic and ClientEarth are taking Equinor to court over global oil and gas expansion",
-      "url": "https://www.commondreams.org/newswire/greenpeace-nordic-and-clientearth-are-taking-equinor-to-court-over-global-oil-and-gas-expansion",
-      "source": "Common Dreams (Pressemitteilung)",
+      "title": "An enduring climatic burden from past peatland drainage",
+      "url": "https://nora.nerc.ac.uk/id/eprint/542830/",
+      "source": "Nature (Yu, Terrer et al.), Repositorium NERC",
       "lang": "en",
-      "category": "news",
-      "summary": "Greenpeace Nordic und ClientEarth wollen den norwegischen Staatskonzern Equinor vor norwegischen Gerichten verklagen. Sie argumentieren, das Unternehmen handle fahrlässig, wenn es trotz bekannter Schäden neue Öl- und Gasprojekte entwickle, und stützen sich auf das norwegische Haftungsrecht. Ziel ist ein Stopp neuer fossiler Projekte.",
-      "why": "Neuer Ansatz der Klimaklagen: Konzerne nicht für Emissionen, sondern für ihre Expansionspläne haftbar machen."
+      "category": "wissenschaft",
+      "summary": "Die Nature-Studie rekonstruiert die weltweite Trockenlegung von Mooren von 1800 bis 2020 und kombiniert dafür einen neuen Flussdatensatz mit hydrologisch gesteuerten CO2- und Methanmodellen. Das freigesetzte CO2 übertrifft die eingesparten Methanemissionen um ein Vielfaches; laut den Autoren gehen rund 2,7 Prozent der heutigen menschengemachten Erwärmung auf entwässerte Moore zurück. Bleiben sie trocken, könnte sich ihr Beitrag bis 2100 fast verdoppeln.",
+      "why": "Unterstreicht, dass Wiedervernässung eine wirksame, oft unterschätzte Klimaschutzmaßnahme ist – auch für Deutschland mit seinen vielen entwässerten Mooren."
     },
     {
-      "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why",
-      "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
-      "source": "The Guardian (Greg Jericho)",
+      "title": "A history of discrepancy",
+      "url": "https://www.realclimate.org/index.php/archives/2026/12/a-history-of-discrepancy/?utm_source=rss&utm_medium=rss&utm_campaign=a-history-of-discrepancy",
+      "source": "RealClimate",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Anlässlich einer Session auf der AGU-Jahrestagung blickt RealClimate darauf zurück, wie frühere Widersprüche zwischen Klimamodellen und Beobachtungen aufgelöst wurden. Mal lag der Fehler in den Modellen, oft aber auch in den Messdaten oder ihrer Auswertung – eine nützliche Einordnung für aktuelle Debatten um überraschende Rekordwerte.",
+      "why": "Hilft zu verstehen, wie Klimawissenschaft mit Abweichungen umgeht, statt sie als Beleg für Versagen zu lesen."
+    },
+    {
+      "title": "Klimawandel gefährdet Hausversicherung",
+      "url": "https://klimareporter.de/deutschland/klimawandel-gefaehrdet-hausversicherung",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Mehr Extremwetter bedeutet mehr Gebäudeschäden – und die Frage, wie Hausbesitzer sich gegen Elementarschäden absichern können, ist politisch weiter offen. Ministerien und Versicherungswirtschaft sind sich uneinig, wie eine Pflichtversicherung oder andere Lösungen aussehen und wer welche Kosten trägt.",
+      "why": "Die Klimakrise wird zur Kostenfrage für Millionen Haushalte in Deutschland."
+    },
+    {
+      "title": "Warnung vor Trumps Tropf",
+      "url": "https://klimareporter.de/europaeische-union/warnung-vor-trumps-tropf",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die USA liefern der EU inzwischen etwa so viel Erdgas wie Norwegen, wie eine neue Karte der Gasströme zeigt. Fachleute warnen vor einer neuen Abhängigkeit und fordern, den Gasverbrauch zu senken, statt immer mehr US-Flüssigerdgas einzukaufen.",
+      "why": "Verknüpft Klimaschutz mit europäischer Energiesouveränität und Geopolitik."
+    },
+    {
+      "title": "Klimakrise: 2-Grad-Grenze zu früh gerissen",
+      "url": "https://taz.de/Klimakrise-und-Erderwaermung/!6237560/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die taz ordnet ein, was es bedeutet, dass der November als erster Monat mehr als zwei Grad über vorindustriellem Niveau lag, und blickt auf drohende neue Hitzeextreme 2027. Im Mittelpunkt steht, welche Konsequenzen Forscherinnen nun für die Klimapolitik fordern.",
+      "why": "Deutschsprachige Einordnung des Temperaturrekords mit Blick auf politische Forderungen statt bloßer Zahlen."
+    },
+    {
+      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+      "source": "Mongabay",
       "lang": "en",
       "category": "analyse",
-      "summary": "Der Ökonom Greg Jericho kritisiert, dass Australiens Labor-Regierung ihre jüngsten Emissionsdaten ohne Aufmerksamkeit veröffentlicht habe. Er argumentiert, die Zahlen zeigten, wie wenig die Klimapolitik des Kohle- und Gasexporteurs tatsächlich bewirke.",
-      "why": "Ökonomische Kritik an der Kluft zwischen Klimarhetorik und fossiler Exportwirtschaft (Meinungsbeitrag)."
+      "summary": "Am Beispiel einer Inselgemeinschaft in Bougainville (Papua-Neuguinea) zeigt die Reportage, wie Menschen, die wegen des steigenden Meeresspiegels umsiedeln müssen, kaum Zugang zu internationalen Klimageldern finden. Eine langjährige Aktivistin blieb der COP31 fern, weil die Verhandlungen bei Betroffenen wenig ankommen.",
+      "why": "Macht die Lücke zwischen Klimafinanz-Versprechen und humanitärer Realität vor Ort konkret."
     },
     {
-      "title": "A cleaner future for ships?",
-      "url": "https://www.youtube.com/shorts/q_A1L_unBgI",
-      "source": "YouTube – DW Planet A",
+      "title": "What ‘transition sovereignty’ means for Africa: Interview with sociologist Oludele Solaja",
+      "url": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/",
+      "source": "Mongabay",
       "lang": "en",
-      "category": "video",
-      "summary": "Das Kurzvideo der DW-Klimaredaktion fragt, wie die Schifffahrt ihre Emissionen senken könnte. Es passt zur Nachricht, dass die Staaten das geplante globale Klimaabkommen für die Seefahrt vorerst auf Eis gelegt haben.",
-      "why": "Kompakter Einstieg in einen Sektor, dessen Klimaregulierung gerade gescheitert ist."
+      "category": "analyse",
+      "summary": "China, EU, USA und Russland konkurrieren um Afrikas Kupfer, Kobalt, Lithium und andere Rohstoffe für die Energiewende. Der Soziologe Oludele Solaja erläutert, was „Transitionssouveränität“ bedeutet: dass afrikanische Gesellschaften selbst über Abbau, Wertschöpfung und Verteilung der Gewinne bestimmen, statt erneut Rohstofflieferant zu sein.",
+      "why": "Verbindet Energiewende mit Fragen von Extraktivismus und globaler politischer Ökonomie (Interview, Meinungsbeitrag)."
     }
   ]
 }

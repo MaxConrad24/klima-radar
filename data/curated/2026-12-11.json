@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:55:00+01:00",
+  "lede": "Im Indischen Ozean wird es heute ernst: Zyklon Kaani soll im Laufe des Tages über die Malediven ziehen – laut Prognosen könnte es der erste schwere Wirbelsturm seit fast 150 Jahren sein, der das flache Inselreich trifft. Der Präsident hat bereits den Katastrophenfall ausgerufen. Ein Zyklon so nah am Äquator – parallel zu einem Schwestersturm auf der Südhalbkugel – passt ins Bild eines Rekord-El-Niño auf einem ohnehin stark aufgeheizten Planeten.\n\nWie lange die Folgen menschlicher Eingriffe nachwirken, zeigt die Wissenschaft: Laut einer Nature-Studie geht schon heute knapp drei Prozent der menschengemachten Erwärmung auf trockengelegte Moore zurück – und sie geben weiter CO2 ab, solange sie nicht wiedervernässt werden. Großbritannien bilanziert unterdessen die schlechteste Ernte seit Beginn der Aufzeichnungen, Kalifornien rüstet sich für die nächste warme Meereswelle an seiner Küste.\n\nPolitisch geht es um Geld und Abhängigkeiten: In Deutschland streiten Ministerien und Versicherer, wer künftige Elementarschäden zahlt, und Fachleute warnen davor, beim Gas von Russland in die Abhängigkeit von US-Flüssiggas zu rutschen. Wer die Rechnung der Klimakrise trägt, zeigen auch Pazifikgemeinden, die umsiedeln müssen, aber kaum Klimafinanzierung erhalten – und afrikanische Stimmen, die beim Rohstoffhunger der Energiewende Souveränität einfordern.",
+  "items": [
+    {
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+      "source": "Mongabay (AP)",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Vor dem erwarteten Durchzug von Zyklon Kaani hat der Präsident der Malediven den Katastrophenfall erklärt. Die Bevölkerung soll Lebensmittel, Wasser und Medikamente bevorraten, drinnen bleiben und auf nicht notwendige Bootsfahrten verzichten. Prognosen zufolge zieht der Sturm am 11. Dezember mit Windspitzen um 130 km/h über das Inselreich.",
+      "why": "Ein schwerer Zyklon über den extrem tief liegenden Malediven ist historisch selten und trifft eines der verwundbarsten Länder der Klimakrise."
+    },
+    {
+      "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Nach einer Analyse des Thinktanks ECIU hat Großbritannien 2026 die schlechteste Ernte seit Beginn der Aufzeichnungen eingefahren; Rekordhitze und Dürre ließen Pflanzen absterben. Die Verluste werden auf bis zu 322 Millionen Pfund geschätzt, manche Betriebe sind kaum noch wirtschaftlich. Vier der fünf schlechtesten Ernten fielen in die jüngste Vergangenheit.",
+      "why": "Zeigt, dass Klimaschäden an der Lebensmittelversorgung auch in reichen Ländern Nordeuropas angekommen sind."
+    },
+    {
+      "title": "New Kelvin wave could bring more devastation to battered California coast",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Eine weitere Kelvin-Welle – ein Puls warmen Wassers im Pazifik – bewegt sich an der nordamerikanischen Küste entlang. Zusammen mit El Niño und Springfluten drohen Kalifornien erneut Überschwemmungen, Küstenerosion und Sturmfluten an bereits geschädigten Abschnitten.",
+      "why": "Ein Beispiel dafür, wie sich El Niño, steigender Meeresspiegel und Gezeiten zu sich überlagernden Küstenrisiken verbinden."
+    },
+    {
+      "title": "An enduring climatic burden from past peatland drainage",
+      "url": "https://nora.nerc.ac.uk/id/eprint/542830/",
+      "source": "Nature (Yu, Terrer et al.), Repositorium NERC",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die Nature-Studie rekonstruiert die weltweite Trockenlegung von Mooren von 1800 bis 2020 und kombiniert dafür einen neuen Flussdatensatz mit hydrologisch gesteuerten CO2- und Methanmodellen. Das freigesetzte CO2 übertrifft die eingesparten Methanemissionen um ein Vielfaches; laut den Autoren gehen rund 2,7 Prozent der heutigen menschengemachten Erwärmung auf entwässerte Moore zurück. Bleiben sie trocken, könnte sich ihr Beitrag bis 2100 fast verdoppeln.",
+      "why": "Unterstreicht, dass Wiedervernässung eine wirksame, oft unterschätzte Klimaschutzmaßnahme ist – auch für Deutschland mit seinen vielen entwässerten Mooren."
+    },
+    {
+      "title": "A history of discrepancy",
+      "url": "https://www.realclimate.org/index.php/archives/2026/12/a-history-of-discrepancy/?utm_source=rss&utm_medium=rss&utm_campaign=a-history-of-discrepancy",
+      "source": "RealClimate",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Anlässlich einer Session auf der AGU-Jahrestagung blickt RealClimate darauf zurück, wie frühere Widersprüche zwischen Klimamodellen und Beobachtungen aufgelöst wurden. Mal lag der Fehler in den Modellen, oft aber auch in den Messdaten oder ihrer Auswertung – eine nützliche Einordnung für aktuelle Debatten um überraschende Rekordwerte.",
+      "why": "Hilft zu verstehen, wie Klimawissenschaft mit Abweichungen umgeht, statt sie als Beleg für Versagen zu lesen."
+    },
+    {
+      "title": "Klimawandel gefährdet Hausversicherung",
+      "url": "https://klimareporter.de/deutschland/klimawandel-gefaehrdet-hausversicherung",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Mehr Extremwetter bedeutet mehr Gebäudeschäden – und die Frage, wie Hausbesitzer sich gegen Elementarschäden absichern können, ist politisch weiter offen. Ministerien und Versicherungswirtschaft sind sich uneinig, wie eine Pflichtversicherung oder andere Lösungen aussehen und wer welche Kosten trägt.",
+      "why": "Die Klimakrise wird zur Kostenfrage für Millionen Haushalte in Deutschland."
+    },
+    {
+      "title": "Warnung vor Trumps Tropf",
+      "url": "https://klimareporter.de/europaeische-union/warnung-vor-trumps-tropf",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die USA liefern der EU inzwischen etwa so viel Erdgas wie Norwegen, wie eine neue Karte der Gasströme zeigt. Fachleute warnen vor einer neuen Abhängigkeit und fordern, den Gasverbrauch zu senken, statt immer mehr US-Flüssigerdgas einzukaufen.",
+      "why": "Verknüpft Klimaschutz mit europäischer Energiesouveränität und Geopolitik."
+    },
+    {
+      "title": "Klimakrise: 2-Grad-Grenze zu früh gerissen",
+      "url": "https://taz.de/Klimakrise-und-Erderwaermung/!6237560/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die taz ordnet ein, was es bedeutet, dass der November als erster Monat mehr als zwei Grad über vorindustriellem Niveau lag, und blickt auf drohende neue Hitzeextreme 2027. Im Mittelpunkt steht, welche Konsequenzen Forscherinnen nun für die Klimapolitik fordern.",
+      "why": "Deutschsprachige Einordnung des Temperaturrekords mit Blick auf politische Forderungen statt bloßer Zahlen."
+    },
+    {
+      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Am Beispiel einer Inselgemeinschaft in Bougainville (Papua-Neuguinea) zeigt die Reportage, wie Menschen, die wegen des steigenden Meeresspiegels umsiedeln müssen, kaum Zugang zu internationalen Klimageldern finden. Eine langjährige Aktivistin blieb der COP31 fern, weil die Verhandlungen bei Betroffenen wenig ankommen.",
+      "why": "Macht die Lücke zwischen Klimafinanz-Versprechen und humanitärer Realität vor Ort konkret."
+    },
+    {
+      "title": "What ‘transition sovereignty’ means for Africa: Interview with sociologist Oludele Solaja",
+      "url": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "China, EU, USA und Russland konkurrieren um Afrikas Kupfer, Kobalt, Lithium und andere Rohstoffe für die Energiewende. Der Soziologe Oludele Solaja erläutert, was „Transitionssouveränität“ bedeutet: dass afrikanische Gesellschaften selbst über Abbau, Wertschöpfung und Verteilung der Gewinne bestimmen, statt erneut Rohstofflieferant zu sein.",
+      "why": "Verbindet Energiewende mit Fragen von Extraktivismus und globaler politischer Ökonomie (Interview, Meinungsbeitrag)."
+    }
+  ]
+}
