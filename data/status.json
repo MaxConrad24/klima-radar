@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:23:15.929739+00:00",
+ "updated": "2026-12-11T08:32:31.877823+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -14,7 +14,7 @@
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -189,14 +189,14 @@
    "url": "https://www.severe-weather.eu/feed/",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Spiegel – Klimawandel",
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -217,7 +217,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Truthout",
