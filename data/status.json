@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:59:29.184487+00:00",
+ "updated": "2026-12-11T04:23:15.929739+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -42,7 +42,7 @@
    "url": "https://www.commondreams.org/feeds/feed.rss",
    "ok": true,
    "items": 30,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Copernicus Climate Change Service",
@@ -56,7 +56,7 @@
    "url": "https://www.desmog.com/feed/",
    "ok": true,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Deutschlandfunk – Umwelt",
@@ -140,7 +140,7 @@
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
    "items": 8,
-   "kept": 5
+   "kept": 3
   },
   {
    "name": "Nature – Climate change",
@@ -153,8 +153,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 33,
-   "kept": 8
+   "items": 37,
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -167,8 +167,8 @@
    "name": "Science",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
    "ok": true,
-   "items": 39,
-   "kept": 0
+   "items": 42,
+   "kept": 3
   },
   {
    "name": "Science Advances",
@@ -224,7 +224,7 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Yale Climate Connections",
@@ -315,7 +315,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 7
+   "kept": 6
   }
  ]
 }
