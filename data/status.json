@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:32:31.877823+00:00",
+ "updated": "2026-12-11T19:23:07.019217+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -69,15 +69,15 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 78,
-   "kept": 6
+   "items": 7,
+   "kept": 2
   },
   {
    "name": "Grist",
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Inside Climate News",
@@ -133,14 +133,14 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 8
+   "kept": 6
   },
   {
    "name": "Nature Climate Change",
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
    "items": 8,
-   "kept": 3
+   "kept": 8
   },
   {
    "name": "Nature – Climate change",
@@ -153,8 +153,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 37,
-   "kept": 12
+   "items": 39,
+   "kept": 13
   },
   {
    "name": "RealClimate",
@@ -189,21 +189,21 @@
    "url": "https://www.severe-weather.eu/feed/",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Spiegel – Klimawandel",
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Süddeutsche – Wissen",
    "url": "https://rss.sueddeutsche.de/rss/Wissen",
    "ok": true,
    "items": 15,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "The Ecologist",
@@ -231,7 +231,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 10
+   "kept": 8
   },
   {
    "name": "YouTube – Andrewism",
@@ -273,7 +273,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "YouTube – Quarks",
@@ -294,7 +294,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -308,14 +308,14 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
-   "items": 49,
-   "kept": 6
+   "items": 50,
+   "kept": 8
   }
  ]
 }
