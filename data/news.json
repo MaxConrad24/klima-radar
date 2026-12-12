@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-11T19:23:07.019217+00:00",
- "count": 259,
+ "updated": "2026-12-12T04:10:41.076668+00:00",
+ "count": 258,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+   "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+   "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg",
+   "published": "2026-12-12T01:42:15+00:00",
+   "first_seen": "2026-12-11T19:23:07.019217+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+   "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+   "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
+   "image": null,
+   "published": "2026-12-11T23:01:38+00:00",
+   "first_seen": "2026-12-11T19:23:07.019217+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits",
+   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+   "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Texas regulators released draft permits this week to treat oilfield wastewater, known as produced water, for discharge into the Pecos River watershed. The draft permits were issued to two Texas-based companies, Texas Pacific Water Resources and Western Midstream, and one Colorado-based operator, NGL Water Solutions. …",
+   "image": null,
+   "published": "2026-12-11T22:24:30+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
+  {
+   "id": "https://www.tagesschau.de/video/video-1699824.html",
+   "title": "In Pakistans größter Stadt wird das Wasser knapp",
+   "url": "https://www.tagesschau.de/video/video-1699824.html",
+   "source": "tagesschau – Wissen",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Der Klimawandel verschärft vielerorts den Wassermangel. In Pakistans größter Stadt Karatischi kommen viele Probleme zusammen und das Wasser wird knapp.",
+   "image": null,
+   "published": "2026-12-11T21:29:35+01:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3",
+   "title": "Finding sharks unknown to science but familiar to fishers",
+   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next morning, he would have a particular shark waiting for him. Ebert, a Californian marine biologist from the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11095559/471087462_1142466224042093_3318422168217877150_n-768x512.jpg",
+   "published": "2026-12-11T21:23:07+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again",
+   "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+   "url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "NEW DELHI (AP) — Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again. The 12-year-old tiger escaped from a rescue center in Chennai, Tamil Nadu, last Saturday. Rescuers are using elephants, thermal imaging drones and live bait to track the tiger. The search has …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11204748/AP26343334856124-768x512.jpg",
+   "published": "2026-12-11T20:50:48+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
   {
    "id": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
    "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
@@ -17,6 +107,21 @@
    "image": null,
    "published": "2026-12-11T20:02:27+01:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate",
+   "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
+   "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Lakes worldwide are warming at a rate approximately 10 times faster now than average warming over the last 20,000 years, a study published Friday in the journal Science Advances concludes. The findings provide key context from past geologic history for current water temperature changes and highlight an …",
+   "image": null,
+   "published": "2026-12-11T19:35:43+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
   },
   {
    "id": "https://www.sueddeutsche.de/projekte/artikel/wissen/klimawandel-eiszeit-barnes-eiskappe-laurentidischer-eisschild-e085068",
@@ -64,21 +169,6 @@
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-   "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-   "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-energy-permits-vjpb/11biz-energy-permits-vjpb-mediumSquareAt3X.jpg",
-   "published": "2026-12-11T15:27:08+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
    "id": "https://taz.de/EU-Umweltminister-beraten/!6237965",
    "title": "EU-Umweltminister beraten: Schwierige Verhandlungen um Emissionshandel",
    "url": "https://taz.de/EU-Umweltminister-beraten/!6237965/",
@@ -104,7 +194,7 @@
     "news",
     "extremwetter"
    ],
-   "summary": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Wie reagieren die Länder? Von J. Johnston.",
+   "summary": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
    "image": null,
    "published": "2026-12-11T15:08:33+01:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
@@ -138,21 +228,6 @@
    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-edison-ceo-01-pcfw/10biz-edison-ceo-01-pcfw-mediumSquareAt3X.jpg",
    "published": "2026-12-11T14:51:51+00:00",
    "first_seen": "2026-12-11T04:23:15.929739+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-   "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
-   "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
-   "image": null,
-   "published": "2026-12-11T14:39:39+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
    "id": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world",
@@ -425,6 +500,51 @@
    "image": null,
    "published": "2026-12-11T08:36:05+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R",
+   "title": "A data-driven framework for rethinking global biodiversity hotspots",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
+   "image": null,
+   "published": "2026-12-11T08:00:00+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R",
+   "title": "Modern lake warming at rates unprecedented over the past 20,000 years",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek4194?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
+   "image": null,
+   "published": "2026-12-11T08:00:00+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeo2614?af=R",
+   "title": "Erratum for the Research Article “Global warming makes nitrogen oxide abatement key to ozone pollution mitigation”",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeo2614?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
+   "image": null,
+   "published": "2026-12-11T08:00:00+00:00",
+   "first_seen": "2026-12-12T04:10:41.076668+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds",
@@ -3115,67 +3235,6 @@
    "first_seen": "2026-12-08T05:40:57.644150+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation",
-   "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
-   "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "SEOUL — On a winter night in February 2025, Kate and her husband took an evening stroll along the South Korean capital’s snow-covered Seongnae Creek, a tributary that flows into the Han River. But their saunter was disrupted by abrupt splashes in the water. Upon further investigation, the couple learned that there was …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
-   "published": "2026-12-08T04:00:58+00:00",
-   "first_seen": "2026-12-08T05:40:57.644150+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
-   "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
-   "url": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Researchers are using seabirds equipped with GPS and audio gear to detect vessels that operate with no tracking signals and to assess the environmental hazards they pose.",
-   "image": "https://static01.nyt.com/images/2026/11/26/science/26CLI-SPYING-SEABIRDS-02/26CLI-SPYING-SEABIRDS-02-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-08T03:14:12+00:00",
-   "first_seen": "2026-12-08T05:40:57.644150+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status",
-   "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
-   "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few places in central Alabama. The decision comes in the wake of an announcement by Alabama nonprofits …",
-   "image": null,
-   "published": "2026-12-08T00:30:22+00:00",
-   "first_seen": "2026-12-08T05:40:57.644150+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-   "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-   "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have said, as a long-term plan to increase England’s climate resilience was published on Tuesday. More …",
-   "image": "https://i.guim.co.uk/img/media/34846a527e00c1c1340fd64978269d8ea99f15c9/0_0_5411_4329/master/5411.jpg?width=140&quality=85&auto=format&fit=max&s=445d0416206b5033a501eeb829cafd7a",
-   "published": "2026-12-08T00:01:44+00:00",
-   "first_seen": "2026-12-08T00:30:23.296618+00:00"
-  },
-  {
    "id": "https://www.nature.com/articles/s43247-026-04182-8",
    "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
    "url": "https://www.nature.com/articles/s43247-026-04182-8",
@@ -3237,36 +3296,6 @@
    "first_seen": "2026-12-08T22:22:28.591516+00:00"
   },
   {
-   "id": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests",
-   "title": "Wolves like ‘Guy Fieri’ that coexist with Indigenous groups may live longer, study suggests",
-   "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Biologists believe wolves live up to 6 years old on average, but scientists recently documented an 11-year-old wolf in coastal British Columbia, Canada. The finding may offer researchers insights into wolf longevity and the role older animals play in their packs, according to a new study. The wolf, nicknamed “Guy …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07213528/Screenshot-2026-12-07-at-3.34.43-PM-768x512.png",
-   "published": "2026-12-07T21:42:41+00:00",
-   "first_seen": "2026-12-08T00:30:23.296618+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe",
-   "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
-   "url": "https://news.mongabay.com/short-article/2026/12/ice-shuts-schools-in-serbia-as-cold-snap-grips-southeastern-europe/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "BELGRADE, Serbia (AP) — Many schools and university departments in Serbia canceled classes on Monday after icy weather over the weekend caused hundreds of traffic accidents and filled emergency rooms across the Balkan country. The cold snap also froze a lake in Bosnia and brought snow to the hills around Athens, …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07203223/AP26341351578575-768x512.jpg",
-   "published": "2026-12-07T20:52:40+00:00",
-   "first_seen": "2026-12-08T00:30:23.296618+00:00"
-  },
-  {
    "id": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
    "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
    "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
@@ -3279,21 +3308,6 @@
    "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .",
    "image": null,
    "published": "2026-12-07T20:00:00+00:00",
-   "first_seen": "2026-12-08T00:30:23.296618+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary",
-   "title": "How one trafficked gorilla shows that wildlife crime is everyone’s business (commentary)",
-   "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "“Bili” is a young trafficked gorilla who was only a few months old when Nigerian customs officers seized her in Lagos after investigators posing as buyers caught two men who had brought her from the north of the country. She spent the next three years at Drill Ranch, a primate rescue and rehabilitation sanctuary in […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07191533/BJ_Stills_Batch2_-00000007-768x512.jpg",
-   "published": "2026-12-07T19:25:14+00:00",
    "first_seen": "2026-12-08T00:30:23.296618+00:00"
   },
   {
@@ -3598,37 +3612,6 @@
    "summary": "Cities are installing floating wetlands to bring nature into urban spaces. But can they make up for the natural wetlands we've lost? #DWEnvironment #Wetlands #Water #NatureRestoration #NatureBasedSolutions #Biodiversity #PlanetA",
    "image": "https://i3.ytimg.com/vi/b-1aRHntcsw/hqdefault.jpg",
    "published": "2026-12-05T14:00:02+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04254-9",
-   "title": "Synergistic coastal flood protection by coral reefs and mangroves",
-   "url": "https://www.nature.com/articles/s43247-026-04254-9",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-05T00:00:00+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04264-7",
-   "title": "Ecosystem carbon mapping reduces global land use change flux estimates",
-   "url": "https://www.nature.com/articles/s43247-026-04264-7",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-05T00:00:00+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   },
   {
