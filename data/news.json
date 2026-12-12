@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-12T04:10:41.076668+00:00",
- "count": 258,
+ "updated": "2026-12-12T08:45:47.386864+00:00",
+ "count": 254,
  "items": [
+  {
+   "id": "https://klimareporter.de/strom/tschechien-baut-grosses-mini-akw",
+   "title": "Tschechien baut großes Mini‑AKW",
+   "url": "https://klimareporter.de/strom/tschechien-baut-grosses-mini-akw",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Tschechien setzt beim Ausbau der Atomkraft auch auf Small Modular Reactors. Der erste soll im südböhmischen Temelín entstehen. Ein Unfall könnte Gebiete bis nach Bayern treffen.",
+   "image": null,
+   "published": "2026-12-12T08:25:38+01:00",
+   "first_seen": "2026-12-12T08:45:47.386864+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+   "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+   "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here “This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than …",
+   "image": "https://i.guim.co.uk/img/media/7960bc87a60f6d50813b4abf129a81590ee06299/598_0_2835_2268/master/2835.jpg?width=140&quality=85&auto=format&fit=max&s=e786873f06c1cbe46e2744b97932b496",
+   "published": "2026-12-12T07:00:29+00:00",
+   "first_seen": "2026-12-12T08:45:47.386864+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be …",
+   "image": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=0e186519b84628b7665b1cc33fff704d",
+   "published": "2026-12-12T06:00:33+00:00",
+   "first_seen": "2026-12-12T08:45:47.386864+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index",
+   "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
+   "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The West African nation of Benin ranks second only to Finland on the Nature Relationship Index (NRI), a newly developed measure that seeks to capture the conditions under which both people and the natural world can thrive. “Most measures that bring nature into a development framework look at one side of the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-768x512.jpg",
+   "published": "2026-12-12T04:32:46+00:00",
+   "first_seen": "2026-12-12T08:45:47.386864+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
    "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
@@ -2545,13 +2605,13 @@
    "id": "https://www.nature.com/articles/s41586-026-11361-2",
    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
    "url": "https://www.nature.com/articles/s41586-026-11361-2",
-   "source": "Nature",
+   "source": "Nature – Climate change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11361-2 End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
+   "summary": "",
    "image": null,
    "published": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-12-10T01:29:41.547957+00:00"
@@ -2560,13 +2620,13 @@
    "id": "https://www.nature.com/articles/d41586-026-03617-8",
    "title": "Global warming will weaken ocean currents — could this make Europe colder?",
    "url": "https://www.nature.com/articles/d41586-026-03617-8",
-   "source": "Nature",
+   "source": "Nature – Climate change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
+   "summary": "",
    "image": null,
    "published": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-12-10T01:29:41.547957+00:00"
@@ -3085,51 +3145,6 @@
    "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
-   "id": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest",
-   "title": "Kenyan conservancy Ol Pejeta names interim head following CEO’s arrest",
-   "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Kenyan wildlife conservancy Ol Pejeta has appointed its corporate affairs director Ken Kimani as interim leader, two weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08082401/51975545832_54de54b80c_k-768x512.jpg",
-   "published": "2026-12-08T08:26:27+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award",
-   "title": "Mongabay’s Amazon microplastics series wins UN correspondents’ silver award",
-   "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "When Mongabay contributor Tiago da Mota e Silva received an email requesting his banking information, telling him that he’d won a United Nations journalism prize, he assumed it was a scam. He spent about 10 minutes verifying that he had indeed won the silver prize for the Prince Albert II of Monaco U.N. Correspondents …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/17154508/AP23279763823430-768x512.jpg",
-   "published": "2026-12-08T08:14:27+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-   "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked people in the UK to …",
-   "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bebd2934b1e20082a512489fdf2cb305",
-   "published": "2026-12-08T08:00:54+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
    "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
    "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
@@ -3142,36 +3157,6 @@
    "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
    "image": null,
    "published": "2026-12-08T07:49:00-05:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/kleiner-erfolg-weltklimarat-einigt-sich-auf-teilbudget",
-   "title": "Kleiner Erfolg: Weltklimarat einigt sich auf Teilbudget",
-   "url": "https://klimareporter.de/erdsystem/kleiner-erfolg-weltklimarat-einigt-sich-auf-teilbudget",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Der Weltklimarat IPCC kann 2027 weiterarbeiten, doch der Streit um den Zeitplan für den nächsten Sachstandsbericht ist nur vertagt. Bei einem angespannten Onlinetreffen einigten sich die Staaten auf manche Budgetposten, auf andere nicht.",
-   "image": null,
-   "published": "2026-12-08T07:44:25+01:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall",
-   "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
-   "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Butchers in the Ethiopian capital, Addis Ababa, have typically left unusable parts of carcasses out in the open. Flocks of vultures would then descend on them daily for an easy meal, consuming meat, skin and internal organs that couldn’t be sold. But many of the vultures providing this efficient sanitation service …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07145803/Image_3-768x512.jpeg",
-   "published": "2026-12-08T07:14:38+00:00",
    "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
@@ -3188,51 +3173,6 @@
    "image": null,
    "published": "2026-12-08T07:00:00+00:00",
    "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09",
-   "title": "Sind Mehrwegbecher wirklich immer umweltfreundlicher?",
-   "url": "https://www.spiegel.de/wissenschaft/mensch/sind-mehrwegbecher-wirklich-immer-umweltfreundlicher-a-51045355-789e-4835-bed3-8523cb216c09#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Viele greifen zu To-go-Bechern aus Edelstahl oder Pfandbechern, weil sie glauben, damit das Klima zu schonen. Doch die Ökobilanz zeigt: Entscheidend ist nicht allein der Becher, sondern vor allem, wie man ihn nutzt.",
-   "image": "https://cdn.prod.www.spiegel.de/images/7b4756af-580d-4396-aed0-d912b1612572_w520_r2.08_fpx33.34_fpy50.jpg",
-   "published": "2026-12-08T06:16:00+01:00",
-   "first_seen": "2026-12-08T05:40:57.644150+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
-   "title": "Labour’s Rosebank rebels should obsess about EVs instead | Nils Pratley",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/08/labour-rosebank-zev-mandate-carbon-emissions",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Plans to water down cuts in one of UK’s top sources of domestic carbon emissions should prompt roar of protest Now that a decision on the Rosebank oilfield has been booted into next year , can we talk about a bigger net zero story that is being lost amid the noise? It has nothing to do with North Sea licences but …",
-   "image": "https://i.guim.co.uk/img/media/6be6f9bcc09ca8a6714c2114e02271af9bfe64aa/355_0_2936_2350/master/2936.jpg?width=140&quality=85&auto=format&fit=max&s=f4eeea1d88830d4f125a8e569d6c2409",
-   "published": "2026-12-08T06:00:52+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined",
-   "title": "How Mongabay became more than I imagined",
-   "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "I grew up in a family that prioritized travel. It was by no means extravagant: my mother was a travel agent, enabling us to have opportunities that we wouldn’t otherwise have had. My favorite places tended to be the ones with lots of frogs and lizards, though the garden pots on our porch were where […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08042630/mongabay-staff-2026-768x512.jpg",
-   "published": "2026-12-08T04:28:34+00:00",
-   "first_seen": "2026-12-08T05:40:57.644150+00:00"
   },
   {
    "id": "https://www.nature.com/articles/s43247-026-04182-8",

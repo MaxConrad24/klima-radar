@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:10:41.076668+00:00",
+ "updated": "2026-12-12T08:45:47.386864+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -10,8 +10,8 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
    "ok": false,
    "items": 0,
    "kept": 0,
@@ -137,11 +137,11 @@
    "kept": 0
   },
   {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
-   "items": 75,
-   "kept": 6
+   "items": 8,
+   "kept": 8
   },
   {
    "name": "Nature – Climate change",
@@ -197,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -218,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Truthout",
