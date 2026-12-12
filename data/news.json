@@ -1,7 +1,172 @@
 {
- "updated": "2026-12-12T08:45:47.386864+00:00",
- "count": 254,
+ "updated": "2026-12-12T17:59:47.119621+00:00",
+ "count": 245,
  "items": [
+  {
+   "id": "https://klimareporter.de/strom/quaschning-erklaert-gaskraftwerke-fuer-rechenzentren",
+   "title": "Quaschning erklärt: Gaskraftwerke für Rechenzentren",
+   "url": "https://klimareporter.de/strom/quaschning-erklaert-gaskraftwerke-fuer-rechenzentren",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Überall entstehen neue Rechenzentren. Ihr Stromhunger soll zum Teil durch neue klimaschädliche Gaskraftwerke gedeckt werden. Dabei könnten wir mit den Milliarden der KI-Konzerne den Ausbau von Windkraft, Solarenergie und Speichern massiv beschleunigen und mit der Abwärme ganze Stadtteile beheizen.",
+   "image": null,
+   "published": "2026-12-12T15:55:00+01:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/baaja-will-ravage-the-environment-the-next-congress-must-repeal-it",
+   "title": "BAAJA Will Ravage the Environment. The Next Congress Must Repeal It.",
+   "url": "https://truthout.org/articles/baaja-will-ravage-the-environment-the-next-congress-must-repeal-it/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "The stakes for climate action are too high to allow this undemocratic legislation to go unchallenged.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2307109605-1200x900.jpg",
+   "published": "2026-12-12T15:54:20+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/R2xsPe35qLM",
+   "title": "Spain's disappearing water",
+   "url": "https://www.youtube.com/shorts/R2xsPe35qLM",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Spain is experiencing its worst water crisis in history, while thousands of illegal wells aggravate the problem. #Spain #WaterSecurity #Farming #Groundwater #DWEnvironment",
+   "image": "https://i3.ytimg.com/vi/R2xsPe35qLM/hqdefault.jpg",
+   "published": "2026-12-12T14:00:08+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river",
+   "title": "Dow quietly dumped a record amount of likely cancer-causing toxin into the Mississippi River",
+   "url": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water.",
+   "image": null,
+   "published": "2026-12-12T14:00:00+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
+   "title": "Jean-Luc Mélenchon Needs a Bigger Coalition",
+   "url": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
+   "source": "Jacobin",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Jean-Luc Mélenchon has established himself as the main left-wing candidate for France’s presidential election but remains far from a majority. Before next spring’s election, the Left has to break its isolation by building a broader coalition.",
+   "image": "https://media.jacobin.com/images/2026/12/851543756077.jpg",
+   "published": "2026-12-12T13:43:56.616539+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://taz.de/EU-und-der-Emissionshandel/!6238052",
+   "title": "EU und der Emissionshandel: Keine Einigung beim CO2-Ausstoß",
+   "url": "https://taz.de/EU-und-der-Emissionshandel/!6238052/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Der Streit um die Bepreisung von Kohlendioxid-Ausstoß geht weiter. Einige Länder wollen die Industrie entlasten. Aber die EU findet keinen Kompromiss. mehr...",
+   "image": "https://taz.de/picture/8922202/948/42565447.jpeg",
+   "published": "2026-12-12T11:12:00+01:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "title": "Iran War Could Usher in a New Energy World Order",
+   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
+   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
+   "published": "2026-12-12T10:01:04+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze",
+   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+   "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak. Singapore bills itself as a “city in a garden” and is renowned for its greenery and clean air. But this fall, Huang stayed off the trail for nearly two months, spending most of his free time indoors as smoke …",
+   "image": null,
+   "published": "2026-12-12T10:00:00+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing",
+   "title": "The Story of the World’s Largest Wildlife Crossing",
+   "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb. The world’s largest wildlife crossing officially opened with a ribbon-cutting in California on Dec. 2. The $114 million Wallis Annenberg Wildlife Crossing spans all …",
+   "image": null,
+   "published": "2026-12-12T09:55:00+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want …",
+   "image": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=140&quality=85&auto=format&fit=max&s=78dfc2d6135fb136fc0b118044792ef0",
+   "published": "2026-12-12T09:00:31+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
+   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a …",
+   "image": "https://i.guim.co.uk/img/media/3db67b9b1943ff8b752181b8b1bbfc74f13a07ea/0_321_1772_1418/master/1772.jpg?width=140&quality=85&auto=format&fit=max&s=2fe6a71845eee1d4f9c7f101777a240d",
+   "published": "2026-12-12T08:45:39+00:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
+  },
   {
    "id": "https://klimareporter.de/strom/tschechien-baut-grosses-mini-akw",
    "title": "Tschechien baut großes Mini‑AKW",
@@ -725,6 +890,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104339/Kukang-bangka-768x512.jpg",
    "published": "2026-12-11T03:44:57+00:00",
    "first_seen": "2026-12-11T04:23:15.929739+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
+   "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO2 and Topography",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-11T03:05:18-08:00",
+   "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon",
@@ -2605,13 +2785,13 @@
    "id": "https://www.nature.com/articles/s41586-026-11361-2",
    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
    "url": "https://www.nature.com/articles/s41586-026-11361-2",
-   "source": "Nature – Climate change",
+   "source": "Nature",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11361-2 End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
    "image": null,
    "published": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-12-10T01:29:41.547957+00:00"
@@ -2620,13 +2800,13 @@
    "id": "https://www.nature.com/articles/d41586-026-03617-8",
    "title": "Global warming will weaken ocean currents — could this make Europe colder?",
    "url": "https://www.nature.com/articles/d41586-026-03617-8",
-   "source": "Nature – Climate change",
+   "source": "Nature",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
    "image": null,
    "published": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-12-10T01:29:41.547957+00:00"
@@ -2813,67 +2993,6 @@
    "first_seen": "2026-12-10T17:59:29.184487+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary",
-   "title": "As the Caspian Sea shrinks, conservation alone won’t save its seals (commentary)",
-   "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "We can spend decades trying to save the endangered Caspian seal and still lose the sea beneath the species. A 2025 study projects that a 5-meter (16-foot) fall in sea level could make 57-81% of the seal’s current breeding area inaccessible. We can reduce bycatch, curb hunting, and protect breeding sites, but what …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08170020/caspian-seal-ogurchinsky-island-january-02-004-768x512.jpg",
-   "published": "2026-12-08T17:55:07+00:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-   "title": "Is There Life Beyond Earth?",
-   "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.",
-   "image": "https://static01.nyt.com/images/2026/12/07/science/07SCI-UNKNOWNS-EXOLIFE-01/07SCI-UNKNOWNS-EXOLIFE-01-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-08T17:43:56+00:00",
-   "first_seen": "2026-12-07T13:08:32.889707+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-   "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-   "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime minister’s …",
-   "image": "https://i.guim.co.uk/img/media/d071f1d83a867ff032473b6ae6c7813af4574a27/800_0_6115_4891/master/6115.jpg?width=140&quality=85&auto=format&fit=max&s=d5640a94636886a07481cb9741ec8764",
-   "published": "2026-12-08T16:52:36+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall",
-   "title": "Why India’s monsoon heat can be dangerous even when temperatures fall",
-   "url": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "BENGALURU, India (AP) — A study led by researchers at the University of Reading warns that most regions in India could face more than three times as many humid heat wave days by the end of the century if carbon pollution continues unabated. The study released Tuesday found that planet-warming gases were the main cause …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08164535/AP26341524756549-768x512.jpg",
-   "published": "2026-12-08T16:51:31+00:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/zp9qqp0kyrM",
    "title": "The world's first solar-powered ambulance",
    "url": "https://www.youtube.com/shorts/zp9qqp0kyrM",
@@ -2887,96 +3006,6 @@
    "image": "https://i3.ytimg.com/vi/zp9qqp0kyrM/hqdefault.jpg",
    "published": "2026-12-08T16:00:29+00:00",
    "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress",
-   "title": "Return of otters to Kuala Lumpur’s Klang River suggests urban cleanup progress",
-   "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Smooth-coated otters, a species classified as vulnerable to extinction, are increasingly being sighted along a river in Malaysia’s capital. The Klang River, which flows through Kuala Lumpur, was once designated a Class 5 polluted waterway — the worst rating under the national river classification. Years of remediation …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08155451/D3X92U3-Otters-play-along-the-Klang-River-768x512.jpg",
-   "published": "2026-12-08T15:55:18+00:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage",
-   "title": "How much Amazon deforestation have Mennonites caused? New analysis tallies the damage",
-   "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Over the last 25 years, Mennonites have deforested nearly half a million hectares (1.2 million acres) of the Amazon Rainforest, according to a new analysis of satellite images. The conservative Christian group has established colonies dedicated to agriculture in Peru, Bolivia and Colombia, and has attempted to expand …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07215619/Screenshot-2026-12-07-155407-768x512.png",
-   "published": "2026-12-08T15:49:44+00:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no",
-   "title": "Wales drops green power target as part of new energy strategy",
-   "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Welsh government says that by 2040 it wants to have \"substantially expanded renewable energy generation\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a64/live/bdcc0c50-aaa8-11f1-b109-879e35c24276.jpg",
-   "published": "2026-12-08T15:38:14+00:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
-  },
-  {
-   "id": "https://www.climatechangenews.com/2026/12/08/coal-glut-rigid-power-system-hold-back-chinas-energy-transition",
-   "title": "Coal glut, rigid power system hold back China’s energy transition",
-   "url": "https://www.climatechangenews.com/2026/12/08/coal-glut-rigid-power-system-hold-back-chinas-energy-transition/",
-   "source": "Climate Home News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Global energy shocks are boosting momentum for China’s clean power shift, but structural barriers are making it harder to quit fossil-fuel generation, experts say The post Coal glut, rigid power system hold back China’s energy transition appeared first on Climate Home News .",
-   "image": null,
-   "published": "2026-12-08T15:31:17+00:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/klimapolitik/umweltpolitik-vor-der-zaesur",
-   "title": "Umweltpolitik vor der Zäsur",
-   "url": "https://klimareporter.de/klimapolitik/umweltpolitik-vor-der-zaesur",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Nach der Wahl eines Ministerpräsidenten der AfD in Sachsen-Anhalt befürchten Umweltverbände massive Rückschritte bei der Energiewende. Was die Landes-AfD in Regierungsverantwortung von ihren Ankündigungen auch umsetzen kann, ist offen.",
-   "image": null,
-   "published": "2026-12-08T14:31:32+01:00",
-   "first_seen": "2026-12-08T22:22:28.591516+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america",
-   "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-   "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Strong and sustained law enforcement actions against wildlife traffickers in recent years have disrupted the illegal jaguar trade in Latin America, making it discreet and opportunistic rather than open and an organized crime, according to investigations by the Netherlands-based NGO Wildlife Justice Commission (WJC). …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07193416/jaguar1-768x512.jpg",
-   "published": "2026-12-08T14:00:43+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
    "id": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
@@ -2994,21 +3023,6 @@
    "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
-   "id": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean",
-   "title": "What Color Is the Ocean?",
-   "url": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and bustle of everyday life. The color was also chosen for its connection to nature by highlighting […]",
-   "image": null,
-   "published": "2026-12-08T13:30:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
    "id": "https://jacobin.de/andreas-malm-verhaftung-paris-meinungsfreiheit-palaestina",
    "title": "Die Abschiebung von Andreas Malm zeigt, wen der Staat schützt – und wen nicht",
    "url": "https://jacobin.de/andreas-malm-verhaftung-paris-meinungsfreiheit-palaestina/",
@@ -3021,127 +3035,6 @@
    "summary": "Europäische Regierungen betrachten Kritiker Israels und des fossilen Kapitalismus wie der schwedische Klimawissenschaftler Andreas Malm zunehmend als Bedrohung für die öffentliche Ordnung. Kräfte, die hinter Krieg und Öko-Katastrophe stehen, werden hingegen hofiert und geschützt.",
    "image": "https://storage.ghost.io/c/1b/9d/1b9d5475-fc8b-4167-bce4-6d6bd12ae6ab/content/images/2026/12/imago0442996310h-1.jpg",
    "published": "2026-12-08T13:30:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://taz.de/Schiffe-mit-Atomantrieb/!6231885",
-   "title": "Schiffe mit Atomantrieb: Eine Seefahrt, die ist schmutzig",
-   "url": "https://taz.de/Schiffe-mit-Atomantrieb/!6231885/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die maritime Wirtschaft hat ein massives CO₂-Problem. Dadurch sind plötzlich auch Containerschiffe mit Atomantrieb ein Thema. Chance oder Scheindebatte? mehr...",
-   "image": "https://taz.de/picture/8907959/948/42689703.jpeg",
-   "published": "2026-12-08T12:24:00+01:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields",
-   "title": "Satellite data reveals more than a hundred methane leaks in New Mexico oil fields",
-   "url": "https://yaleclimateconnections.org/2026/12/satellite-data-reveals-more-than-a-hundred-methane-leaks-in-new-mexico-oil-fields/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Researchers identified 166 large methane-emission events at 121 oil and gas facilities in the Permian Basin. Many appeared to release far more pollution than companies reported to state regulators.",
-   "image": null,
-   "published": "2026-12-08T11:59:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-   "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-   "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white Christmas New Yorkers and others on the US east coast have in recent days been basking in sunny warm weather, out in T-shirts and shirts, sitting on coffee terraces and slurping ice-cream … in …",
-   "image": "https://i.guim.co.uk/img/media/7131b2660a774ebf75217909c61360258662335f/1286_1770_2783_2226/master/2783.jpg?width=140&quality=85&auto=format&fit=max&s=8f6079a7ebfdcc9d6c36d87dc104611c",
-   "published": "2026-12-08T11:00:46+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-   "title": "The Baaja law is a preview of Democratic betrayals | Judith Levine",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/08/baaja-permitting-bill-democrats-betrayal",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Bipartisan American Affordablity and Jobs Act ensures neither affordability nor jobs. But it poses a colossal danger to the environment The 417-page Bipartisan American Affordability and Jobs Act , or Baaja, raced through both houses of Congress within the first weeks of the lame-duck session. Almost every …",
-   "image": "https://i.guim.co.uk/img/media/ad354ef2b649f733db137f6620fd820472cd2f5d/500_0_4473_3579/master/4473.jpg?width=140&quality=85&auto=format&fit=max&s=90eaa3fe3cb898220d3515afa02749a0",
-   "published": "2026-12-08T11:00:45+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom",
-   "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
-   "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "KABAENA, Indonesia — The lagoons and deep water off the north shore of Kabaena Island have long provided a healthy living here in Baliara village. But expanding global demand for nickel has engulfed this forested Indonesian island in less than a decade. “When the sea was still clear, you could even see a pin drop,” […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07102921/Foto-Drone_WALHI-Sultra_Penambangan-Nikel-di-Kabaena-1-768x512.jpg",
-   "published": "2026-12-08T10:08:52+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs",
-   "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
-   "url": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here. Larry Ward says he was very conservative about spending money when he headed the finance committee of the board …",
-   "image": null,
-   "published": "2026-12-08T10:00:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers",
-   "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
-   "url": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel. Venture Global has charted an ambitious course for growth, with plans to become the nation’s largest exporter of liquefied natural gas, or LNG. Its second export terminal just began commercial …",
-   "image": null,
-   "published": "2026-12-08T09:55:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://grist.org/regulation/the-fight-over-americas-roadless-forests-goes-beyond-the-trees-themselves",
-   "title": "The fight over America’s roadless forests goes beyond the trees themselves",
-   "url": "https://grist.org/regulation/the-fight-over-americas-roadless-forests-goes-beyond-the-trees-themselves/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The Trump administration’s war on the “roadless rule” also affects wildfire risk, water quality, and Indigenous treaty rights.",
-   "image": null,
-   "published": "2026-12-08T09:45:00+00:00",
    "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
@@ -3809,36 +3702,6 @@
    "summary": "For decades, cities have buried rivers to make room for roads and buildings, and to get rid of pollution. Now, places worldwide are uncovering them. #DWEnvironment #Daylighting #Floods #Rivers #RiverRestoration #Naturebasedsolutions",
    "image": "https://i3.ytimg.com/vi/Rg64TOmNZdo/hqdefault.jpg",
    "published": "2026-11-29T14:00:17+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://truthout.org/articles/record-breaking-week-for-global-temperatures-is-exacerbating-historic-el-nino",
-   "title": "Record-Breaking Week for Global Temperatures Is Exacerbating Historic El Niño",
-   "url": "https://truthout.org/articles/record-breaking-week-for-global-temperatures-is-exacerbating-historic-el-nino/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "For the first time on record, temperatures have exceeded and remained 2°C above preindustrial levels for a full week.",
-   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2306280990-1200x900.jpg",
-   "published": "2026-11-28T17:44:04+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/jOpVqlJYPA0",
-   "title": "Can high-speed rail be both fast and safe?",
-   "url": "https://www.youtube.com/shorts/jOpVqlJYPA0",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "After two high-speed train crashes in Spain this year, people are wary of traveling by train. But don't get off just yet. #Sustainabletransport #Spain #Train #Crash #DWEnvironment",
-   "image": "https://i3.ytimg.com/vi/jOpVqlJYPA0/hqdefault.jpg",
-   "published": "2026-11-28T14:00:26+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]

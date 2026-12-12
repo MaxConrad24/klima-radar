@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:45:47.386864+00:00",
+ "updated": "2026-12-12T17:59:47.119621+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -10,8 +10,8 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
    "ok": false,
    "items": 0,
    "kept": 0,
@@ -22,7 +22,7 @@
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -43,7 +43,7 @@
    "url": "https://www.climatechangenews.com/feed/",
    "ok": true,
    "items": 40,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Common Dreams",
@@ -77,8 +77,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 7,
-   "kept": 2
+   "items": 11,
+   "kept": 3
   },
   {
    "name": "Grist",
@@ -99,7 +99,7 @@
    "url": "https://jacobin.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Jacobin (DE)",
@@ -137,11 +137,11 @@
    "kept": 0
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
    "ok": true,
-   "items": 8,
-   "kept": 8
+   "items": 75,
+   "kept": 6
   },
   {
    "name": "Nature – Climate change",
@@ -154,7 +154,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 39,
+   "items": 38,
    "kept": 13
   },
   {
@@ -218,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 11
+   "kept": 10
   },
   {
    "name": "Truthout",
@@ -232,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "YouTube – Andrewism",
