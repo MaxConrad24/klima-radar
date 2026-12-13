@@ -1,7 +1,143 @@
 {
- "updated": "2026-12-13T06:51:47.119639+00:00",
- "count": 232,
+ "updated": "2026-12-13T17:29:29.783751+00:00",
+ "count": 217,
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/DUEu6rLwVYY",
+   "title": "How can we live a simple life? #minimalism #poltical #climatechange #climate #socialism",
+   "url": "https://www.youtube.com/shorts/DUEu6rLwVYY",
+   "source": "YouTube – Our Changing Climate",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "I'm feeling overwhelmed by life. So, I made a long form video for Patreon trying to figure out how to live a simple life in an unsimple world : https://www.patreon.com/OurChangingClimate/posts/how-can-i-live-177754499 - - - - #minimalism #overwhelm #zen #politics #burnout #meditation #peace #climate #climatechange …",
+   "image": "https://i1.ytimg.com/vi/DUEu6rLwVYY/hqdefault.jpg",
+   "published": "2026-12-13T15:00:33+00:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+   "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+   "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.",
+   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11CLI-TEX-FRACKING-WATER-01-fqwv/11CLI-TEX-FRACKING-WATER-01-fqwv-mediumSquareAt3X.jpg",
+   "published": "2026-12-13T14:56:17+00:00",
+   "first_seen": "2026-12-11T04:23:15.929739+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/YAO7x2pGYPY",
+   "title": "Water everywhere, none to drink?",
+   "url": "https://www.youtube.com/shorts/YAO7x2pGYPY",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Climate change is melting Arctic permafrost, making tap water unsafe for drinking. Experts say ever-more communities will have to adapt to similar challenges. #Arctic #Norway #Permafrost #WaterSecurity #Svalbard #DWEnvironment",
+   "image": "https://i2.ytimg.com/vi/YAO7x2pGYPY/hqdefault.jpg",
+   "published": "2026-12-13T14:00:34+00:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows",
+   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+   "url": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Emissions from burning and producing gas had risen by more than 10 percent since 2015 and coal use also grew, study finds.",
+   "image": null,
+   "published": "2026-12-13T14:00:00+00:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://taz.de/Klimapolitik-der-EU/!6238086",
+   "title": "Klimapolitik der EU: Keine Einigung bei Reform des Emissionshandels",
+   "url": "https://taz.de/Klimapolitik-der-EU/!6238086/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Im Streit um die Rechte für den Ausstoß von Treibhausgasen macht die Industrie zunehmend Druck. Die EU-Staaten vertagen eine Entscheidung auf 2027. mehr...",
+   "image": "https://taz.de/picture/8922442/948/kokereischweigern.jpeg",
+   "published": "2026-12-13T10:55:00+01:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution",
+   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+   "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry. PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic bronchitis like his father and brother. But with electricity …",
+   "image": null,
+   "published": "2026-12-13T10:00:00+00:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/erdsystem/golfstrom-eiszeit-gegen-treibhaus",
+   "title": "Golfstrom: Eiszeit gegen Treibhaus",
+   "url": "https://klimareporter.de/erdsystem/golfstrom-eiszeit-gegen-treibhaus",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ein Planspiel simuliert einen Kältewinter in einer überhitzten Welt, ausgelöst durch eine kollabierende Atlantikströmung. Eine neue Studie prüft, wie realistisch das ist: In den meisten Regionen Europas dürfte es wärmer bleiben. Doch es gibt Ausnahmen, und die Forschenden insistieren: Das sei keine Entwarnung.",
+   "image": null,
+   "published": "2026-12-13T08:37:51+01:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point.",
+   "image": null,
+   "published": "2026-12-13T08:10:55-05:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+   "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
+   "image": null,
+   "published": "2026-12-13T06:59:39-05:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
+  },
   {
    "id": "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
    "title": "The four key items in Andy Burnham’s bulging in-tray",
@@ -125,7 +261,7 @@
   },
   {
    "id": "https://taz.de/EU-und-der-Emissionshandel/!6238052",
-   "title": "EU und der Emissionshandel: Keine Einigung beim CO2-Ausstoß",
+   "title": "EU und der Emissionshandel: Keine Einigung beim CO₂-Ausstoß",
    "url": "https://taz.de/EU-und-der-Emissionshandel/!6238052/",
    "source": "taz – Öko",
    "lang": "de",
@@ -272,6 +408,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/12042714/RS160260_benin_0004-768x512.jpg",
    "published": "2026-12-12T04:32:46+00:00",
    "first_seen": "2026-12-12T08:45:47.386864+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
+   "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-12T02:08:18-08:00",
+   "first_seen": "2026-12-13T17:29:29.783751+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
@@ -570,7 +721,7 @@
    "tags": [
     "news"
    ],
-   "summary": "Der Bundestag hat Energie-Gesetze beschlossen. Die AfD hat mit Fake News E-Autos diskreditiert. Der November lag über der 2-Grad-Grenze. mehr...",
+   "summary": "Der Bundestag hat Energie-Gesetze beschlossen. Die AfD hat mit Fake-News E-Autos diskreditiert. Der November lag über der 2-Grad-Grenze. mehr...",
    "image": "https://taz.de/picture/8921405/948/00-klima-update-Podcast-quad.jpeg",
    "published": "2026-12-11T13:47:00+01:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
@@ -1132,21 +1283,6 @@
    "summary": "Leonela Moncayo has lived her entire life in the shadow of gas flares, a byproduct of the oil industry. “Imagine a kitchen burner that is 20 times bigger, with much worse heat, affecting you and the surrounding environment … by burning dangerous toxins,” says the 16-year-old from Sucumbíos, a province in northeastern …",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10222541/310-768x512.jpg",
    "published": "2026-12-10T22:36:33+00:00",
-   "first_seen": "2026-12-11T04:23:15.929739+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-   "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
-   "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The state issued draft permits potentially allowing more than 30 million gallons a day to be released. Untreated, the wastewater is laden with heavy metals and radioactive material.",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11CLI-TEX-FRACKING-WATER-01-fqwv/11CLI-TEX-FRACKING-WATER-01-fqwv-mediumSquareAt3X.jpg",
-   "published": "2026-12-10T22:22:20+00:00",
    "first_seen": "2026-12-11T04:23:15.929739+00:00"
   },
   {
@@ -2164,99 +2300,6 @@
    "first_seen": "2026-12-10T01:29:41.547957+00:00"
   },
   {
-   "id": "https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21",
-   "title": "Klimawandel: Erderwärmung oder Abkühlung vom Atlantik – welcher Effekt wirkt stärker?",
-   "url": "https://www.spiegel.de/wissenschaft/erderwaermung-oder-abkuehlung-vom-atlantik-welcher-effekt-wirkt-in-europa-staerker-a-5177155b-75a5-4ea8-9e1d-47728c467e21#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Eine schwächere Atlantikströmung könnte für kalte Luft in Europa sorgen mit potenziell gravierenden Folgen. Eine neue Studie beschreibt, was dagegen spricht – und gibt trotzdem keine Entwarnung.",
-   "image": "https://cdn.prod.www.spiegel.de/images/b85663b8-6ff9-47a1-bc6f-04f21b53063f_w520_r2.08_fpx67.4_fpy50.98.jpg",
-   "published": "2026-12-09T18:07:00+01:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record",
-   "title": "Earth just set a ‘gobsmacking’ new heat record",
-   "url": "https://yaleclimateconnections.org/2026/12/earth-just-set-a-gobsmacking-new-heat-record/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "November 2026 is the first month to exceed 2°C above pre-industrial levels.",
-   "image": null,
-   "published": "2026-12-09T17:21:20+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city",
-   "title": "Storms tear through Paraguay’s capital, killing at least 8 and cutting power to most of the city",
-   "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "SANTIAGO, Chile (AP) — Rescuers searched for survivors and crews cleared hundreds of toppled trees Wednesday after violent storms tore through central Paraguay, killing at least eight people and leaving most of the capital without power. Most victims died under falling trees or collapsing buildings, including at least …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09171239/AP26343512396818-768x512.jpg",
-   "published": "2026-12-09T17:17:12+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
-   "id": "https://taz.de/Einigung-beim-EEG/!6237232",
-   "title": "Einigung beim EEG: Leichte Bremse für Ökostrom",
-   "url": "https://taz.de/Einigung-beim-EEG/!6237232/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Bundesregierung will Solar- und Windanlagen weniger fördern und so die Strom- und Netzkosten senken. Worauf sich die Fraktionen geeinigt haben. mehr...",
-   "image": "https://taz.de/picture/8915169/948/42612669.jpeg",
-   "published": "2026-12-09T16:39:00+01:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum",
-   "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
-   "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "In mid-August, Hurricane Lala roared along the western coast of Hawai‘i, the big island in the archipelago. It didn’t make landfall, but it triggered flash floods and mudslides that ripped more than a hundred homes away from their foundations. The storm also knocked down powerlines, plunging thousands of households …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09112620/BANNER-a.-%C2%A9-Neptune-X-JuanfraGarcia-Ruiz-Esparza-original-768x512.jpg",
-   "published": "2026-12-09T16:32:10+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas",
-   "title": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas",
-   "url": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Passara, SRI LANKA – When Cyclone Ditwah struck Sri Lanka in November 2025, the most devastating impact was experienced by the island’s Central Highlands. Though Vimalakumar Vishviya, a resident of Passara, a small town in the region’s Badulla district, was fortunate enough to escape a landslide, her house was left …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09152343/1-Landslides-768x512.jpg",
-   "published": "2026-12-09T16:26:37+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/q_A1L_unBgI",
    "title": "A cleaner future for ships?",
    "url": "https://www.youtube.com/shorts/q_A1L_unBgI",
@@ -2272,36 +2315,6 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
-   "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
-   "published": "2026-12-09T15:28:08+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/strom/korrekturen-an-reiches-energiewende-bremskurs",
-   "title": "Korrekturen an Reiches Energiewende-Bremskurs",
-   "url": "https://klimareporter.de/strom/korrekturen-an-reiches-energiewende-bremskurs",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Union und SPD haben sich auf die Reform der Ökostromförderung und des Netzausbaus geeinigt. Einige der umstrittensten Vorhaben von Bundeswirtschaftsministerin Reiche werden damit verhindert oder entschärft.",
-   "image": null,
-   "published": "2026-12-09T15:01:43+01:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/8PjnCC0u8Po",
    "title": "I asked Dom Monaghan about his favourite tree",
    "url": "https://www.youtube.com/shorts/8PjnCC0u8Po",
@@ -2314,21 +2327,6 @@
    "summary": "Check out the WWF's full video: https://www.youtube.com/watch?v=I9nJPzAT34U And be sure to donate to this year's Jingle Jam fundraiser, where donations are STILL being matched: https://tiltify.com/@drsimonclark/drsimonclark-jingle-jam-2026",
    "image": "https://i1.ytimg.com/vi/8PjnCC0u8Po/hqdefault.jpg",
    "published": "2026-12-09T15:00:32+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences",
-   "title": "Women ranger units in Zimbabwe, South Africa partner to share experiences",
-   "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Two women-led antipoaching initiatives in Southern Africa — Zimbabwe’s Akashinga and South Africa’s Black Mambas — have partnered to make wildlife patrolling more effective. In a statement issued Dec. 4, the groups announced a collaboration that will see their rangers train together, exchange visits, and share …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09122938/6b12be2ff64e475df1adc407_6b11e3e3795f118e4d19616a_Dec4_hero_BlackMambas_16x9-768x512.jpeg",
-   "published": "2026-12-09T14:42:58+00:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
@@ -2362,81 +2360,6 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
-   "id": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
-   "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why | Greg Jericho",
-   "url": "https://www.theguardian.com/business/grogonomics/2026/dec/10/labor-greenhouse-gas-emissions-report-climate-global-heating-coal-australia",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century Every three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored. This time around, the …",
-   "image": "https://i.guim.co.uk/img/media/50b16fd2f595502405aef88e33efd2f382e7ae7a/387_0_5413_4333/master/5413.jpg?width=140&quality=85&auto=format&fit=max&s=2b1e01cfcd5b4346508f4fb23bdc5f1e",
-   "published": "2026-12-09T14:00:42+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation",
-   "title": "In Brazil, restoration projects help communities lead on conservation",
-   "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Only the eldest in Tutóia remember the lushness of the mangroves and the wildlife beeming within, before the forests were largely cleared to make way for salt production in the early 20th century. Maria Elena Vieira lives in the municipality on the coastline of the state of Maranhão in Brazil and has only heard …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03142010/1-1-768x512.jpg",
-   "published": "2026-12-09T14:00:39+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://taz.de/Gas-aus-dem-Welterbe-Wattenmeer/!6236777",
-   "title": "Gas aus dem Welterbe Wattenmeer: CDU wirft Meeresschutz über Bord",
-   "url": "https://taz.de/Gas-aus-dem-Welterbe-Wattenmeer/!6236777/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Im Naturschutzgebiet vor Borkum will ein Energiekonzern nach Erdgas bohren. Die CDU sei für sein Lobbying offen fürchtet die Deutsche Umwelthilfe. mehr...",
-   "image": "https://taz.de/picture/8911291/948/536158592-1-.jpeg",
-   "published": "2026-12-09T13:34:00+01:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster",
-   "title": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an ‘environmental disaster’",
-   "url": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In early September, employees at a post office in the Southern Brazilian state of Paraná came across a strange piece of mail: plastic boxes containing three corn snakes, a species native to the U.S. In recent years, exotic reptiles, those living outside their natural range, have been turning up across Brazil, as a …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09104454/gecko_iterat-768x471.png",
-   "published": "2026-12-09T13:07:55+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too",
-   "title": "Can blackouts happen underwater too?",
-   "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Scientists have identified a new threat to the oceans: dark waves. Marine dark waves are sudden, yet intense, bouts of underwater darkness. They are caused by a wide array of reasons, exacerbated by global warming and are dangerous to marine ecosystems. Scientists have detected up to 80 such events along one coast in …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09124429/Mongabay_Thumbnail_DarkWave_Featured-338x512.jpg",
-   "published": "2026-12-09T12:45:21+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/09/case-regenerative-smallholder-farming",
    "title": "The case for regenerative smallholder farming",
    "url": "https://theecologist.org/2026/dec/09/case-regenerative-smallholder-farming",
@@ -2452,66 +2375,6 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation",
-   "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
-   "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In 2017, researchers mapped the chemical makeup of Peru’s Andean-Amazonian forests using aerial scans, providing an in-depth look at how these areas differ and function. Now, a recent study has used that work to enable a far better understanding of how birds use these habitats — with potential conservation …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07191708/Image_4-768x512.png",
-   "published": "2026-12-09T12:00:58+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/whats-the-climate-impact-of-biofuels-it-depends-on-what-goes-into-them",
-   "title": "What’s the climate impact of biofuels? It depends on what goes into them",
-   "url": "https://yaleclimateconnections.org/2026/12/whats-the-climate-impact-of-biofuels-it-depends-on-what-goes-into-them/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Fuels made from waste materials may offer climate benefits, while those that drive agricultural expansion and deforestation can do more harm than good.",
-   "image": null,
-   "published": "2026-12-09T11:59:00+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study",
-   "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
-   "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Two commercially harvested species of sea cucumber may live decades longer than previously known, according to a pair of recent studies conducted in the Great Barrier Reef. The findings of the two studies, on the leopardfish (Bohadschia argus) and black teatfish (Holothuria whitmaei), respectively, could affect how …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08133449/a.-%C2%A9-Sue-Churchill-original-768x512.jpg",
-   "published": "2026-12-09T11:35:56+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight",
-   "title": "Repeated island sale listings raise questions over Indonesia’s coastal oversight",
-   "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Indonesian government says it’s investigating the $3 million listing of an islet for sale online, after it was flagged by a watchdog group for violating a law prohibiting the sale of entire islands. Pulau Jantai, a 2-hectare (5-acre) islet in the Natuna archipelago between Sumatra and Borneo, currently hosts a …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2022/12/07091714/Gugusan-Pulau-Widi-Halmahera-Selatan-yang-sangat-menawan-pemandangannya-foto-M-Ichi-5-768x512.jpeg",
-   "published": "2026-12-09T10:45:12+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
    "id": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
    "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
    "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
@@ -2524,81 +2387,6 @@
    "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol appeared first on Carbon Brief .",
    "image": null,
    "published": "2026-12-09T10:22:00+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-   "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use …",
-   "image": "https://i.guim.co.uk/img/media/79138dc6e9964d4cf057c393526aa26bb04bb071/2320_755_5936_4749/master/5936.jpg?width=140&quality=85&auto=format&fit=max&s=a1591ac0758070dfa3e4ac35b1f6c3f0",
-   "published": "2026-12-09T10:00:38+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction",
-   "title": "Sea Otters Could Help Restore Oregon’s Kelp Forests. But Crab Fishers Have Concerns.",
-   "url": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "NEWPORT, Ore.—Sea otters are hard to avoid in this coastal city. You’ll find them depicted in public sculptures, gracing gift shop windows and appearing on an array of postcards. Eight miles to the north, the unincorporated community of Otter Rock sits perched above a craggy shoreline continually battered by waves. …",
-   "image": null,
-   "published": "2026-12-09T10:00:00+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/technik/kohle-fuer-den-stahl-von-gestern",
-   "title": "Kohle für den Stahl von gestern",
-   "url": "https://klimareporter.de/technik/kohle-fuer-den-stahl-von-gestern",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Obwohl grüner Stahl vorankommt, planen Konzerne weltweit einen massiven Ausbau der Kohleförderung für die Stahlproduktion. Das zeigt die neue \"Metallurgical Coal Exit List\" der Organisation Urgewald.",
-   "image": null,
-   "published": "2026-12-09T09:46:55+01:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://grist.org/culture/unboxing-holiday-gift-consumerism-happiness-psychology",
-   "title": "What a 25-pound box of unwanted stuff taught me about gift giving",
-   "url": "https://grist.org/culture/unboxing-holiday-gift-consumerism-happiness-psychology/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "I spent years arguing that presents don’t make us happy. I hadn’t considered what should take their place.",
-   "image": null,
-   "published": "2026-12-09T09:45:00+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation",
-   "title": "Bangladesh’s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
-   "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Surprising many officials attending a government meeting on Nov. 19, the Ministry of Fisheries and Livestock of Bangladesh, which is not mandated to oversee wildlife affairs, proposed a new law to legalize commercial farming of varied wildlife and empower its specialized department to regulate licensing commercial …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09082214/Indian_peacock_Pavo_cristatus_Jardim_Botanico_Tropical_Lisbon_Portugal_approx._GPS_location_julesvernex2-768x512.jpg",
-   "published": "2026-12-09T09:27:20+00:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
@@ -3490,22 +3278,6 @@
    "summary": "The IEA’s latest World Energy Outlook reveals an extraordinary contradiction. The economics of clean energy have never been more compelling, electrification is accelerating, and emerging technologies are increasingly threatening the dominance of fossil fuels. Yet, against the backdrop of a failed COP31 and the IPCC’s …",
    "image": "https://i1.ytimg.com/vi/hy_M_jNGFDM/hqdefault.jpg",
    "published": "2026-11-29T18:00:39+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/Rg64TOmNZdo",
-   "title": "Why cities are uncovering their buried rivers",
-   "url": "https://www.youtube.com/shorts/Rg64TOmNZdo",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video",
-    "extremwetter"
-   ],
-   "summary": "For decades, cities have buried rivers to make room for roads and buildings, and to get rid of pollution. Now, places worldwide are uncovering them. #DWEnvironment #Daylighting #Floods #Rivers #RiverRestoration #Naturebasedsolutions",
-   "image": "https://i3.ytimg.com/vi/Rg64TOmNZdo/hqdefault.jpg",
-   "published": "2026-11-29T14:00:17+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]
