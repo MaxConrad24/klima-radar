@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:59:47.119621+00:00",
+ "updated": "2026-12-13T02:51:28.259915+00:00",
  "sources": [
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -8,14 +8,6 @@
    "items": 0,
    "kept": 0,
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
    "name": "BBC – Science & Environment",
@@ -144,6 +136,13 @@
    "kept": 6
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 8
+  },
+  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -155,7 +154,7 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
    "items": 38,
-   "kept": 13
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -204,7 +203,7 @@
    "url": "https://rss.sueddeutsche.de/rss/Wissen",
    "ok": true,
    "items": 15,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "The Ecologist",
@@ -225,14 +224,14 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Yale Climate Connections",
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "YouTube – Andrewism",
