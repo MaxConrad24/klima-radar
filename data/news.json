@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-14T02:27:48.733242+00:00",
- "count": 199,
+ "updated": "2026-12-14T07:03:05.183758+00:00",
+ "count": 197,
  "items": [
+  {
+   "id": "https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562",
+   "title": "Ecuador ruft dreimonatigen Notstand wegen El Niño aus",
+   "url": "https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Wegen der Folgen des Klimaphänomens El Niño hat Ecuador den nationalen Notstand ausgerufen. Das benachbarte Peru erklärte einen Gesundheitsnotstand – hier befördert »El Niño« die Ausbreitung von Epidemien.",
+   "image": "https://cdn.prod.www.spiegel.de/images/58cff972-d466-4c55-b823-04575be710a2_w520_r2.08_fpx33.31_fpy49.97.jpg",
+   "published": "2026-12-14T07:37:00+01:00",
+   "first_seen": "2026-12-14T07:03:05.183758+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/14/radical-transformation",
+   "title": "A radical transformation",
+   "url": "https://theecologist.org/2026/dec/14/radical-transformation",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "A radical transformation Channel Comment brendan 14th December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-14T07:00:00+00:00",
+   "first_seen": "2026-12-14T07:03:05.183758+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration",
+   "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the swampy sediment. Cranuca inversa, a fiddler crab found along the Red Sea and down the Western Indian Ocean’s shoreline, hadn’t been definitively recorded by scientists …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09101137/InverseFiddlerCrab.Cranuca.inversa_Egypt_DaymaINaturalistBYNC4.0-768x512.jpg",
+   "published": "2026-12-14T06:22:27+00:00",
+   "first_seen": "2026-12-14T07:03:05.183758+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance",
+   "title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
+   "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Researchers in India have confirmed the rediscovery of a frog in the Himalayas that hadn’t been recorded in more than 40 years, reports Mongabay India’s Manish Chandra Mishra. The Dehradun stream frog (Amolops chakrataensis) was previously known only from a single specimen collected in 1985 near a town called …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14045826/Chakrata-Torrent-Frogc-Saurav-Chaudhary-Amit-Badola-1200x800-1-768x512.jpeg",
+   "published": "2026-12-14T04:58:55+00:00",
+   "first_seen": "2026-12-14T07:03:05.183758+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds",
+   "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+   "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14041411/OT_DEFORESTATION_-PT-INDOSUBUR-SUKSES-MAKMUR_SEPTEMBER-2026_01-1-768x512.jpg",
+   "published": "2026-12-14T04:18:31+00:00",
+   "first_seen": "2026-12-14T07:03:05.183758+00:00"
+  },
   {
    "id": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
    "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
@@ -1983,36 +2058,6 @@
    "first_seen": "2026-12-10T17:59:29.184487+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/how-mongabay-gathered-data-for-its-global-project-on-voluntary-isolated-tribes",
-   "title": "How Mongabay gathered data for its global project on voluntary isolated tribes",
-   "url": "https://news.mongabay.com/2026/12/how-mongabay-gathered-data-for-its-global-project-on-voluntary-isolated-tribes/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Method: This assessment gathered geospatial data and maps identifying areas with the confirmed presence of peoples living in voluntary isolation, provided by national Indigenous organizations and experts in each country where they live. ‘Confirmed’ refers to investigations by researchers or state agencies that …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/14173318/g.-Sunset_at_Andaman_Islands-768x512.jpeg",
-   "published": "2026-12-10T07:00:59+00:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land",
-   "title": "Brazil’s Pataxó Indigenous people face continued violence as encroachment advances on their Bahia land",
-   "url": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Clear-water beaches, resorts, inns and popular tourist destinations span the southern coast of the Brazilian state of Bahia, stretching between Prado, Cumuruxatiba and Porto Seguro municipalities. Known as the landing site of the first Portuguese caravels in 1500, the Costa do Descobrimento, which translates to …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08144408/1280px-Dia_da_Resistencia_Indigena-768x512.jpg",
-   "published": "2026-12-10T07:00:54+00:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
-  },
-  {
    "id": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
    "title": "CO2-driven chemical recycling of dynamic polymers",
    "url": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
@@ -2085,67 +2130,6 @@
    "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
    "image": null,
    "published": "2026-12-10T06:00:00+00:00",
-   "first_seen": "2026-12-10T06:53:35.593102+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species",
-   "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
-   "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In a high-altitude volcanic region of the Chilean Andes, researchers have identified a new-to-science species of scorpion that’s currently known only from a small area. Like many other scorpions, the newly described species glows under ultraviolet light, which helped researchers spot it at night. The researchers were …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan-768x512.jpg",
-   "published": "2026-12-10T05:57:52+00:00",
-   "first_seen": "2026-12-10T06:53:35.593102+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
-   "title": "Ghana could earn millions from verified reductions in deforestation",
-   "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "After demonstrating its progress in forest protection, Ghana has become the first African country to qualify for climate finance under an international scheme. The finance will flow through the LEAF Coalition, a partnership of governments and private companies that can now buy carbon credits recently issued to Ghana …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-768x512.jpg",
-   "published": "2026-12-10T05:15:52+00:00",
-   "first_seen": "2026-12-10T06:53:35.593102+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-   "title": "Global Warming Surpassed a Grim Marker in November",
-   "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
-   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-09-cli-monthly-air-anom-index/2026-12-09-cli-monthly-air-anom-index-mediumSquareAt3X-v4.png",
-   "published": "2026-12-10T03:00:29+00:00",
-   "first_seen": "2026-12-10T06:53:35.593102+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november",
-   "title": "The world just got its first taste of life at 2C of warming",
-   "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "November was marked by droughts, floods, and enough heat to pass a major climate milestone, according to a new report.",
-   "image": null,
-   "published": "2026-12-10T03:00:00+00:00",
    "first_seen": "2026-12-10T06:53:35.593102+00:00"
   },
   {
@@ -2989,21 +2973,6 @@
    "summary": "The Sierra Club recommends that data center construction be slowed, with renewable energy made the new standard.",
    "image": "https://truthout.org/app/uploads/2026/12/2026-1130-data-centers-1200x900.jpg",
    "published": "2026-11-30T19:48:35+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/nov/30/children-face-hunger-amid-climate-chaos",
-   "title": "Children face hunger amid climate chaos",
-   "url": "https://theecologist.org/2026/nov/30/children-face-hunger-amid-climate-chaos",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Children face hunger amid climate chaos Channel News brendan 30th November 2026 Teaser Media",
-   "image": null,
-   "published": "2026-11-30T07:00:00+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]
