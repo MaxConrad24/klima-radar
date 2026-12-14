@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-14T07:03:05.183758+00:00",
+ "updated": "2026-12-14T18:59:33.164947+00:00",
  "sources": [
+  {
+   "name": "Climate Home News",
+   "url": "https://www.climatechangenews.com/feed/",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
   {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
@@ -10,43 +18,19 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "YouTube – Andrewism",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "name": "YouTube – Just Have a Think",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "name": "YouTube – Simon Clark",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
-  },
-  {
-   "name": "YouTube – Terra X Lesch & Co",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5E9-r42JlymhLPnDv2wHuA",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -60,14 +44,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 7
-  },
-  {
-   "name": "Climate Home News",
-   "url": "https://www.climatechangenews.com/feed/",
-   "ok": true,
-   "items": 40,
-   "kept": 3
+   "kept": 6
   },
   {
    "name": "Common Dreams",
@@ -109,14 +86,14 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Inside Climate News",
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 10
+   "kept": 8
   },
   {
    "name": "Jacobin",
@@ -165,7 +142,7 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Nature Climate Change",
@@ -179,7 +156,7 @@
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 11
+   "kept": 14
   },
   {
    "name": "New York Times – Climate",
@@ -228,7 +205,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -238,18 +215,11 @@
    "kept": 2
   },
   {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 10
-  },
-  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "Truthout",
@@ -264,6 +234,13 @@
    "ok": true,
    "items": 10,
    "kept": 3
+  },
+  {
+   "name": "YouTube – Andrewism",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
+   "ok": true,
+   "items": 15,
+   "kept": 0
   },
   {
    "name": "YouTube – Climate Adam",
@@ -287,6 +264,13 @@
    "kept": 9
   },
   {
+   "name": "YouTube – Just Have a Think",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
+   "ok": true,
+   "items": 15,
+   "kept": 2
+  },
+  {
    "name": "YouTube – Our Changing Climate",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
    "ok": true,
@@ -298,7 +282,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1Y7onDsPyfP-lu--SXF-ew",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "YouTube – Second Thought",
@@ -308,11 +292,25 @@
    "kept": 0
   },
   {
+   "name": "YouTube – Simon Clark",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
+   "ok": true,
+   "items": 15,
+   "kept": 8
+  },
+  {
+   "name": "YouTube – Terra X Lesch & Co",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5E9-r42JlymhLPnDv2wHuA",
+   "ok": true,
+   "items": 15,
+   "kept": 0
+  },
+  {
    "name": "tagesschau – Wissen",
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "taz – Öko",
