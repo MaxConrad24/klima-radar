@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:38:16.533658+00:00",
+ "updated": "2026-12-15T13:18:34.375052+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,19 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 3
+   "kept": 6
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -86,7 +78,7 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Inside Climate News",
@@ -114,7 +106,7 @@
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -142,6 +134,13 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
+   "kept": 4
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
    "kept": 5
   },
   {
@@ -155,8 +154,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 38,
-   "kept": 10
+   "items": 39,
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -184,7 +183,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Severe Weather Europe",
@@ -198,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 3
+   "kept": 5
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -219,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Truthout",
@@ -296,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -317,7 +316,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 7
+   "kept": 6
   }
  ]
 }

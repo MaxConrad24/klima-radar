@@ -1,7 +1,173 @@
 {
- "updated": "2026-12-15T08:38:16.533658+00:00",
- "count": 180,
+ "updated": "2026-12-15T13:18:34.375052+00:00",
+ "count": 179,
  "items": [
+  {
+   "id": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c",
+   "title": "Autoindustrie: EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+   "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Das Aus für Diesel und Benziner soll gelockert werden: Das Europaparlament hat sich für eine Aufweichung europäischer Klimaregeln für Neuwagen ausgesprochen. Nun muss der Kompromiss noch mit den Mitgliedstaaten verhandelt werden.",
+   "image": "https://cdn.prod.www.spiegel.de/images/87074a32-4f67-4660-b701-fb7052cc4d1f_w520_r2.08_fpx60_fpy50.jpg",
+   "published": "2026-12-15T13:24:00+01:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/dermatologist-warns-of-climate-changes-effects-on-skin-health",
+   "title": "Dermatologist warns of climate change’s effects on skin health",
+   "url": "https://yaleclimateconnections.org/2026/12/dermatologist-warns-of-climate-changes-effects-on-skin-health/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "A global survey highlights growing concerns about skin conditions linked to extreme weather and infectious diseases.",
+   "image": null,
+   "published": "2026-12-15T11:59:00+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.spiegel.de/wissenschaft/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377",
+   "title": "Super-El-Niño erklärt: Wie sich das Klimaphänomen weltweit bemerkbar macht",
+   "url": "https://www.spiegel.de/wissenschaft/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Eine SPIEGEL-Grafik zeigt, was ein Super-El-Niño 2026 überall auf dem Globus anrichtet: Im Frühjahr braute sich im Pazifik Unheil zusammen, nun nähert sich der Höhepunkt.",
+   "image": "https://cdn.prod.www.spiegel.de/images/4908288e-b309-47e0-a212-37a7bf355602_w520_r2.08_fpx51_fpy49.png",
+   "published": "2026-12-15T11:57:00+01:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
+   "title": "Brände in Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
+   "url": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Es brennt im Amazonasregenwald. Infolge des aktuellen Super-El-Niños bleibt der Regen aus. Ein deutscher Erdsystemforscher hat simuliert: Wie weit ist es noch, bis das ganze Ökosystem kippt?",
+   "image": "https://cdn.prod.www.spiegel.de/images/f3c023c5-9154-4588-a526-79be8a28ebab_w520_r2.08_fpx59_fpy88.jpg",
+   "published": "2026-12-15T11:57:00+01:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/erdsystem/der-erde-geht-der-boden-aus",
+   "title": "Der Erde geht der Boden aus",
+   "url": "https://klimareporter.de/erdsystem/der-erde-geht-der-boden-aus",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Pro Jahr werden weltweit fruchtbare Landflächen von der Größe Ägyptens geschädigt. Ein neuer UN-Report warnt vor dramatischen Folgen für Ernährungssicherheit, Wasserversorgung und Weltwirtschaft.",
+   "image": null,
+   "published": "2026-12-15T11:07:58+01:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
+   "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-15T11:02:07+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
+   "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+   "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-trump-pollution2-pgvj/14daily-trump-pollution2-pgvj-mediumSquareAt3X-v2.jpg",
+   "published": "2026-12-15T11:00:10+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
+   "title": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
+   "url": "https://www.nytimes.com/2026/12/15/weather/snl-el-nino-chris-farley.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The climate phenomenon has shaped weather for ages. In the late ’90s, it became a household name and a meme that refuses to blow over.",
+   "image": null,
+   "published": "2026-12-15T10:00:27+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+   "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "We pay dearly for short-termism and cuts on climate, employment, defence and health. Prevention isn’t just better than cure – it’s vastly cheaper Chancellor John Healey did something bold in his budget – he created a new category of public spending for prevention , to try to overcome governments’ perennial bias …",
+   "image": "https://i.guim.co.uk/img/media/2335682b973a968434c062932f3e827f8e6a8370/513_0_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=6bf5842ced6faa27bab40053f29e1d78",
+   "published": "2026-12-15T10:00:18+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops",
+   "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
+   "url": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security. In the latest Global Land Outlook report, published …",
+   "image": null,
+   "published": "2026-12-15T10:00:00+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
+  {
+   "id": "https://grist.org/science/trump-science-cuts-great-lakes",
+   "title": "How Trump’s science cuts rippled across the Great Lakes",
+   "url": "https://grist.org/science/trump-science-cuts-great-lakes/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Administration policies reduced staff, slowed monitoring, and delayed research around the region, according to a new report.",
+   "image": null,
+   "published": "2026-12-15T09:45:00+00:00",
+   "first_seen": "2026-12-15T13:18:34.375052+00:00"
+  },
   {
    "id": "https://klimareporter.de/deutschland/unverstandene-energiewende-lange-wellen-fuer-den-umweltminister-und-ein-aufruf-gegen-militarisierung",
    "title": "Unverstandene Energiewende, lange Wellen für den Umweltminister und ein Aufruf gegen Militarisierung",
@@ -163,7 +329,7 @@
     "news"
    ],
    "summary": "Aline is a 22-year-old ranger at Kahuzi-Biega National Park in Democratic Republic of Congo. While walking through the dense forest where she used to work for three years before rebels attacked, she notices that none of the things she knows should be in her way are here. No gorillas, no monkeys. She is an Indigenous …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14123530/AP21010549846880-1-768x512-1.jpg",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14123530/AP21010549846880-1-768x512-2.jpg",
    "published": "2026-12-14T23:35:01+00:00",
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
@@ -298,14 +464,14 @@
    "tags": [
     "news"
    ],
-   "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+   "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
    "published": "2026-12-14T19:30:30+00:00",
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
   {
    "id": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-   "title": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
+   "title": "‘I know what it means to wake up without water’: the growing crisis of scarcity",
    "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
    "source": "The Guardian – Climate crisis",
    "lang": "en",
@@ -314,7 +480,7 @@
     "news"
    ],
    "summary": "State officials, philanthropic leaders and civil society groups met to try to address issue of water access in developing world “I’m standing here as a minister of water, without water in my own village,” said South Africa’s Pemmy Majodina. “I know what it means to wake up without water, to wake up at 4am, walk 4km to …",
-   "image": "https://i.guim.co.uk/img/media/75d58148f71eb78ff05499dbf740e48839d45864/803_0_1926_1541/master/1926.jpg?width=140&quality=85&auto=format&fit=max&s=cbf251d0866f36dcd31db7cab14a2cd1",
+   "image": "https://i.guim.co.uk/img/media/d28f6f11c1e59071b6f4ca34f656909e49b3f620/238_0_2973_2378/master/2973.jpg?width=140&quality=85&auto=format&fit=max&s=b0cd9d2e6250c7e1942d9b9662dcc6d9",
    "published": "2026-12-14T19:20:29+00:00",
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
@@ -1478,21 +1644,6 @@
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
-   "id": "https://www.spiegel.de/mobilitaet/auto/verbrenner-aus-vor-dem-aus-wie-die-autolobby-uns-austrickst-und-sich-selbst-a-3d5e1a25-df1d-4c73-8b6b-c67b3226b2cb",
-   "title": "Verbrenner-Aus vor dem Aus: Wie die Autolobby uns austrickst – und sich selbst",
-   "url": "https://www.spiegel.de/mobilitaet/auto/verbrenner-aus-vor-dem-aus-wie-die-autolobby-uns-austrickst-und-sich-selbst-a-3d5e1a25-df1d-4c73-8b6b-c67b3226b2cb#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Nachfrage nach Elektroautos wächst und wächst, doch EU-Politiker und Industrie versuchen verzweifelt, den Verbrenner zu retten. Und so entsteht gerade das womöglich absurdeste Regelwerk, das Brüssel je gesehen hat.",
-   "image": "https://cdn.prod.www.spiegel.de/images/06899a7c-e636-4de7-a204-4d6a9e7389a7_w520_r2.08_fpx33.31_fpy49.99.jpg",
-   "published": "2026-12-11T13:55:00+01:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
    "id": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil",
    "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
    "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
@@ -1505,36 +1656,6 @@
    "summary": "New social media trade and demand push investigators beyond seizures to track animal smuggling.",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10174115/10-768x512.jpg",
    "published": "2026-12-11T13:52:24+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://taz.de/Podcast-klima-updatedeg/!6237949",
-   "title": "Podcast „klima update°“: Was ist aus Reiches Energiewende-Kahlschlag geworden?",
-   "url": "https://taz.de/Podcast-klima-updatedeg/!6237949/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Der Bundestag hat Energie-Gesetze beschlossen. Die AfD hat mit Fake-News E-Autos diskreditiert. Der November lag über der 2-Grad-Grenze. mehr...",
-   "image": "https://taz.de/picture/8921405/948/00-klima-update-Podcast-quad.jpeg",
-   "published": "2026-12-11T13:47:00+01:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show",
-   "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
-   "url": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For years, Canada’s leading national mining organization argued the country’s government should limit a watchdog agency’s powers to probe alleged human rights violations and environmental damage linked to Canadian corporations’ work overseas. Then it shifted focus, urging the government to close the agency. That …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10194938/c.-2026-11-14-9-LH-Manila-20_0-768x512.jpg",
-   "published": "2026-12-11T13:00:35+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
@@ -1565,128 +1686,6 @@
    "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
    "image": null,
    "published": "2026-12-11T12:36:10+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles",
-   "title": "Former egg collectors lead night patrols to save Malaysia’s endangered river turtles",
-   "url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Along the banks of the Kemaman River on the east coast of Peninsular Malaysia, former turtle egg harvesters now spend their nights guarding rare riverine turtles, reports contributor Ashley Yeong for Mongabay. The men in this 13-member team, who once collected turtle eggs for consumption, are today known as the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11121059/TCS-Release-malaysia-terrapin-768x512.jpg",
-   "published": "2026-12-11T12:11:27+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta",
-   "title": "Tree planting offers a way to reduce flooding in the Mississippi Delta",
-   "url": "https://yaleclimateconnections.org/2026/12/tree-planting-offers-a-way-to-reduce-flooding-in-the-mississippi-delta/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Conservation programs pay landowners to convert flood-prone farmland back into forests and other natural vegetation.",
-   "image": null,
-   "published": "2026-12-11T11:59:00+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide",
-   "title": "Heat from cities is spilling into protected forests worldwide",
-   "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Cities are made up of materials that absorb and radiate heat, like concrete and asphalt, which can raise the average air temperature by several degrees relative to the surrounding area. Known as the urban heat island effect, this phenomenon can be deadly for residents, especially in tropical areas that face warmer, …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10230338/urbanheat_photo3-768x512.jpg",
-   "published": "2026-12-11T11:15:20+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks",
-   "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
-   "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth Linthicum walked the dirt road on a farm outside the city center in Nairobi, Kenya. They were headed to the dambos—shallow depressions in grassy wetlands that become mosquito breeding grounds when flooded. It was a cool, cloudy day in January 2016, and …",
-   "image": null,
-   "published": "2026-12-11T10:00:00+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate",
-   "title": "The 4 big questions that will determine BAAJA’s climate impact",
-   "url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Experts are trying to figure out if permitting reform will cut emissions. Here’s what they’re watching.",
-   "image": null,
-   "published": "2026-12-11T09:45:00+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://grist.org/climate/utah-snowpack-ski-resorts-climate",
-   "title": "This Utah county is known for skiing. It’s losing snow fast.",
-   "url": "https://grist.org/climate/utah-snowpack-ski-resorts-climate/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In Summit County, warmer winters mean shorter ski seasons and unexpected challenges for farmers.",
-   "image": null,
-   "published": "2026-12-11T09:30:00+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/whats-making-this-el-nino-such-a-deadly-monster",
-   "title": "What’s making this El Niño such a deadly monster",
-   "url": "https://grist.org/extreme-weather/whats-making-this-el-nino-such-a-deadly-monster/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The oceanic phenomenon has wreaked havoc before, sure enough. But here's what's different this time around.",
-   "image": null,
-   "published": "2026-12-11T09:15:00+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://www.climatechangenews.com/2026/12/11/africas-great-green-wall-flounders-as-donors-count-transport-and-cement-projects-in-their-contributions",
-   "title": "Africa’s Great Green Wall flounders, as donors count transport and cement projects in their contributions",
-   "url": "https://www.climatechangenews.com/2026/12/11/africas-great-green-wall-flounders-as-donors-count-transport-and-cement-projects-in-their-contributions/",
-   "source": "Climate Home News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Experts and officials question how ferries, roads and other infrastructure - some in cities - support the plan to restore rural land and hold back the desert The post Africa’s Great Green Wall flounders, as donors count transport and cement projects in their contributions appeared first on Climate Home News .",
-   "image": null,
-   "published": "2026-12-11T09:00:00+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
@@ -2395,21 +2394,6 @@
    "summary": "Europäische Regierungen betrachten Kritiker Israels und des fossilen Kapitalismus wie der schwedische Klimawissenschaftler Andreas Malm zunehmend als Bedrohung für die öffentliche Ordnung. Kräfte, die hinter Krieg und Öko-Katastrophe stehen, werden hingegen hofiert und geschützt.",
    "image": "https://storage.ghost.io/c/1b/9d/1b9d5475-fc8b-4167-bce4-6d6bd12ae6ab/content/images/2026/12/imago0442996310h-1.jpg",
    "published": "2026-12-08T13:30:00+00:00",
-   "first_seen": "2026-12-08T14:15:32.746272+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-   "title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
-   "image": null,
-   "published": "2026-12-08T07:49:00-05:00",
    "first_seen": "2026-12-08T14:15:32.746272+00:00"
   },
   {
