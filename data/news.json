@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-16T05:01:24.622507+00:00",
+ "updated": "2026-12-16T08:03:58.326210+00:00",
  "count": 192,
  "items": [
+  {
+   "id": "https://taz.de/Klimakrise-und-El-Nino/!6238725",
+   "title": "Klimakrise und El Niño: El Niño sorgt für Starkregen, Dürre, Krankheit – und Schnee?",
+   "url": "https://taz.de/Klimakrise-und-El-Nino/!6238725/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Das Wetterphänomen El Niño erreicht bald seinen Höhepunkt, sagen Forscher:innen. Richtig vorbei ist es demnach erst im Frühling. mehr...",
+   "image": "https://taz.de/picture/8927235/948/42754708.jpeg",
+   "published": "2026-12-16T07:06:00+01:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions",
+   "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
+   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple rushed to their nearby farm, close to …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-768x512.jpg",
+   "published": "2026-12-16T07:00:52+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
+   "title": "Oil recruitment pipelines shut off",
+   "url": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Oil recruitment pipelines shut off Channel News brendan 16th December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-16T07:00:00+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+   "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems …",
+   "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
+   "published": "2026-12-16T05:00:30+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in …",
+   "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
+   "published": "2026-12-16T05:00:29+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
   {
    "id": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding",
    "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
@@ -33,6 +111,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15094609/IMG_20170723_125335731-768x512.jpg",
    "published": "2026-12-16T01:46:14+00:00",
    "first_seen": "2026-12-16T05:01:24.622507+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation",
+   "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+   "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to hangovers. Mainland Southeast Asia’s last […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
+   "published": "2026-12-16T01:30:50+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
@@ -1950,51 +2043,6 @@
    "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/tschechien-baut-grosses-mini-akw",
-   "title": "Tschechien baut großes Mini‑AKW",
-   "url": "https://klimareporter.de/strom/tschechien-baut-grosses-mini-akw",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Tschechien setzt beim Ausbau der Atomkraft auch auf Small Modular Reactors. Der erste soll im südböhmischen Temelín entstehen. Ein Unfall könnte Gebiete bis nach Bayern treffen.",
-   "image": null,
-   "published": "2026-12-12T08:25:38+01:00",
-   "first_seen": "2026-12-12T08:45:47.386864+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
-   "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
-   "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A volunteer firefighter movement is growing throughout the Amazon as Indigenous and riverine communities defend the rainforest • Donate to the 2026 Guardian charity appeal here “This is no longer just a climate emergency, now it’s a climate war,” says the Amazonian firefighter Daniel Gutierrez Govino after more than …",
-   "image": "https://i.guim.co.uk/img/media/7960bc87a60f6d50813b4abf129a81590ee06299/598_0_2835_2268/master/2835.jpg?width=140&quality=85&auto=format&fit=max&s=e786873f06c1cbe46e2744b97932b496",
-   "published": "2026-12-12T07:00:29+00:00",
-   "first_seen": "2026-12-12T08:45:47.386864+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be …",
-   "image": "https://i.guim.co.uk/img/media/c8933c913644e412c3817e6111d64059e4db5142/0_0_3543_2835/master/3543.jpg?width=140&quality=85&auto=format&fit=max&s=0e186519b84628b7665b1cc33fff704d",
-   "published": "2026-12-12T06:00:33+00:00",
-   "first_seen": "2026-12-12T08:45:47.386864+00:00"
-  },
-  {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
    "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
@@ -2507,36 +2555,6 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R",
-   "title": "CI chondrite carbonates record redox-controlled fluid evolution",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
-   "image": null,
-   "published": "2026-12-09T08:00:00+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R",
-   "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 50, December 2026.",
-   "image": null,
-   "published": "2026-12-09T08:00:00+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
    "title": "Temprate rainforests and intemperate climates",
    "url": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
@@ -2880,21 +2898,6 @@
    "summary": "This is the story of how we got banned from Truth Social. All we wanted to do was spread the word about climate change... Watch the full video!",
    "image": "https://i2.ytimg.com/vi/-kvc3J4ZuYY/hqdefault.jpg",
    "published": "2026-12-02T15:00:34+00:00",
-   "first_seen": "2026-12-06T17:31:22.282584+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/02/end-game",
-   "title": "End game",
-   "url": "https://theecologist.org/2026/dec/02/end-game",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "End game Channel News brendan 2nd December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-02T07:00:00+00:00",
    "first_seen": "2026-12-06T17:31:22.282584+00:00"
   }
  ]

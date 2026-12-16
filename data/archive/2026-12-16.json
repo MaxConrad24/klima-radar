@@ -183,6 +183,99 @@
    "image": "https://taz.de/picture/8924488/948/42777392.jpeg",
    "published": "2026-12-14T15:01:00+01:00",
    "first_seen": "2026-12-16T05:01:24.622507+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+   "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems …",
+   "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
+   "published": "2026-12-16T05:00:30+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+   "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in …",
+   "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
+   "published": "2026-12-16T05:00:29+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions",
+   "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
+   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple rushed to their nearby farm, close to …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-768x512.jpg",
+   "published": "2026-12-16T07:00:52+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation",
+   "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+   "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to hangovers. Mainland Southeast Asia’s last […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
+   "published": "2026-12-16T01:30:50+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://taz.de/Klimakrise-und-El-Nino/!6238725",
+   "title": "Klimakrise und El Niño: El Niño sorgt für Starkregen, Dürre, Krankheit – und Schnee?",
+   "url": "https://taz.de/Klimakrise-und-El-Nino/!6238725/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Das Wetterphänomen El Niño erreicht bald seinen Höhepunkt, sagen Forscher:innen. Richtig vorbei ist es demnach erst im Frühling. mehr...",
+   "image": "https://taz.de/picture/8927235/948/42754708.jpeg",
+   "published": "2026-12-16T07:06:00+01:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
+   "title": "Oil recruitment pipelines shut off",
+   "url": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Oil recruitment pipelines shut off Channel News brendan 16th December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-16T07:00:00+00:00",
+   "first_seen": "2026-12-16T08:03:58.326210+00:00"
   }
  ]
 }
