@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:16:28.171200+00:00",
+ "updated": "2026-12-16T23:26:39.935295+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,12 +18,20 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
    "ok": false,
    "items": 0,
    "kept": 0,
    "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
+   "name": "RealClimate",
+   "url": "https://www.realclimate.org/index.php/feed/",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "name": "BBC – Science & Environment",
@@ -44,7 +52,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Common Dreams",
@@ -138,10 +146,10 @@
    "kept": 0
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
    "ok": true,
-   "items": 8,
+   "items": 75,
    "kept": 7
   },
   {
@@ -155,15 +163,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 36,
+   "items": 35,
    "kept": 12
-  },
-  {
-   "name": "RealClimate",
-   "url": "https://www.realclimate.org/index.php/feed/",
-   "ok": true,
-   "items": 10,
-   "kept": 1
   },
   {
    "name": "Science",
@@ -240,7 +241,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "YouTube – Climate Adam",

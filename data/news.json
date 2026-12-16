@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-16T20:16:28.171200+00:00",
- "count": 218,
+ "updated": "2026-12-16T23:26:39.935295+00:00",
+ "count": 228,
  "items": [
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+   "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+   "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Corals around the world are at risk as well, a new report says, with 30% of Australia’s world heritage site under threat Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around …",
+   "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
+   "published": "2026-12-16T23:09:10+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+   "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-12-16T23:01:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging",
+   "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
+   "url": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia-768x512.jpg",
+   "published": "2026-12-16T22:22:26+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
    "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
@@ -14,12 +59,27 @@
    ],
    "summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
    "image": "https://static01.nyt.com/images/2023/08/31/multimedia/16cli-geothermal/00cli-geothermal-01-ckth-mediumSquareAt3X.jpg",
-   "published": "2026-12-16T19:39:03+00:00",
+   "published": "2026-12-16T21:01:58+00:00",
    "first_seen": "2026-12-16T20:16:28.171200+00:00"
   },
   {
+   "id": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
+   "title": "Are We Living In A New Feudal Age?",
+   "url": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
+   "source": "YouTube – Andrewism",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Are we living in a new feudal age? From corporate landlords and debt dependency to company towns and tech monopolies, the parallels between feudalism and modern capitalism are hard to ignore. But what was the feudal system? And just how “feudal” is our contemporary capitalist world? Thumbnail art by …",
+   "image": "https://i3.ytimg.com/vi/vcPVKhHGu9U/hqdefault.jpg",
+   "published": "2026-12-16T20:40:38+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
    "id": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026",
-   "title": "In the words of Chief Raoni, defender of the Amazon, who passed away in 2026",
+   "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
    "url": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
    "source": "Mongabay",
    "lang": "en",
@@ -805,6 +865,96 @@
    "image": null,
    "published": "2026-12-16T00:00:00+00:00",
    "first_seen": "2026-12-16T20:16:28.171200+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-04075-y",
+   "title": "Light from a lonely planet hints at a trio of exomoons",
+   "url": "https://www.nature.com/articles/d41586-026-04075-y",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03701-z",
+   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+   "url": "https://www.nature.com/articles/d41586-026-03701-z",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdysozoans, such as arthropods and …",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03856-9",
+   "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+   "url": "https://www.nature.com/articles/d41586-026-03856-9",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03856-9 The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11430-6",
+   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+   "url": "https://www.nature.com/articles/s41586-026-11430-6",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11426-2",
+   "title": "A shortcut in Atlantic overturning",
+   "url": "https://www.nature.com/articles/s41586-026-11426-2",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11371-0",
+   "title": "Neglected carbon leakage across global metal recycling supply chains",
+   "url": "https://www.nature.com/articles/s41586-026-11371-0",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11371-0 Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T23:26:39.935295+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone",
