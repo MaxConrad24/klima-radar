@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:50:00+01:00",
-  "lede": "Die Amazonasbewegung verliert ihre bekannteste Stimme: Der Kayapó-Anführer Raoni Metuktire ist gestorben. Über Jahrzehnte hat er die Zerstörung des Regenwalds auf die Weltbühne gebracht. Gleichzeitig zeigt Australiens neuer Klimazustandsbericht, dass extreme Hitzetage dort inzwischen fast alltäglich sind. Eine PNAS-Studie von Michael Mann warnt, dass Klimamodelle festsitzende Hitzeglocken und lang anhaltende Extreme systematisch unterschätzen.\n\nPolitisch geht der Trend in die andere Richtung: Beim G20-Gipfel in Miami hat die US-Präsidentschaft den Klimaschutz von der Agenda gestrichen, und Washington stoppt Katastrophenhilfe für Minnesota. In Großbritannien fordern 75 Abgeordnete von Premier Burnham dagegen ein öffentliches Lagebriefing zur Klimakrise nach dem Vorbild der Corona-Pressekonferenzen. In Deutschland kritisiert Greenpeace den geplanten Ausbau der Rechenzentren als ökologisch weitgehend ungeplant.\n\nZum Weiterdenken: Eine Recherche verfolgt Konfliktzinn aus Myanmar über Thailand bis in chinesische Schmelzen und damit in Elektronik und Energiewende-Technik. Forschende aus Lausanne zeigen, dass Länder ihr Wohlergehen eher über gedeckte Grundbedürfnisse steigern als über Wirtschaftswachstum.",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T15:45:00+01:00",
+  "lede": "Erstmals in der Geschichte der G20 kommt der Klimawandel in der Abschlusserklärung eines Gipfels nicht vor: In Miami setzte US-Präsident Trump stattdessen auf Öl, Gas und Kohle. Gleichzeitig hat das EU-Parlament das Verbrenner-Aus aufgeweicht. Auf zwei wichtigen politischen Ebenen geht es damit am selben Tag rückwärts.\n\nDie Folgen der Erwärmung werden derweil immer sichtbarer. Der Rekord-El-Niño, verstärkt durch die langfristige Ozeanerwärmung, hat 15 pazifische Inselstaaten in den Notstand getrieben, rund eine Million Menschen sind von Dürre bedroht. Im Amazonas brennt der Regenwald, und in Europa geraten selbst Schutzgebiete zunehmend in Waldbrandgefahr.\n\nAus der Forschung kommen eine Szenario-Studie, nach der KI die Emissionen je nach Politik in sehr unterschiedliche Richtungen lenken kann, und Daten zu Hitze und Niedrigwasser in Europa. Aus Deutschland gibt es auch Ermutigendes: Die Erneuerbaren schaffen weiter Jobs, besonders in Sachsen-Anhalt, wo eine neue AfD-Regierung Wind und Solar ausbremsen will.",
   "items": [
     {
-      "title": "Brasilien: Indigenenanführer Raoni Metuktire mit 94 Jahren gestorben",
-      "url": "https://www.spiegel.de/ausland/brasilien-indigenenanfuehrer-raoni-metuktire-mit-94-jahren-gestorben-a-2bd338be-828a-48ff-bcda-2f1c04747cb2",
+      "title": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
+      "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
       "source": "Der Spiegel",
       "lang": "de",
       "category": "news",
-      "summary": "Raoni Metuktire, Oberhaupt der Kayapó und weltweit bekanntes Gesicht des Kampfes für den Amazonas, ist im Alter von 94 Jahren gestorben. 1989 reiste er mit Sting durch 17 Länder und trug damit zur Anerkennung des rund fünf Millionen Hektar großen Indigenen-Territoriums Menkragnoti bei. Er legte sich mit Jair Bolsonaro an und drängte später auch die Regierung Lula bei Landrechten, Staudämmen, Straßen und Ölförderung.",
-      "why": "Mit Raoni stirbt eine prägende Figur, die indigene Landrechte und Waldschutz als untrennbar verstanden hat. Seine Warnungen vor den globalen Folgen der Amazonaszerstörung stützt die Forschung inzwischen zunehmend."
+      "summary": "Die Abschlusserklärung des G20-Gipfels in Trumps Resort in Miami erwähnt den Klimawandel nicht. Das ist ein Novum in der Geschichte der Gruppe. Auch der Krieg in der Ukraine fehlt. Die US-Präsidentschaft hatte den Gipfel auf ein enges „Back to basics“-Programm zugeschnitten.",
+      "why": "Die Gruppe der größten Volkswirtschaften, die für rund drei Viertel der Emissionen steht, verabschiedet sich damit vorerst aus der gemeinsamen Klimadiplomatie."
     },
     {
-      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-      "source": "The Guardian (zum State of the Climate Report von CSIRO und Bureau of Meteorology)",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Der alle zwei Jahre erscheinende Klimazustandsbericht der australischen Forschungsbehörde CSIRO und des Wetterdienstes zeigt: Seit 1950 war jedes Jahrzehnt wärmer als das vorherige. Zehn der elf heißesten Jahre wurden seit 2013 gemessen. Tage mit extremer Hitze sind laut Bericht inzwischen vergleichsweise häufig.",
-      "why": "Die offizielle wissenschaftliche Bestandsaufnahme eines der am stärksten betroffenen Industrieländer, kurz vor einem Sommer unter starkem El-Niño-Einfluss."
-    },
-    {
-      "title": "‘I know what it means to wake up without water’: UN conference shines light on effect of scarcity",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-      "source": "The Guardian",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Auf einer UN-Konferenz berieten Regierungsvertreter, Stiftungen und Zivilgesellschaft, wie Menschen im Globalen Süden verlässlich Zugang zu Wasser bekommen. Eindrücklich war der Auftritt eines Wasserministers, der berichtete, dass selbst sein Heimatdorf ohne Wasser ist. Der Bericht macht deutlich, wie Klimaveränderungen, Armut und fehlende Infrastruktur zusammenwirken.",
-      "why": "Wasserknappheit ist eine der direktesten humanitären Folgen der Erhitzung und trifft vor allem Menschen, die am wenigsten zur Krise beigetragen haben."
-    },
-    {
-      "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-      "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-      "source": "Inside Climate News (zu PNAS-Studie, Mann & Li)",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Michael Mann (University of Pennsylvania) und Xueke Li untersuchen in PNAS die Hitzewelle im März 2026 im Südwesten der USA. Damals erlebten über 70 Millionen Menschen sommerliche Temperaturen, und in mehr als 1.400 Countys gab es neue Märzrekorde. Die Erwärmung verstärkt Wellen im Jetstream und lässt sie stehen bleiben, sodass Hitzeglocken und Starkregenlagen länger andauern. Gängige Klimamodelle bilden diese Dynamik nach Ansicht der Autoren nicht ausreichend ab.",
-      "why": "Wenn die Modelle lang anhaltende Extreme unterschätzen, sind auch Anpassungsplanung und Risikobewertung zu optimistisch."
-    },
-    {
-      "title": "Studie zum Klimawandel: Europas Wälder brauchen Milliarden neuer Setzlinge",
-      "url": "https://www.sueddeutsche.de/wissen/waelder-klimawandel-setzlinge-baeume-li.3596436",
-      "source": "Süddeutsche Zeitung",
+      "title": "Kehrtwende vom EU-Parlament: Im Rückwärtsgang zum Verbrenner-Aus-Aus",
+      "url": "https://taz.de/EU-Parlament-Im-Rueckwaertsgang-zum-Verbrenner-Aus-Aus/!6238723/",
+      "source": "taz",
       "lang": "de",
-      "category": "wissenschaft",
-      "summary": "Viele heimische Baumarten kommen mit den steigenden Temperaturen nicht zurecht, und Europas Wälder müssen umgebaut werden. Eine neue Studie entwirft ein Szenario dafür, wie viele Jungbäume dafür nötig wären: Es sind Milliarden Setzlinge. Damit stellt sich die Frage, ob Baumschulen, Saatgutversorgung und Forstpolitik einem Umbau in diesem Ausmaß gewachsen sind.",
-      "why": "Zeigt die praktische Dimension der Waldanpassung, auch für die von Dürre und Borkenkäfer geschädigten Wälder in Deutschland."
-    },
-    {
-      "title": "Trump Administration Halts Disaster Aid to Minnesota",
-      "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
-      "source": "The New York Times",
-      "lang": "en",
       "category": "news",
-      "summary": "Die US-Regierung hat die Katastrophenhilfe für Minnesota gestoppt. Vorausgegangen sind monatelange Vorwürfe des Präsidenten und seiner Regierung, der demokratisch regierte Bundesstaat dulde massenhaften Missbrauch von Bundesprogrammen. Damit wird Hilfe nach Extremwetter zum Druckmittel im parteipolitischen Konflikt.",
-      "why": "Ein Präzedenzfall dafür, wie Klimaanpassung und Katastrophenschutz politisiert werden. Die Folgen tragen die Menschen in den betroffenen Gemeinden."
+      "summary": "Das Europaparlament hat dafür gestimmt, die CO₂-Flottengrenzwerte für Neuwagen zu lockern. Hersteller müssen ihre Emissionen nicht mehr bis auf null senken, damit ist das geplante Ende für Benziner und Diesel ab 2035 faktisch aufgeweicht. Die taz beleuchtet, welche Rolle eine neue Mehrheit im Parlament dabei spielte.",
+      "why": "Der Verkehr ist der Sektor, in dem Europa beim Klimaschutz am weitesten zurückliegt, und die Abstimmung schwächt eines seiner zentralen Instrumente."
     },
     {
-      "title": "Trump sets a ‘back to basics’ approach for G20 summit",
-      "url": "https://aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit",
-      "source": "Al Jazeera",
+      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+      "source": "Mongabay",
       "lang": "en",
-      "category": "news",
-      "summary": "Der G20-Gipfel am 14. und 15. Dezember findet in Trumps eigenem Golfresort in Miami statt. Die US-Präsidentschaft hat die Agenda auf Deregulierung, Energieversorgung und technologische Innovation verengt, Klimawandel und globale Entwicklung spielen anders als in den Vorjahren keine Rolle mehr. Fachleute erwarten deshalb wenig Substanz und verweisen auf die zunehmende Zersplitterung der internationalen Zusammenarbeit.",
-      "why": "Wenn das wichtigste Forum der großen Volkswirtschaften Klimapolitik streicht, schwächt das die Klimadiplomatie zusätzlich, ausgerechnet nach einer gescheiterten COP31."
+      "category": "extremwetter",
+      "summary": "15 pazifische Inselstaaten haben wegen des El Niño Notlagen ausgerufen, darunter Fiji, Tonga, Samoa und die Marshallinseln. Laut UN sind rund eine Million Menschen von Dürrefolgen bedroht, darunter mehr als 380.000 Kinder. In Fiji hatten 92 von 733 untersuchten Gemeinden kein Wasser mehr. Der Klimaforscher Malte Stuecker erklärt, dass die langfristige Ozeanerwärmung die Ausschläge des El Niño verstärkt.",
+      "why": "Hier zeigt sich, wie natürliche Klimaschwankungen und menschengemachte Erwärmung zusammen eine humanitäre Krise in ohnehin verwundbaren Staaten auslösen."
     },
     {
-      "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+      "title": "Brände in Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
+      "url": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Wegen des Super-El-Niño bleibt im Amazonasgebiet der Regen aus, und der Regenwald brennt. Ein deutscher Erdsystemforscher erklärt, wie Dürre, Feuer und Abholzung zusammenwirken und den Wald einem Kipppunkt näherbringen.",
+      "why": "Der Amazonas ist einer der großen Kohlenstoffspeicher der Erde. Kippt er, beschleunigt das die globale Erwärmung."
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
       "source": "The Guardian",
       "lang": "en",
-      "category": "news",
-      "summary": "75 britische Abgeordnete fordern Premierminister Andy Burnham auf, die Öffentlichkeit in einem von Fachleuten geleiteten Briefing ehrlich über das Ausmaß der Klima- und Naturkrise zu informieren. Vorbild sind die Pressekonferenzen während der Corona-Pandemie. Ein solches Format sei der beste Weg, die Bedrohung zu erklären und Menschen zum Handeln zu bewegen.",
-      "why": "Ein konkreter Vorschlag, die Klimakrise wie einen Notfall zu kommunizieren. Daran schließt die Frage an, was Regierungen ihrer Bevölkerung zumuten."
+      "category": "extremwetter",
+      "summary": "Der Guardian hat Brandkarten und Satellitenbilder ausgewertet. Demnach geraten geschützte Ökosysteme in ganz Europa zunehmend unter Waldbranddruck. Schutzgebiete bewahren Natur zwar vor direkter Zerstörung, gegen die klimabedingt wachsende Feuergefahr helfen sie aber kaum.",
+      "why": "Gerade die Flächen, die Europas Biodiversitäts- und Klimaziele tragen sollen, sind durch die Erwärmung selbst gefährdet."
     },
     {
-      "title": "KI-Boom mit Nebenwirkungen",
-      "url": "https://klimareporter.de/deutschland/ki-boom-mit-nebenwirkungen",
+      "title": "Artificial intelligence drives divergent emission futures",
+      "url": "https://www.nature.com/articles/s41558-026-02793-9",
+      "source": "Nature Climate Change",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Mithilfe einer Expertenbefragung hat das Forschungsteam abgeschätzt, wie KI die Treibhausgasemissionen bis 2040 beeinflussen könnte. Daraus entstanden Szenarien, die KI-Wachstum, Klimapolitik und KI-Regulierung verknüpfen, von einem ungebremsten „KI-Wettlauf“ bis zu klimaorientierter KI. Je nach politischem Rahmen gehen die Emissionspfade weit auseinander, etwa weil KI auch die Förderung fossiler Brennstoffe effizienter machen kann.",
+      "why": "Gängige Klimaszenarien berücksichtigen KI bisher kaum, und die Studie zeigt, dass ihre Klimawirkung vor allem von politischen Entscheidungen abhängt."
+    },
+    {
+      "title": "Rising frequency and spatial coverage of concurrent low flows and heatwaves across Europe since 1960",
+      "url": "https://www.nature.com/articles/s43247-026-04193-5",
+      "source": "Communications Earth & Environment",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die Studie wertet Daten seit 1960 aus. Sie zeigt, dass in Europa Niedrigwasser in Flüssen und Hitzewellen immer öfter gleichzeitig auftreten und dabei größere Gebiete betreffen. Solche kombinierten Extreme belasten Ökosysteme, Kraftwerkskühlung, Schifffahrt und Landwirtschaft zugleich.",
+      "why": "Gleichzeitige Extreme richten oft mehr Schaden an als einzelne Ereignisse, und Risikoanalysen unterschätzen sie häufig."
+    },
+    {
+      "title": "Warning about men’s fertility found in zebrafish study, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Experiment zeigt, dass Hitzewellen männliche Zebrafische unfruchtbar machen können. Die Tiere teilen wichtige Gene mit dem Menschen. Die Forschenden sehen darin ein Warnsignal, dass zunehmende Hitze auch die Fruchtbarkeit von Männern beeinträchtigen könnte.",
+      "why": "Die Studie macht auf eine wenig beachtete gesundheitliche Folge der Erwärmung aufmerksam, die Menschen und Tierwelt gleichermaßen betreffen könnte."
+    },
+    {
+      "title": "Jobmotor Energiewende – vor allem in Sachsen-Anhalt",
+      "url": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
       "source": "Klimareporter°",
       "lang": "de",
-      "category": "analyse",
-      "summary": "Greenpeace hat 33 geplante oder im Bau befindliche Großrechenzentren in Deutschland mit jeweils über 100 Megawatt geprüft. 25 weisen demnach erhebliche Mängel bei Strom, Wasser oder Abwärmenutzung auf, nur zwei gelten als vertretbar. Alle erfassten Projekte von Amazon, Microsoft und Google fallen durch. Die Bundesregierung will die Rechenzentrumskapazität bis 2030 mindestens verdoppeln, verlangt bilanziell vollständigen Ökostrom aber erst ab 2030 und hat bislang keinen Gesamtüberblick über die Anlagen.",
-      "why": "Zeigt, wie der KI-Ausbau Klimaziele unterlaufen kann, wenn Industriepolitik ohne ökologische Leitplanken betrieben wird (Bewertung einer Umweltorganisation, die Branche widerspricht)."
+      "category": "news",
+      "summary": "Laut einer GWS-Studie im Auftrag der Bertelsmann-Stiftung arbeiteten zuletzt rund 436.000 Menschen im Bereich erneuerbare Energien, fast 30 Prozent mehr als 2021. In Sachsen-Anhalt sind es etwa 28.000 Beschäftigte und damit rund 3 Prozent aller Arbeitsplätze, das ist bundesweit der höchste Anteil. Die neue AfD-geführte Landesregierung will genau dort den Ausbau von Wind- und Solarenergie bremsen.",
+      "why": "Die Zahlen widersprechen der Erzählung, Klimaschutz koste Jobs, und zeigen, was in Ostdeutschland auf dem Spiel steht."
     },
     {
-      "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
-      "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
-      "source": "Mongabay (mit Lighthouse Reports und Dawei Watch)",
+      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+      "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+      "source": "Inside Climate News",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Eine gemeinsame Recherche verfolgt Zinnerz aus der Bürgerkriegsregion Tanintharyi in Myanmar über thailändische Zwischenhändler bis in chinesische Schmelzen. Allein in den ersten neun Monaten 2026 importierte Thailand die Rekordmenge von 5.061 Tonnen Erz, das fast vollständig nach China weitergeht. Rund um die Minen verschwinden Wälder, Flüsse sind verschmutzt, und bewaffnete Gruppen kassieren mit. Weil EU-Regeln nur direkte Metallimporte erfassen, landet das Zinn als Lötmetall in Elektronik, die weltweit frei verkauft wird.",
-      "why": "Ein Lehrstück darüber, wie Nachfrage nach KI-Hardware, Energiewende-Technik und Rüstung über globale Lieferketten Konflikte und Umweltzerstörung finanziert."
+      "category": "news",
+      "summary": "Die Demokraten übernehmen im neuen Jahr die Mehrheit im Kongress. Senatorin Elizabeth Warren und andere Klimapolitiker holen deshalb milliardenschwere Pläne für staatliche Beschaffung und Investitionen in saubere Energie zurück auf die Agenda. Die Vorschläge haben ein Volumen von rund zwei Billionen Dollar.",
+      "why": "Daran zeichnet sich ab, wie eine demokratische Kongressmehrheit Trumps fossilem Kurs etwas entgegensetzen könnte."
     },
     {
-      "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-      "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-      "source": "The Guardian",
-      "lang": "en",
-      "category": "analyse",
-      "summary": "Ein Forschungsteam aus Lausanne hat rund eine Million Datenpunkte ausgewertet, um herauszufinden, was Menschen tatsächlich zufrieden macht. Das Ergebnis: Länder steigern das Wohlergehen wirksamer, wenn sie grundlegende menschliche Bedürfnisse priorisieren, als wenn sie auf Wirtschaftswachstum setzen. Die Arbeit knüpft an die Debatte an, die der Bericht „Die Grenzen des Wachstums“ 1972 angestoßen hat.",
-      "why": "Liefert empirisches Material für die Postwachstumsdebatte, also die Frage, ob ein gutes Leben ohne ständig steigenden Ressourcenverbrauch möglich ist."
-    },
-    {
-      "title": "Polarwirbel-Kollaps: Kommt der Eis-Winter? | Studio Q",
-      "url": "https://www.youtube.com/watch?v=SjCDHgrSOcY",
-      "source": "Quarks (YouTube)",
+      "title": "COP: Keine faulen Kompromisse mit den Petrostaaten",
+      "url": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
+      "source": "Blätter für deutsche und internationale Politik",
       "lang": "de",
-      "category": "video",
-      "summary": "Das Quarks-Team erklärt, wie Polarwirbel, Jetstream und El Niño mit Kältewellen und Schneewintern in Europa zusammenhängen. Rückblicke auf Ereignisse wie das „Beast from the East“ 2018 zeigen, warum es trotz Erderwärmung weiter strenge Winterlagen geben kann.",
-      "why": "Gut verständliche Einordnung, passend zur Debatte über festsitzende Wetterlagen und zum aktuellen El-Niño-Winter."
+      "category": "analyse",
+      "summary": "Die Journalistin Ann-Kathrin Büüsker zieht Bilanz der COP31 in Antalya. Die Konferenz pauschal als gescheitert abzutun, greife zu kurz. Sie hält aber Zugeständnisse an die Ölstaaten für den falschen Weg, weil 1,5 Grad allein mit Emissionsminderung kaum noch erreichbar sei und daher mehr als bloße Umsetzung nötig werde.",
+      "why": "Der Text ordnet die Machtverhältnisse in der Klimadiplomatie zwischen fossilen Interessen und verwundbaren Staaten ein. (Meinungsbeitrag)"
+    },
+    {
+      "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+      "source": "The Guardian (Minouche Shafik)",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die Ökonomin Minouche Shafik hält kurzfristige Kürzungen bei Klima, Beschäftigung, Verteidigung und Gesundheit für teuer. Vorsorge sei nicht nur besser als Nachsorge, sondern auch fiskalisch klüger. Gerade in einer Finanzkrise sollten Staaten deshalb in Prävention investieren.",
+      "why": "Der Beitrag stellt die Logik der Sparpolitik infrage, die Klimaschutz als verzichtbaren Kostenfaktor behandelt. (Meinungsbeitrag)"
     }
   ]
 }

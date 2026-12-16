@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T15:45:00+01:00",
+  "lede": "Erstmals in der Geschichte der G20 kommt der Klimawandel in der Abschlusserklärung eines Gipfels nicht vor: In Miami setzte US-Präsident Trump stattdessen auf Öl, Gas und Kohle. Gleichzeitig hat das EU-Parlament das Verbrenner-Aus aufgeweicht. Auf zwei wichtigen politischen Ebenen geht es damit am selben Tag rückwärts.\n\nDie Folgen der Erwärmung werden derweil immer sichtbarer. Der Rekord-El-Niño, verstärkt durch die langfristige Ozeanerwärmung, hat 15 pazifische Inselstaaten in den Notstand getrieben, rund eine Million Menschen sind von Dürre bedroht. Im Amazonas brennt der Regenwald, und in Europa geraten selbst Schutzgebiete zunehmend in Waldbrandgefahr.\n\nAus der Forschung kommen eine Szenario-Studie, nach der KI die Emissionen je nach Politik in sehr unterschiedliche Richtungen lenken kann, und Daten zu Hitze und Niedrigwasser in Europa. Aus Deutschland gibt es auch Ermutigendes: Die Erneuerbaren schaffen weiter Jobs, besonders in Sachsen-Anhalt, wo eine neue AfD-Regierung Wind und Solar ausbremsen will.",
+  "items": [
+    {
+      "title": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
+      "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die Abschlusserklärung des G20-Gipfels in Trumps Resort in Miami erwähnt den Klimawandel nicht. Das ist ein Novum in der Geschichte der Gruppe. Auch der Krieg in der Ukraine fehlt. Die US-Präsidentschaft hatte den Gipfel auf ein enges „Back to basics“-Programm zugeschnitten.",
+      "why": "Die Gruppe der größten Volkswirtschaften, die für rund drei Viertel der Emissionen steht, verabschiedet sich damit vorerst aus der gemeinsamen Klimadiplomatie."
+    },
+    {
+      "title": "Kehrtwende vom EU-Parlament: Im Rückwärtsgang zum Verbrenner-Aus-Aus",
+      "url": "https://taz.de/EU-Parlament-Im-Rueckwaertsgang-zum-Verbrenner-Aus-Aus/!6238723/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Das Europaparlament hat dafür gestimmt, die CO₂-Flottengrenzwerte für Neuwagen zu lockern. Hersteller müssen ihre Emissionen nicht mehr bis auf null senken, damit ist das geplante Ende für Benziner und Diesel ab 2035 faktisch aufgeweicht. Die taz beleuchtet, welche Rolle eine neue Mehrheit im Parlament dabei spielte.",
+      "why": "Der Verkehr ist der Sektor, in dem Europa beim Klimaschutz am weitesten zurückliegt, und die Abstimmung schwächt eines seiner zentralen Instrumente."
+    },
+    {
+      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "15 pazifische Inselstaaten haben wegen des El Niño Notlagen ausgerufen, darunter Fiji, Tonga, Samoa und die Marshallinseln. Laut UN sind rund eine Million Menschen von Dürrefolgen bedroht, darunter mehr als 380.000 Kinder. In Fiji hatten 92 von 733 untersuchten Gemeinden kein Wasser mehr. Der Klimaforscher Malte Stuecker erklärt, dass die langfristige Ozeanerwärmung die Ausschläge des El Niño verstärkt.",
+      "why": "Hier zeigt sich, wie natürliche Klimaschwankungen und menschengemachte Erwärmung zusammen eine humanitäre Krise in ohnehin verwundbaren Staaten auslösen."
+    },
+    {
+      "title": "Brände in Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
+      "url": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Wegen des Super-El-Niño bleibt im Amazonasgebiet der Regen aus, und der Regenwald brennt. Ein deutscher Erdsystemforscher erklärt, wie Dürre, Feuer und Abholzung zusammenwirken und den Wald einem Kipppunkt näherbringen.",
+      "why": "Der Amazonas ist einer der großen Kohlenstoffspeicher der Erde. Kippt er, beschleunigt das die globale Erwärmung."
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Der Guardian hat Brandkarten und Satellitenbilder ausgewertet. Demnach geraten geschützte Ökosysteme in ganz Europa zunehmend unter Waldbranddruck. Schutzgebiete bewahren Natur zwar vor direkter Zerstörung, gegen die klimabedingt wachsende Feuergefahr helfen sie aber kaum.",
+      "why": "Gerade die Flächen, die Europas Biodiversitäts- und Klimaziele tragen sollen, sind durch die Erwärmung selbst gefährdet."
+    },
+    {
+      "title": "Artificial intelligence drives divergent emission futures",
+      "url": "https://www.nature.com/articles/s41558-026-02793-9",
+      "source": "Nature Climate Change",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Mithilfe einer Expertenbefragung hat das Forschungsteam abgeschätzt, wie KI die Treibhausgasemissionen bis 2040 beeinflussen könnte. Daraus entstanden Szenarien, die KI-Wachstum, Klimapolitik und KI-Regulierung verknüpfen, von einem ungebremsten „KI-Wettlauf“ bis zu klimaorientierter KI. Je nach politischem Rahmen gehen die Emissionspfade weit auseinander, etwa weil KI auch die Förderung fossiler Brennstoffe effizienter machen kann.",
+      "why": "Gängige Klimaszenarien berücksichtigen KI bisher kaum, und die Studie zeigt, dass ihre Klimawirkung vor allem von politischen Entscheidungen abhängt."
+    },
+    {
+      "title": "Rising frequency and spatial coverage of concurrent low flows and heatwaves across Europe since 1960",
+      "url": "https://www.nature.com/articles/s43247-026-04193-5",
+      "source": "Communications Earth & Environment",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die Studie wertet Daten seit 1960 aus. Sie zeigt, dass in Europa Niedrigwasser in Flüssen und Hitzewellen immer öfter gleichzeitig auftreten und dabei größere Gebiete betreffen. Solche kombinierten Extreme belasten Ökosysteme, Kraftwerkskühlung, Schifffahrt und Landwirtschaft zugleich.",
+      "why": "Gleichzeitige Extreme richten oft mehr Schaden an als einzelne Ereignisse, und Risikoanalysen unterschätzen sie häufig."
+    },
+    {
+      "title": "Warning about men’s fertility found in zebrafish study, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Experiment zeigt, dass Hitzewellen männliche Zebrafische unfruchtbar machen können. Die Tiere teilen wichtige Gene mit dem Menschen. Die Forschenden sehen darin ein Warnsignal, dass zunehmende Hitze auch die Fruchtbarkeit von Männern beeinträchtigen könnte.",
+      "why": "Die Studie macht auf eine wenig beachtete gesundheitliche Folge der Erwärmung aufmerksam, die Menschen und Tierwelt gleichermaßen betreffen könnte."
+    },
+    {
+      "title": "Jobmotor Energiewende – vor allem in Sachsen-Anhalt",
+      "url": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Laut einer GWS-Studie im Auftrag der Bertelsmann-Stiftung arbeiteten zuletzt rund 436.000 Menschen im Bereich erneuerbare Energien, fast 30 Prozent mehr als 2021. In Sachsen-Anhalt sind es etwa 28.000 Beschäftigte und damit rund 3 Prozent aller Arbeitsplätze, das ist bundesweit der höchste Anteil. Die neue AfD-geführte Landesregierung will genau dort den Ausbau von Wind- und Solarenergie bremsen.",
+      "why": "Die Zahlen widersprechen der Erzählung, Klimaschutz koste Jobs, und zeigen, was in Ostdeutschland auf dem Spiel steht."
+    },
+    {
+      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+      "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "news",
+      "summary": "Die Demokraten übernehmen im neuen Jahr die Mehrheit im Kongress. Senatorin Elizabeth Warren und andere Klimapolitiker holen deshalb milliardenschwere Pläne für staatliche Beschaffung und Investitionen in saubere Energie zurück auf die Agenda. Die Vorschläge haben ein Volumen von rund zwei Billionen Dollar.",
+      "why": "Daran zeichnet sich ab, wie eine demokratische Kongressmehrheit Trumps fossilem Kurs etwas entgegensetzen könnte."
+    },
+    {
+      "title": "COP: Keine faulen Kompromisse mit den Petrostaaten",
+      "url": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
+      "source": "Blätter für deutsche und internationale Politik",
+      "lang": "de",
+      "category": "analyse",
+      "summary": "Die Journalistin Ann-Kathrin Büüsker zieht Bilanz der COP31 in Antalya. Die Konferenz pauschal als gescheitert abzutun, greife zu kurz. Sie hält aber Zugeständnisse an die Ölstaaten für den falschen Weg, weil 1,5 Grad allein mit Emissionsminderung kaum noch erreichbar sei und daher mehr als bloße Umsetzung nötig werde.",
+      "why": "Der Text ordnet die Machtverhältnisse in der Klimadiplomatie zwischen fossilen Interessen und verwundbaren Staaten ein. (Meinungsbeitrag)"
+    },
+    {
+      "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+      "source": "The Guardian (Minouche Shafik)",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die Ökonomin Minouche Shafik hält kurzfristige Kürzungen bei Klima, Beschäftigung, Verteidigung und Gesundheit für teuer. Vorsorge sei nicht nur besser als Nachsorge, sondern auch fiskalisch klüger. Gerade in einer Finanzkrise sollten Staaten deshalb in Prävention investieren.",
+      "why": "Der Beitrag stellt die Logik der Sparpolitik infrage, die Klimaschutz als verzichtbaren Kostenfaktor behandelt. (Meinungsbeitrag)"
+    }
+  ]
+}
