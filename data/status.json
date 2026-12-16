@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:56:17.618971+00:00",
+ "updated": "2026-12-16T05:01:24.622507+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -10,6 +10,14 @@
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+   "name": "Klimareporter°",
+   "url": "https://www.klimareporter.de/?format=feed&type=rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
    "ok": false,
@@ -18,12 +26,52 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
+   "name": "YouTube – Andrewism",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "name": "YouTube – DW Planet A",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb72Gn5LXaLEcsOuPKGfQOg",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "name": "YouTube – Just Have a Think",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "name": "YouTube – Our Changing Climate",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "name": "YouTube – Quarks",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1Y7onDsPyfP-lu--SXF-ew",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  {
+   "name": "YouTube – Terra X Lesch & Co",
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5E9-r42JlymhLPnDv2wHuA",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "name": "BBC – Science & Environment",
@@ -110,13 +158,6 @@
    "kept": 0
   },
   {
-   "name": "Klimareporter°",
-   "url": "https://www.klimareporter.de/?format=feed&type=rss",
-   "ok": true,
-   "items": 11,
-   "kept": 8
-  },
-  {
    "name": "Le Monde diplomatique (EN)",
    "url": "https://mondediplo.com/backend",
    "ok": true,
@@ -142,7 +183,7 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 3
+   "kept": 0
   },
   {
    "name": "Nature Climate Change",
@@ -156,14 +197,14 @@
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 15
+   "kept": 12
   },
   {
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 38,
-   "kept": 12
+   "items": 37,
+   "kept": 11
   },
   {
    "name": "RealClimate",
@@ -215,6 +256,13 @@
    "kept": 2
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 10
+  },
+  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
@@ -236,13 +284,6 @@
    "kept": 4
   },
   {
-   "name": "YouTube – Andrewism",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
-   "ok": true,
-   "items": 15,
-   "kept": 0
-  },
-  {
    "name": "YouTube – Climate Adam",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCu5wtZ5uOWZp_roz7wHPfg",
    "ok": true,
@@ -252,34 +293,6 @@
   {
    "name": "YouTube – Climate Town",
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuVLG9pThvBABcYCm7pkNkA",
-   "ok": true,
-   "items": 15,
-   "kept": 1
-  },
-  {
-   "name": "YouTube – DW Planet A",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb72Gn5LXaLEcsOuPKGfQOg",
-   "ok": true,
-   "items": 15,
-   "kept": 9
-  },
-  {
-   "name": "YouTube – Just Have a Think",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRBwLPbXGsI2cJe9W1zfSjQ",
-   "ok": true,
-   "items": 15,
-   "kept": 2
-  },
-  {
-   "name": "YouTube – Our Changing Climate",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
-   "ok": true,
-   "items": 15,
-   "kept": 2
-  },
-  {
-   "name": "YouTube – Quarks",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1Y7onDsPyfP-lu--SXF-ew",
    "ok": true,
    "items": 15,
    "kept": 1
@@ -297,13 +310,6 @@
    "ok": true,
    "items": 15,
    "kept": 6
-  },
-  {
-   "name": "YouTube – Terra X Lesch & Co",
-   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5E9-r42JlymhLPnDv2wHuA",
-   "ok": true,
-   "items": 15,
-   "kept": 0
   },
   {
    "name": "tagesschau – Wissen",
