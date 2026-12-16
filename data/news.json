@@ -1,7 +1,189 @@
 {
- "updated": "2026-12-16T08:03:58.326210+00:00",
- "count": 192,
+ "updated": "2026-12-16T14:13:46.096403+00:00",
+ "count": 200,
  "items": [
+  {
+   "id": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
+   "title": "COP: Keine faulen Kompromisse mit den Petrostaaten",
+   "url": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
+   "source": "Blätter für deutsche und internationale Politik",
+   "lang": "de",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "COP: Keine faulen Kompromisse mit den Petrostaaten Blätter Redaktion 16. Dezember 2026 - 14:21 Bild: Lynda Tabuya, fidschianische Umweltministerin, auf der COP31 in Antalya. Die Inselstaaten sind existentiell durch den Klimawandel bedroht. (Bild vom 18.11.2026, IMAGO / ZUMA Press Wire) Die Klimakonferenz sei …",
+   "image": null,
+   "published": "2026-12-16T13:21:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms",
+   "title": "Global warming can increase the intensity of snowstorms",
+   "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "A warmer atmosphere can hold more moisture, which can lead to more snow.",
+   "image": null,
+   "published": "2026-12-16T11:59:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection",
+   "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
+   "url": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays (Mobula yarae) in the northwestern Caribbean off Mexico. To do so, they …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16102636/AD6I0988-manta-gigante-768x512.jpeg",
+   "published": "2026-12-16T10:31:53+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://taz.de/G20-Gipfel/!6238943",
+   "title": "G20-Gipfel: Trump will Fossile wieder groß machen",
+   "url": "https://taz.de/G20-Gipfel/!6238943/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Beim G20-Gipfel trommelt der US-Präsident für Öl, Gas und Kohle. Von der Klimakrise ist im Abschlussdokument keine Rede. mehr...",
+   "image": "https://taz.de/picture/8929290/948/0782.jpeg",
+   "published": "2026-12-16T10:18:00+01:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+   "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate leadership when the 120th Congress begins in January, on Wednesday …",
+   "image": null,
+   "published": "2026-12-16T10:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk",
+   "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+   "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years wandering the hills and watersheds around the Little and Big …",
+   "image": null,
+   "published": "2026-12-16T09:55:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues",
+   "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+   "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm, turquoise waters, palm trees and an on-site spa. As delegates …",
+   "image": null,
+   "published": "2026-12-16T09:50:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://grist.org/extreme-weather/10-feet-below-grade",
+   "title": "After 60 years of flooding, New York City is finally trying to fix ‘The Hole’",
+   "url": "https://grist.org/extreme-weather/10-feet-below-grade/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "The city wants to help one tiny enclave, built atop marsh and meadowland, adapt to climate change. But the plan comes at a cost.",
+   "image": null,
+   "published": "2026-12-16T09:45:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis",
+   "title": "Bangladesh plans new power plants in world’s largest mangrove forest to address gas crisis",
+   "url": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast, located at Payra, Mongla and Akram Point, by 2029. Two existing units at Maheshkhali, on the country’s eastern coast, currently operate with a combined capacity of 31 …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
+   "published": "2026-12-16T09:33:27+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free",
+   "title": "How to teach a macaw to fly free",
+   "url": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Traditional parrot reintroductions often fail because captive birds lack survival skills. In Brazil, researchers are testing a new approach: free-flight training at an early age to build navigation and foraging skills and predator awareness. The first cohort showed 100% survival after two years. Now, researchers are …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16092454/Mongabay_Thumbnail_Free_Featured-338x512.jpg",
+   "published": "2026-12-16T09:25:26+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities",
+   "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities",
+   "url": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "As salmon grow scarcer, Indigenous communities are turning to other fish that can contain far more mercury, especially as the permafrost thaws.",
+   "image": null,
+   "published": "2026-12-16T09:15:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
+   "title": "Jobmotor Energiewende – vor allem in Sachsen-Anhalt",
+   "url": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Die Zahl der Arbeitsplätze im Bereich Ökoenergien ist seit 2021 bundesweit um fast 30 Prozent gestiegen. Nirgendwo ist die Bedeutung der Branche für den Arbeitsmarkt so groß wie in Sachsen-Anhalt, wo die AfD-Regierung die Energiewende stoppen will.",
+   "image": null,
+   "published": "2026-12-16T07:14:42+01:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
   {
    "id": "https://taz.de/Klimakrise-und-El-Nino/!6238725",
    "title": "Klimakrise und El Niño: El Niño sorgt für Starkregen, Dürre, Krankheit – und Schnee?",
@@ -66,7 +248,7 @@
   },
   {
    "id": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+   "title": "Warning about men’s fertility found in zebrafish study, say scientists",
    "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
    "source": "The Guardian – Climate crisis",
    "lang": "en",
@@ -173,6 +355,97 @@
    "first_seen": "2026-12-16T05:01:24.622507+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s41558-026-02793-9",
+   "title": "Artificial intelligence drives divergent emission futures",
+   "url": "https://www.nature.com/articles/s41558-026-02793-9",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02818-3",
+   "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
+   "url": "https://www.nature.com/articles/s41558-026-02818-3",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-79964-x",
+   "title": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot",
+   "url": "https://www.nature.com/articles/s41467-026-79964-x",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-04035-6",
+   "title": "The UN is in turmoil — here’s how that could harm science",
+   "url": "https://www.nature.com/articles/d41586-026-04035-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-79916-5",
+   "title": "Large volcanic eruption at the onset of the Younger Dryas constrained by Greenland ice cores",
+   "url": "https://www.nature.com/articles/s41467-026-79916-5",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-03982-4",
+   "title": "The UN loses a science-focused leader at a time of peril",
+   "url": "https://www.nature.com/articles/d41586-026-03982-4",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s principles.",
+   "image": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
+  },
+  {
    "id": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone",
    "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
    "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
@@ -201,6 +474,21 @@
    "image": "https://cdn.prod.www.spiegel.de/images/d2f592da-16c5-44ac-a258-0ef212cb0cb0_w520_r2.08_fpx46_fpy73.jpg",
    "published": "2026-12-15T22:10:00+01:00",
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
+  },
+  {
+   "id": "https://www.spiegel.de/ausland/g20-gipfel-keine-erwaehnung-von-klimawandel-und-ukraine-krieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
+   "title": "G20-Gipfel: Keine Erwähnung von Klimawandel und Ukraine-Krieg in Abschlusserklärung",
+   "url": "https://www.spiegel.de/ausland/g20-gipfel-keine-erwaehnung-von-klimawandel-und-ukraine-krieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Zum ersten Mal in der Geschichte der G20-Gipfeltreffen spielt der Klimawandel keine Rolle in der abschließenden Erklärung. Auch der russische Angriffskrieg gegen die Ukraine bleibt unerwähnt.",
+   "image": "https://cdn.prod.www.spiegel.de/images/d2f592da-16c5-44ac-a258-0ef212cb0cb0_w520_r2.08_fpx46_fpy73.jpg",
+   "published": "2026-12-15T22:10:00+01:00",
+   "first_seen": "2026-12-16T14:13:46.096403+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
@@ -1923,21 +2211,6 @@
    "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
-   "id": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river",
-   "title": "Dow quietly dumped likely cancer-causing toxin into the Mississippi River",
-   "url": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water.",
-   "image": null,
-   "published": "2026-12-12T14:00:00+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
    "id": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
    "title": "Jean-Luc Mélenchon Needs a Bigger Coalition",
    "url": "https://jacobin.com/2026/12/melenchon-france-insoumise-greens-left-coalition",
@@ -1950,96 +2223,6 @@
    "summary": "Jean-Luc Mélenchon has established himself as the main left-wing candidate for France’s presidential election but remains far from a majority. Before next spring’s election, the Left has to break its isolation by building a broader coalition.",
    "image": "https://media.jacobin.com/images/2026/12/851543756077.jpg",
    "published": "2026-12-12T13:43:56.616539+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://taz.de/EU-und-der-Emissionshandel/!6238052",
-   "title": "EU und der Emissionshandel: Keine Einigung beim CO₂-Ausstoß",
-   "url": "https://taz.de/EU-und-der-Emissionshandel/!6238052/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Der Streit um die Bepreisung von Kohlendioxid-Ausstoß geht weiter. Einige Länder wollen die Industrie entlasten. Aber die EU findet keinen Kompromiss. mehr...",
-   "image": "https://taz.de/picture/8922202/948/42565447.jpeg",
-   "published": "2026-12-12T11:12:00+01:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-12T10:01:04+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze",
-   "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
-   "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Andy Huang usually spends his Saturday morning climbing Bukit Timah Hill, Singapore’s highest natural peak. Singapore bills itself as a “city in a garden” and is renowned for its greenery and clean air. But this fall, Huang stayed off the trail for nearly two months, spending most of his free time indoors as smoke …",
-   "image": null,
-   "published": "2026-12-12T10:00:00+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing",
-   "title": "The Story of the World’s Largest Wildlife Crossing",
-   "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with journalist Ben Goldfarb. The world’s largest wildlife crossing officially opened with a ribbon-cutting in California on Dec. 2. The $114 million Wallis Annenberg Wildlife Crossing spans all …",
-   "image": null,
-   "published": "2026-12-12T09:55:00+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-   "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
-   "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Women attest to rape threats and violence as Swedish campaigner calls out societies that want women ‘to be scared to speak up’ Women involved in the climate fight are experiencing a rise in “disgusting” misogyny, campaigners have said, after Greta Thunberg called out “fascistic and patriarchal societies [which] want …",
-   "image": "https://i.guim.co.uk/img/media/63b624ce7aa955b7d15c9c859ae75360a7b12fc6/655_0_4226_3381/master/4226.jpg?width=140&quality=85&auto=format&fit=max&s=78dfc2d6135fb136fc0b118044792ef0",
-   "published": "2026-12-12T09:00:31+00:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-   "title": "The Guardian charity telethon 2026: speak to our journalists and donate",
-   "url": "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Call 020 3353 4368 between 10am-6pm to make a donation and talk to some of our best-known journalists Donate to the charity appeal here The Guardian’s annual charity telethon takes place on Saturday, with a crack team of writers and editors staffing the phones to raise money for our climate emergency appeal . Fancy a …",
-   "image": "https://i.guim.co.uk/img/media/3db67b9b1943ff8b752181b8b1bbfc74f13a07ea/0_321_1772_1418/master/1772.jpg?width=140&quality=85&auto=format&fit=max&s=2fe6a71845eee1d4f9c7f101777a240d",
-   "published": "2026-12-12T08:45:39+00:00",
    "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
@@ -2181,13 +2364,13 @@
    "id": "https://www.nature.com/articles/s41558-026-02811-w",
    "title": "Supporting carbon pricing markets with probabilistic cash rebates",
    "url": "https://www.nature.com/articles/s41558-026-02811-w",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 11 December 2026; doi:10.1038/s41558-026-02811-w Cash rebates could help increase public acceptance of carbon pricing. This online experiment finds that while a 50% rebate lottery yields higher carbon-intensive consumption than a guaranteed rebate, it cuts expected rebate …",
    "image": null,
    "published": "2026-12-11T00:00:00+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
@@ -2241,13 +2424,13 @@
    "id": "https://www.nature.com/articles/s41558-026-02809-4",
    "title": "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves",
    "url": "https://www.nature.com/articles/s41558-026-02809-4",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 11 December 2026; doi:10.1038/s41558-026-02809-4 Abrupt warming of cold ocean cavities below Antarctic ice shelves could accelerate ice melt and sea-level rise. Here the authors quantify the global warming thresholds at which this warming would occur and find that climate …",
    "image": null,
    "published": "2026-12-11T00:00:00+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
@@ -2540,21 +2723,6 @@
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   },
   {
-   "id": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
-   "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-   "source": "Carbon Brief",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol appeared first on Carbon Brief .",
-   "image": null,
-   "published": "2026-12-09T10:22:00+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
    "title": "Temprate rainforests and intemperate climates",
    "url": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
@@ -2568,51 +2736,6 @@
    "image": null,
    "published": "2026-12-09T07:00:00+00:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126374?af=R",
-   "title": "Flow‐Rate Control of Carbonate Precipitation and Permeability Evolution in Fractured Basalt: Implications to Geologic Carbon Mineralization",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126374?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-   "image": null,
-   "published": "2026-12-09T05:39:17-08:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126472?af=R",
-   "title": "Three‐Dimensional Anisotropic Sub‐Ion Range Turbulent Density Spectra in the Solar Wind",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126472?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-   "image": null,
-   "published": "2026-12-09T05:36:02-08:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125934?af=R",
-   "title": "Substantial Contribution of Arctic Fog to Cloud Radiative Effect",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125934?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-   "image": null,
-   "published": "2026-12-09T05:12:21-08:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/zp9qqp0kyrM",

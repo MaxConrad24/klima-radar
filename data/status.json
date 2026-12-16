@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:03:58.326210+00:00",
+ "updated": "2026-12-16T14:13:46.096403+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -8,14 +8,6 @@
    "items": 0,
    "kept": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "Klimareporter°",
-   "url": "https://www.klimareporter.de/?format=feed&type=rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "TimeoutError: The read operation timed out"
   },
   {
    "name": "NASA Earth Observatory – Natural Hazards",
@@ -37,14 +29,14 @@
    "url": "https://www.blaetter.de/rss.xml",
    "ok": true,
    "items": 50,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Carbon Brief",
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Common Dreams",
@@ -86,14 +78,14 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Inside Climate News",
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Jacobin",
@@ -108,6 +100,13 @@
    "ok": true,
    "items": 15,
    "kept": 0
+  },
+  {
+   "name": "Klimareporter°",
+   "url": "https://www.klimareporter.de/?format=feed&type=rss",
+   "ok": true,
+   "items": 11,
+   "kept": 8
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -135,28 +134,28 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Nature Climate Change",
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
    "items": 8,
-   "kept": 5
+   "kept": 7
   },
   {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 12
+   "kept": 15
   },
   {
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 37,
-   "kept": 11
+   "items": 36,
+   "kept": 10
   },
   {
    "name": "RealClimate",
@@ -233,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "YouTube – Andrewism",
