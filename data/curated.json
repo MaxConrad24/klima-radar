@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T15:45:00+01:00",
-  "lede": "Erstmals in der Geschichte der G20 kommt der Klimawandel in der Abschlusserklärung eines Gipfels nicht vor: In Miami setzte US-Präsident Trump stattdessen auf Öl, Gas und Kohle. Gleichzeitig hat das EU-Parlament das Verbrenner-Aus aufgeweicht. Auf zwei wichtigen politischen Ebenen geht es damit am selben Tag rückwärts.\n\nDie Folgen der Erwärmung werden derweil immer sichtbarer. Der Rekord-El-Niño, verstärkt durch die langfristige Ozeanerwärmung, hat 15 pazifische Inselstaaten in den Notstand getrieben, rund eine Million Menschen sind von Dürre bedroht. Im Amazonas brennt der Regenwald, und in Europa geraten selbst Schutzgebiete zunehmend in Waldbrandgefahr.\n\nAus der Forschung kommen eine Szenario-Studie, nach der KI die Emissionen je nach Politik in sehr unterschiedliche Richtungen lenken kann, und Daten zu Hitze und Niedrigwasser in Europa. Aus Deutschland gibt es auch Ermutigendes: Die Erneuerbaren schaffen weiter Jobs, besonders in Sachsen-Anhalt, wo eine neue AfD-Regierung Wind und Solar ausbremsen will.",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:25:00+01:00",
+  "lede": "Die Welt verbrennt so viel Kohle wie nie zuvor. Nach dem neuen Kohlebericht der Internationalen Energieagentur steigt die Nachfrage 2026 auf rund 8,9 Milliarden Tonnen. Ausgelöst hat das vor allem der Iran-Krieg: Die Hormus-Krise trieb die Gaspreise in die Höhe, und viele Importländer wichen auf Kohle aus. Ohne den Konflikt wäre der Verbrauch leicht gesunken. Fossile Abhängigkeit und Geopolitik verstärken sich hier gegenseitig.\n\nDie Folgen der Erwärmung zeigen sich auf mehreren Kontinenten. Einer neuen Prognose zufolge droht den Korallenriffen im Indischen Ozean, am Great Barrier Reef und im Korallendreieck bis Mai eine katastrophale Massenbleiche. Großbritannien erlebt sein wärmstes Jahr seit Messbeginn, und in Florida steht nach beispiellosen Regenfällen das Wasser seit Wochen. In Deutschland verklagen vier Menschen aus Peru RWE erneut wegen eines Gletschersees. Gleichzeitig stellt die Expertenkommission der Energiewende ein schlechtes Zeugnis aus.\n\nIn der Forschung lohnt sich ein genauer Blick auf eine Nature-Studie des Alfred-Wegener-Instituts. Demnach geht ein großer Teil der in Modellen projizierten Abschwächung der Atlantikzirkulation auf numerische Artefakte zurück. Das ist keine Entwarnung. Es zeigt aber, wie groß die Unsicherheit bei einem der wichtigsten Kippelemente noch ist.",
   "items": [
     {
-      "title": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
-      "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
-      "source": "Der Spiegel",
-      "lang": "de",
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "source": "The New York Times",
+      "lang": "en",
       "category": "news",
-      "summary": "Die Abschlusserklärung des G20-Gipfels in Trumps Resort in Miami erwähnt den Klimawandel nicht. Das ist ein Novum in der Geschichte der Gruppe. Auch der Krieg in der Ukraine fehlt. Die US-Präsidentschaft hatte den Gipfel auf ein enges „Back to basics“-Programm zugeschnitten.",
-      "why": "Die Gruppe der größten Volkswirtschaften, die für rund drei Viertel der Emissionen steht, verabschiedet sich damit vorerst aus der gemeinsamen Klimadiplomatie."
+      "summary": "Im Jahresbericht „Coal 2026“ beziffert die Internationale Energieagentur die weltweite Kohlenachfrage für dieses Jahr auf einen Rekord von rund 8,9 Milliarden Tonnen. Gasimportierende Länder setzten mehr Kohle zur Stromerzeugung ein, weil die Blockade der Straße von Hormus die LNG-Preise stark verteuert hatte. Ohne den Konflikt wäre die Nachfrage nach IEA-Angaben leicht zurückgegangen.",
+      "why": "Der Bericht zeigt, wie stark Kriege um fossile Ressourcen die Emissionsentwicklung beeinflussen und wie anfällig die Energiewende in Importländern bleibt."
     },
     {
-      "title": "Kehrtwende vom EU-Parlament: Im Rückwärtsgang zum Verbrenner-Aus-Aus",
-      "url": "https://taz.de/EU-Parlament-Im-Rueckwaertsgang-zum-Verbrenner-Aus-Aus/!6238723/",
-      "source": "taz",
-      "lang": "de",
-      "category": "news",
-      "summary": "Das Europaparlament hat dafür gestimmt, die CO₂-Flottengrenzwerte für Neuwagen zu lockern. Hersteller müssen ihre Emissionen nicht mehr bis auf null senken, damit ist das geplante Ende für Benziner und Diesel ab 2035 faktisch aufgeweicht. Die taz beleuchtet, welche Rolle eine neue Mehrheit im Parlament dabei spielte.",
-      "why": "Der Verkehr ist der Sektor, in dem Europa beim Klimaschutz am weitesten zurückliegt, und die Abstimmung schwächt eines seiner zentralen Instrumente."
-    },
-    {
-      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
-      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
-      "source": "Mongabay",
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "source": "Carbon Brief",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "15 pazifische Inselstaaten haben wegen des El Niño Notlagen ausgerufen, darunter Fiji, Tonga, Samoa und die Marshallinseln. Laut UN sind rund eine Million Menschen von Dürrefolgen bedroht, darunter mehr als 380.000 Kinder. In Fiji hatten 92 von 733 untersuchten Gemeinden kein Wasser mehr. Der Klimaforscher Malte Stuecker erklärt, dass die langfristige Ozeanerwärmung die Ausschläge des El Niño verstärkt.",
-      "why": "Hier zeigt sich, wie natürliche Klimaschwankungen und menschengemachte Erwärmung zusammen eine humanitäre Krise in ohnehin verwundbaren Staaten auslösen."
+      "summary": "Das Climate Risk Lab und das Barcelona Supercomputing Center erwarten bis Mai 2027 für 77 Prozent der Riffe im Indischen Ozean, am Great Barrier Reef und im Korallendreieck ein hohes Risiko schwerer Bleiche. In Teilen könnte mehr als die Hälfte der Korallen betroffen sein. Der Rekord-El-Niño verschärft die Lage, als Hauptursache gilt aber der menschengemachte Klimawandel. Die Vorhersagemethode ist noch nicht begutachtet.",
+      "why": "Die Bleiche wäre das fünfte globale Hitzestressereignis für Korallen und bedroht Ökosysteme, von denen Hunderte Millionen Menschen leben."
     },
     {
-      "title": "Brände in Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
-      "url": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
-      "source": "Der Spiegel",
-      "lang": "de",
-      "category": "extremwetter",
-      "summary": "Wegen des Super-El-Niño bleibt im Amazonasgebiet der Regen aus, und der Regenwald brennt. Ein deutscher Erdsystemforscher erklärt, wie Dürre, Feuer und Abholzung zusammenwirken und den Wald einem Kipppunkt näherbringen.",
-      "why": "Der Amazonas ist einer der großen Kohlenstoffspeicher der Erde. Kippt er, beschleunigt das die globale Erwärmung."
-    },
-    {
-      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
       "source": "The Guardian",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Der Guardian hat Brandkarten und Satellitenbilder ausgewertet. Demnach geraten geschützte Ökosysteme in ganz Europa zunehmend unter Waldbranddruck. Schutzgebiete bewahren Natur zwar vor direkter Zerstörung, gegen die klimabedingt wachsende Feuergefahr helfen sie aber kaum.",
-      "why": "Gerade die Flächen, die Europas Biodiversitäts- und Klimaziele tragen sollen, sind durch die Erwärmung selbst gefährdet."
+      "summary": "Nach einer Prognose des Met Office liegt die Jahresmitteltemperatur in Großbritannien 2026 bei etwa 10,25 °C. Damit wäre es das wärmste Jahr seit Beginn der Aufzeichnungen 1884, und der erst im Vorjahr aufgestellte Rekord wäre schon wieder übertroffen. Fachleute sprechen von einer außergewöhnlichen Phase in der britischen Klimageschichte.",
+      "why": "Rekorde in so schneller Folge zeigen, dass sich die Erwärmung auch in gemäßigten Breiten beschleunigt."
     },
     {
-      "title": "Artificial intelligence drives divergent emission futures",
-      "url": "https://www.nature.com/articles/s41558-026-02793-9",
-      "source": "Nature Climate Change",
+      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Nach außergewöhnlichen Niederschlägen im November und Dezember stehen Teile Zentralfloridas entlang des St. Johns River seit Wochen unter Wasser. Örtlich fielen bis zu 30 Zoll Regen, und die Behörden rechnen nicht mit einem schnellen Rückgang. Der Bericht ordnet die Regenmengen in das Zusammenspiel von El Niño und wärmerer Atmosphäre ein.",
+      "why": "Lang anhaltende Überflutungen in der Trockenzeit stellen Katastrophenschutz und Versicherungssystem eines besonders exponierten US-Bundesstaats auf die Probe."
+    },
+    {
+      "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+      "url": "https://www.nature.com/articles/s41586-026-11446-y",
+      "source": "Nature",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Mithilfe einer Expertenbefragung hat das Forschungsteam abgeschätzt, wie KI die Treibhausgasemissionen bis 2040 beeinflussen könnte. Daraus entstanden Szenarien, die KI-Wachstum, Klimapolitik und KI-Regulierung verknüpfen, von einem ungebremsten „KI-Wettlauf“ bis zu klimaorientierter KI. Je nach politischem Rahmen gehen die Emissionspfade weit auseinander, etwa weil KI auch die Förderung fossiler Brennstoffe effizienter machen kann.",
-      "why": "Gängige Klimaszenarien berücksichtigen KI bisher kaum, und die Studie zeigt, dass ihre Klimawirkung vor allem von politischen Entscheidungen abhängt."
+      "summary": "Ein Team unter Leitung des Alfred-Wegener-Instituts hat in hochauflösenden Simulationen mit den Ozeanmodellen FESOM und MITgcm die Dichtebilanz des Meerwassers untersucht. Danach geht 60 bis 80 Prozent der bis 2100 projizierten Abschwächung der Atlantischen Umwälzzirkulation auf einen Rückgang künstlicher numerischer Vermischung zurück, während der physikalische Beitrag weitgehend stabil bleibt. Die Autorinnen und Autoren sehen darin eine zentrale Quelle für Unsicherheit und für die großen Unterschiede zwischen Klimamodellen.",
+      "why": "Die Studie relativiert keine Risiken, sie zeigt vielmehr, dass AMOC-Projektionen stärker von der Modelltechnik abhängen als bisher angenommen. Eine robuste Einschätzung dieses Kippelements erfordert deshalb verbesserte Modelle."
     },
     {
-      "title": "Rising frequency and spatial coverage of concurrent low flows and heatwaves across Europe since 1960",
-      "url": "https://www.nature.com/articles/s43247-026-04193-5",
-      "source": "Communications Earth & Environment",
+      "title": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
+      "source": "Science Advances",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Die Studie wertet Daten seit 1960 aus. Sie zeigt, dass in Europa Niedrigwasser in Flüssen und Hitzewellen immer öfter gleichzeitig auftreten und dabei größere Gebiete betreffen. Solche kombinierten Extreme belasten Ökosysteme, Kraftwerkskühlung, Schifffahrt und Landwirtschaft zugleich.",
-      "why": "Gleichzeitige Extreme richten oft mehr Schaden an als einzelne Ereignisse, und Risikoanalysen unterschätzen sie häufig."
+      "summary": "Die Studie untersucht, warum der CO₂-Gehalt der Atmosphäre 2024 so stark stieg wie nie zuvor. Sie schreibt den verheerenden Bränden im tropischen Südamerika, die unter anderem den Amazonas, den Cerrado und das Pantanal erfassten, eine beispiellose Rolle zu. Damals hatten extreme Dürre und Entwaldung die Brandsaison angeheizt.",
+      "why": "Wenn tropische Wälder zu großen CO₂-Quellen werden, schwächt das eine der wichtigsten natürlichen Senken. Das ist gerade jetzt brisant, wo der Rekord-El-Niño den Amazonas erneut austrocknet."
     },
     {
-      "title": "Warning about men’s fertility found in zebrafish study, say scientists",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-      "source": "The Guardian",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Ein Experiment zeigt, dass Hitzewellen männliche Zebrafische unfruchtbar machen können. Die Tiere teilen wichtige Gene mit dem Menschen. Die Forschenden sehen darin ein Warnsignal, dass zunehmende Hitze auch die Fruchtbarkeit von Männern beeinträchtigen könnte.",
-      "why": "Die Studie macht auf eine wenig beachtete gesundheitliche Folge der Erwärmung aufmerksam, die Menschen und Tierwelt gleichermaßen betreffen könnte."
+      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "source": "tagesschau",
+      "lang": "de",
+      "category": "news",
+      "summary": "Drei Frauen und ein Mann aus Peru reichen eine neue Klimaklage gegen RWE ein. Sie verlangen, dass der Konzern sich an Schutzmaßnahmen gegen eine mögliche Flut aus einem Gletschersee beteiligt, die ihre Häuser bedroht. Die Klage knüpft an das Verfahren des Bergführers Saúl Luciano Lliuya an. Darin hatte das OLG Hamm grundsätzlich anerkannt, dass große Emittenten für Klimaschäden haften können.",
+      "why": "Der Fall könnte zeigen, ob sich die Haftung fossiler Großemittenten für Schäden im Globalen Süden vor Gericht praktisch durchsetzen lässt."
     },
     {
-      "title": "Jobmotor Energiewende – vor allem in Sachsen-Anhalt",
-      "url": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
+      "title": "Energiewende-Ampel färbt sich rot ein",
+      "url": "https://klimareporter.de/strom/energiewende-ampel-faerbt-sich-rot-ein",
       "source": "Klimareporter°",
       "lang": "de",
       "category": "news",
-      "summary": "Laut einer GWS-Studie im Auftrag der Bertelsmann-Stiftung arbeiteten zuletzt rund 436.000 Menschen im Bereich erneuerbare Energien, fast 30 Prozent mehr als 2021. In Sachsen-Anhalt sind es etwa 28.000 Beschäftigte und damit rund 3 Prozent aller Arbeitsplätze, das ist bundesweit der höchste Anteil. Die neue AfD-geführte Landesregierung will genau dort den Ausbau von Wind- und Solarenergie bremsen.",
-      "why": "Die Zahlen widersprechen der Erzählung, Klimaschutz koste Jobs, und zeigen, was in Ostdeutschland auf dem Spiel steht."
+      "summary": "Die Expertenkommission zum Energiewende-Monitoring vergibt im neuen Bericht fast nur rote Ampeln, etwa beim Erneuerbaren-Anteil, bei der Effizienz, im Wärmesektor und beim Netzausbau. Allein die Photovoltaik liegt im Plan. Beim Wind an Land fehlen bis 2030 knapp 50.000 Megawatt, und der Ökostromanteil wuchs 2025 nur um 0,7 Prozentpunkte statt der nötigen rund 5. Die Kommission warnt zudem vor Engpässen bei der gesicherten Leistung im Winter 2030/31.",
+      "why": "Der Bericht dokumentiert mit Zahlen, wie die energiepolitische Bremse der Bundesregierung das Klimaziel 2030 außer Reichweite rückt."
     },
     {
-      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-      "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
-      "source": "Inside Climate News",
-      "lang": "en",
-      "category": "news",
-      "summary": "Die Demokraten übernehmen im neuen Jahr die Mehrheit im Kongress. Senatorin Elizabeth Warren und andere Klimapolitiker holen deshalb milliardenschwere Pläne für staatliche Beschaffung und Investitionen in saubere Energie zurück auf die Agenda. Die Vorschläge haben ein Volumen von rund zwei Billionen Dollar.",
-      "why": "Daran zeichnet sich ab, wie eine demokratische Kongressmehrheit Trumps fossilem Kurs etwas entgegensetzen könnte."
-    },
-    {
-      "title": "COP: Keine faulen Kompromisse mit den Petrostaaten",
-      "url": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
-      "source": "Blätter für deutsche und internationale Politik",
+      "title": "Die Bahn erobert alte Trassen zurück",
+      "url": "https://klimareporter.de/verkehr/die-bahn-erobert-alte-trassen-zurueck",
+      "source": "Klimareporter°",
       "lang": "de",
-      "category": "analyse",
-      "summary": "Die Journalistin Ann-Kathrin Büüsker zieht Bilanz der COP31 in Antalya. Die Konferenz pauschal als gescheitert abzutun, greife zu kurz. Sie hält aber Zugeständnisse an die Ölstaaten für den falschen Weg, weil 1,5 Grad allein mit Emissionsminderung kaum noch erreichbar sei und daher mehr als bloße Umsetzung nötig werde.",
-      "why": "Der Text ordnet die Machtverhältnisse in der Klimadiplomatie zwischen fossilen Interessen und verwundbaren Staaten ein. (Meinungsbeitrag)"
+      "category": "news",
+      "summary": "In Deutschland werden immer mehr stillgelegte Bahnstrecken reaktiviert. Bis 2035 könnten mehr als 900 Kilometer wieder ans Netz gehen. Offen bleibt aber, wer den laufenden Zugbetrieb auf diesen Strecken dauerhaft bezahlt.",
+      "why": "Im Verkehr hinkt der Klimaschutz am stärksten hinterher, und reaktivierte Strecken sind ein konkreter Hebel, gerade für ländliche Räume."
     },
     {
-      "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
-      "source": "The Guardian (Minouche Shafik)",
+      "title": "Mapped: The Fossil Fuel Ties of the UK’s Pro-Drilling Media",
+      "url": "https://www.desmog.com/2026/12/16/mapped-the-fossil-fuel-ties-of-the-uk-pro-drilling-media/",
+      "source": "DeSmog",
       "lang": "en",
       "category": "analyse",
-      "summary": "Die Ökonomin Minouche Shafik hält kurzfristige Kürzungen bei Klima, Beschäftigung, Verteidigung und Gesundheit für teuer. Vorsorge sei nicht nur besser als Nachsorge, sondern auch fiskalisch klüger. Gerade in einer Finanzkrise sollten Staaten deshalb in Prävention investieren.",
-      "why": "Der Beitrag stellt die Logik der Sparpolitik infrage, die Klimaschutz als verzichtbaren Kostenfaktor behandelt. (Meinungsbeitrag)"
+      "summary": "DeSmog untersucht, warum große Teile der britischen Presse vehement für neue Öl- und Gasförderung in der Nordsee eintreten, etwa für die Projekte Jackdaw und Rosebank. Allein im ersten Halbjahr 2026 erschienen 63 Leitartikel, die neue Bohrungen forderten. Die Recherche legt finanzielle und personelle Verbindungen zwischen Verlagshäusern, Eigentümern und der fossilen Branche offen.",
+      "why": "Die Recherche zeigt, wie ökonomische Interessen die öffentliche Debatte über den fossilen Ausstieg prägen."
+    },
+    {
+      "title": "Are We Living In A New Feudal Age?",
+      "url": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
+      "source": "YouTube – Andrewism",
+      "lang": "en",
+      "category": "video",
+      "summary": "Andrewism erklärt, wie der historische Feudalismus funktionierte, und fragt, ob heutige Erscheinungen wie Konzernvermieter, Schuldabhängigkeit, Werkssiedlungen und Tech-Monopole feudale Züge tragen. Das Video wägt ab, wie weit der Vergleich mit dem Gegenwartskapitalismus trägt und wo er an Grenzen stößt.",
+      "why": "Der Essay liefert einen politökonomischen Rahmen dafür, wer in der Klimakrise Macht und Ressourcen kontrolliert. (Meinungsbeitrag)"
+    },
+    {
+      "title": "America's Massive Truck Addiction",
+      "url": "https://www.youtube.com/watch?v=Zq1pF111SP4",
+      "source": "YouTube – Climate Town",
+      "lang": "en",
+      "category": "video",
+      "summary": "Climate Town geht der Frage nach, warum in den USA immer größere Pick-ups und SUVs verkauft werden. Das Video beleuchtet Regulierungslücken, Marketing und die Folgen für Emissionen und Verkehrssicherheit. Wie bei dem Kanal üblich, ist das satirisch zugespitzt, aber gut recherchiert.",
+      "why": "Das Video zeigt, wie Industriepolitik und Konsumkultur die Emissionen im Verkehr nach oben treiben. (Meinungsbeitrag)"
     }
   ]
 }
