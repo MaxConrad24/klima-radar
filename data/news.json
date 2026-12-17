@@ -1,7 +1,232 @@
 {
- "updated": "2026-12-17T17:13:09.348880+00:00",
- "count": 253,
+ "updated": "2026-12-17T21:12:45.891913+00:00",
+ "count": 271,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html",
+   "title": "National Park Passes Will Not Feature Trump’s Face in 2027",
+   "url": "https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.",
+   "image": null,
+   "published": "2026-12-17T21:06:51+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+   "published": "2026-12-17T20:51:07+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary",
+   "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+   "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue head splashed with orange, topped by a bony crest and framed by two dangling red wattles. Yet despite their size and conspicuous appearance, cassowaries can be …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16155418/3840px-Southern_Cassowary_Chester_Zoo_England-768x512.jpg",
+   "published": "2026-12-17T20:45:01+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+   "title": "How Polluters Have Gone Unpunished Under Trump",
+   "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17cli-newsletter-enforcement-01-mlvk/17cli-newsletter-enforcement-01-mlvk-mediumSquareAt3X.jpg",
+   "published": "2026-12-17T20:22:33+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://taz.de/Neue-Klaeger-wollen-RWE-fuer-seinen-Anteil-am-Klimawandel-zur-Verantwortung-ziehen/!6239393",
+   "title": "Klimaklage: Druckwelle gegen RWE",
+   "url": "https://taz.de/Neue-Klaeger-wollen-RWE-fuer-seinen-Anteil-am-Klimawandel-zur-Verantwortung-ziehen/!6239393/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ein peruanischer Bergführer klagte bereits gegen den Konzern. Jetzt wollen neue Klä­ge­r:in­nen RWE für seinen Anteil am Klimawandel zur Verantwortung ziehen. mehr...",
+   "image": "https://taz.de/picture/8933125/948/42800923.jpeg",
+   "published": "2026-12-17T19:57:00+01:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
+   "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
+   "url": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "We stopped talking about climate change. Politics can — and should — fix that.",
+   "image": "https://static01.nyt.com/images/2026/12/17/opinion/17opinions-climate/17opinions-climate-mediumSquareAt3X-v2.png",
+   "published": "2026-12-17T19:55:00+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops",
+   "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
+   "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest connected stretch of leopard habitat among the areas studied in a new …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17192402/Indochinese-leopard-768x512.jpg",
+   "published": "2026-12-17T19:35:43+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret",
+   "title": "Nearly half of the world’s critical minerals agreements are secret",
+   "url": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a new analysis by the U.K.-based International Institute for Environment and Development (IIED). According to the report, …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17190310/Screenshot-2026-12-17-at-1.02.17-PM-768x512.png",
+   "published": "2026-12-17T19:14:48+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits",
+   "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+   "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17172013/ELMS_-_Estoril_-_4_Horas_15540743839-768x512.jpg",
+   "published": "2026-12-17T19:04:43+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk",
+   "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+   "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the contamination or its health consequences. The pollutants are known as PFAS, or forever chemicals. Exposure can increase the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17182344/AP24107677450143-768x512.jpg",
+   "published": "2026-12-17T18:31:10+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d",
+   "title": "Globale Feueremissionen so niedrig wie seit 24 Jahren nicht - trotz Bränden in Europa",
+   "url": "https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Trotz heftiger Brände in Europa im Sommer haben Feuer weltweit betrachtet weniger Kohlendioxid und Feinstaub freigesetzt als in den Vorjahren. El Niño könnte allerdings vielerorts eine Kehrtwende bringen.",
+   "image": "https://cdn.prod.www.spiegel.de/images/f0a7e4fc-3cf4-4aef-82c2-0a9f5e757599_w520_r2.08_fpx56_fpy54.jpg",
+   "published": "2026-12-17T18:31:00+01:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
+   "title": "Ben Jennings on Andy Burnham’s 10-year plan – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/17/ben-jennings-andy-burnham-10-year-plan-cartoon",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/ec54a07e08b603d906518c180d32fa4f63c7a601/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2587a231cad8ce84f0675538c8b6e97",
+   "published": "2026-12-17T18:01:21+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-12-17T17:56:27+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed",
+   "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+   "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "MUTENDA/CHAMBISHI, Zambia — Almost two years after the disastrous collapse of Chinese state-owned company Sino-Metals Leach’s tailings dams, the company and the Zambian government have begun relocating affected community members in a controversial resettlement scheme. Sino-Metals Leach Zambia, a subsidiary of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16144423/Image-6-PHOTO-2026-08-11-14-19-24-768x512.jpg",
+   "published": "2026-12-17T17:49:48+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary",
+   "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+   "url": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them collectively to the most serious challenges facing the planet remains inadequate. We possess enormous amounts of information, but we often lack a shared understanding of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/10/29224057/National-Weighted-rarity-of-Imperiled-Species-768x512.jpg",
+   "published": "2026-12-17T17:40:03+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
   {
    "id": "https://taz.de/Krieg-auch-gegens-Klima/!6239392",
    "title": "Krieg auch gegens Klima: Nie wurde mehr Kohle verfeuert als 2026",
@@ -18,8 +243,38 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
+   "id": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
+   "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
+   "url": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The America the Beautiful Act would provide up to $3.6 billion over two years for maintenance projects at national parks and other public sites.",
+   "image": "https://static01.nyt.com/images/2026/12/16/climate/16cli-lands-bill/16cli-lands-bill-mediumSquareAt3X.jpg",
+   "published": "2026-12-17T17:24:42+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light",
+   "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+   "url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For Jethro Christopher, the fight against oil pollution begins with making the damage visible. Through Tech4Rural, the organization he founded, he is equipping young people and communities in the Niger Delta region in southern Nigeria with digital tools to document environmental harm, tell their stories and build …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17170243/Picture-1-718x512.png",
+   "published": "2026-12-17T17:22:03+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "title": "Five countries to receive first ever payouts from UN climate fund",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
    "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC – Science & Environment",
    "lang": "en",
@@ -119,7 +374,7 @@
     "news"
    ],
    "summary": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits depending on how close an oil project is. The communities are among …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/07/05122518/019_Yasuni_KB_web-768x512-1.jpg",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/07/05122518/019_Yasuni_KB_web-768x512.jpg",
    "published": "2026-12-17T14:02:28+00:00",
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
@@ -408,6 +663,52 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
    "published": "2026-12-17T07:12:25+00:00",
    "first_seen": "2026-12-17T09:40:15.759217+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+   "title": "Supramolecular plastics from carbon dioxide",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
+   "source": "Science",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science, Volume 394, Issue 6830, Page 1330-1336, December 2026.",
+   "image": null,
+   "published": "2026-12-17T07:00:20+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+   "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R",
+   "source": "Science",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science, Volume 394, Issue 6830, Page 1346-1350, December 2026.",
+   "image": null,
+   "published": "2026-12-17T07:00:20+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/science.aep1009?af=R",
+   "title": "Ancient Peruvians employed clever architecture to brace for El Niño—and capture the floodwaters",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep1009?af=R",
+   "source": "Science",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Science, Volume 394, Issue 6830, Page 1283-1284, December 2026.",
+   "image": null,
+   "published": "2026-12-17T07:00:20+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
   },
   {
    "id": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
@@ -979,7 +1280,7 @@
    "tags": [
     "news"
    ],
-   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years wandering the hills and watersheds around the Little and Big …",
+   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Shelby County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years wandering the hills and watersheds around the Little and Big […]",
    "image": null,
    "published": "2026-12-16T09:55:00+00:00",
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
@@ -3025,21 +3326,6 @@
    "first_seen": "2026-12-14T18:59:33.164947+00:00"
   },
   {
-   "id": "https://taz.de/Dramaturg-ueber-Transformation/!6238096",
-   "title": "Dramaturg über Transformation: „Die meisten Filme erzählen eine Welt ohne Klimakrise“",
-   "url": "https://taz.de/Dramaturg-ueber-Transformation/!6238096/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Erfolg gleich Besitz, Status, Konsum? Der Dramaturg und Drehbuchberater Ron Kellermann hat die fossilen Erzählmuster in Spielfilmen und Serien satt. mehr...",
-   "image": "https://taz.de/picture/8922479/948/42768554.jpeg",
-   "published": "2026-12-13T19:33:00+01:00",
-   "first_seen": "2026-12-14T02:27:48.733242+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
    "title": "Why is the 'Electric Vehicle to Grid' revolution failing?",
    "url": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
@@ -3053,21 +3339,6 @@
    "image": "https://i2.ytimg.com/vi/YBBmfWJwnwo/hqdefault.jpg",
    "published": "2026-12-13T18:00:08+00:00",
    "first_seen": "2026-12-14T02:27:48.733242+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-   "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
-   "url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00xp-royalparks-01-wflj-promo/00xp-royalparks-01-wflj-mediumSquareAt3X.jpg",
-   "published": "2026-12-13T17:44:15+00:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/DUEu6rLwVYY",
