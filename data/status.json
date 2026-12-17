@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:26:39.935295+00:00",
+ "updated": "2026-12-17T09:40:15.759217+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,27 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
-   "name": "RealClimate",
-   "url": "https://www.realclimate.org/index.php/feed/",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "TimeoutError: The read operation timed out"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -52,7 +36,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Common Dreams",
@@ -94,7 +78,7 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 6
+   "kept": 9
   },
   {
    "name": "Inside Climate News",
@@ -153,6 +137,13 @@
    "kept": 7
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 7
+  },
+  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -163,15 +154,22 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 35,
-   "kept": 12
+   "items": 36,
+   "kept": 13
+  },
+  {
+   "name": "RealClimate",
+   "url": "https://www.realclimate.org/index.php/feed/",
+   "ok": true,
+   "items": 10,
+   "kept": 1
   },
   {
    "name": "Science",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
    "ok": true,
    "items": 42,
-   "kept": 3
+   "kept": 0
   },
   {
    "name": "Science Advances",
@@ -185,21 +183,21 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Severe Weather Europe",
    "url": "https://www.severe-weather.eu/feed/",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Spiegel – Klimawandel",
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -311,7 +309,7 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "taz – Öko",
