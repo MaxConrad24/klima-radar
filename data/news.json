@@ -1,7 +1,295 @@
 {
- "updated": "2026-12-18T09:27:38.147425+00:00",
- "count": 270,
+ "updated": "2026-12-18T16:45:42.006643+00:00",
+ "count": 278,
  "items": [
+  {
+   "id": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary",
+   "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+   "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. biodiversity conference, COP17, was held. …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
+   "published": "2026-12-18T16:41:21+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures",
+   "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is expected to subside. The El Niño Explorer, …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
+   "published": "2026-12-18T15:37:13+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+   "published": "2026-12-18T15:35:20+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+   "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
+   "published": "2026-12-18T15:35:06+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/europaeische-union/neue-klimaklage-aus-peru-gegen-rwe-energiewende-jobs-eu-parlament-kippt-verbrenner-aus",
+   "title": "Neue Klimaklage aus Peru gegen RWE, Energiewende-Jobs, EU‑Parlament kippt Verbrenner‑Aus",
+   "url": "https://klimareporter.de/europaeische-union/neue-klimaklage-aus-peru-gegen-rwe-energiewende-jobs-eu-parlament-kippt-verbrenner-aus",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Eine neue Klage von vier Peruaner:innen soll RWE zur Klimaverantwortung ziehen. Die Erneuerbaren schaffen immer mehr Arbeitsplätze, ganz besonders in Sachsen-Anhalt. Auch das Europaparlament will das Aus vom Verbrenner-Aus.",
+   "image": null,
+   "published": "2026-12-18T15:00:00+01:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny",
+   "title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+   "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
+   "published": "2026-12-18T14:21:35+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals",
+   "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
+   "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell. The salt pot was a regular item until containers made of glass or plastic found their way into local kitchens. The lunu polkatta carried cultural value, with the layer of salt …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18132146/image-1-768x512.png",
+   "published": "2026-12-18T13:54:38+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries",
+   "title": "More than 60,000 wildlife specimens seized in annual global operation involving 139 countries",
+   "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Authorities across 139 countries seized more than 60,000 wildlife specimens — including live animals and birds, as well as rhino horns, pangolin scales and illegally harvested timber — in a single month as part of a coordinated international operation on wildlife trafficking. Led by INTERPOL and the World Customs …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18110816/Thunder_2026_Bush-Baby_UK-Border-Force-768x512.jpeg",
+   "published": "2026-12-18T13:17:07+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=pDNy_duOWT4",
+   "title": "Have Emissions (Finally) Peaked?",
+   "url": "https://www.youtube.com/watch?v=pDNy_duOWT4",
+   "source": "YouTube – Climate Adam",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video",
+    "extremwetter"
+   ],
+   "summary": "Could global carbon dioxide emissions finally have peaked? To halt climate change and protect ourselves from ever worsening extreme weather disasters - from floods to wildfires to heatwaves - greenhouse gas emissions need to decrease to zero. Fast. But for years they've been rising or flat. But this year, emissions …",
+   "image": "https://i1.ytimg.com/vi/pDNy_duOWT4/hqdefault.jpg",
+   "published": "2026-12-18T13:05:22+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining",
+   "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+   "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17203535/01-Mongabay-Huamachuco-12-scaled-1-768x512.jpg",
+   "published": "2026-12-18T12:47:59+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "published": "2026-12-18T12:34:50+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+   "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "source": "Carbon Brief",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .",
+   "image": null,
+   "published": "2026-12-18T12:10:52+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/LLrVWJ4O51Q",
+   "title": "What's the cheapest way to run a car? #ad",
+   "url": "https://www.youtube.com/shorts/LLrVWJ4O51Q",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "What's the cheapest way to run a car? Diesel? Petrol? Electricity? Let's crunch the numbers. Check out home charging with Pod: https://podenergy.com/",
+   "image": "https://i1.ytimg.com/vi/LLrVWJ4O51Q/hqdefault.jpg",
+   "published": "2026-12-18T12:00:03+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find",
+   "title": "AI is worse for the climate than previously known, studies find",
+   "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Here are three ways the industry is boosting heat-trapping emissions.",
+   "image": null,
+   "published": "2026-12-18T12:00:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/how-one-minnesota-community-came-together-during-a-wildfire-crisis",
+   "title": "How one Minnesota community came together during a wildfire crisis",
+   "url": "https://yaleclimateconnections.org/2026/12/how-one-minnesota-community-came-together-during-a-wildfire-crisis/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "As fires threatened homes near Ely, residents formed an emergency response network that matched people who needed help with neighbors willing to provide it.",
+   "image": null,
+   "published": "2026-12-18T11:59:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+   "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg",
+   "published": "2026-12-18T10:03:13+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows",
+   "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
+   "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during the transatlantic slave trade, particularly in Salvador da …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2-768x512.jpg",
+   "published": "2026-12-18T10:00:31+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules",
+   "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+   "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Lucille Kimble-Foster was determined. A longtime nurse and community organizer, Kimble-Foster had heard that the Alabama Public Service Commission, the state’s …",
+   "image": null,
+   "published": "2026-12-18T10:00:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions",
+   "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+   "url": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Researchers found plans for 130 new gas-fired power stations for data centers, 76 percent more than they found in April.",
+   "image": null,
+   "published": "2026-12-18T09:45:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
   {
    "id": "https://klimareporter.de/gesellschaft/neue-klimaklage-gegen-rwe",
    "title": "Neue Klimaklage gegen RWE",
@@ -78,6 +366,21 @@
    "image": null,
    "published": "2026-12-18T07:00:00+00:00",
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+   "title": "How prehistoric poop may have changed life on Earth forever",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
+   "image": null,
+   "published": "2026-12-18T06:32:48-05:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
@@ -186,6 +489,51 @@
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s41558-026-02812-9",
+   "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
+   "url": "https://www.nature.com/articles/s41558-026-02812-9",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-18T00:00:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02841-4",
+   "title": "William Nordhaus (1941–2026)",
+   "url": "https://www.nature.com/articles/s41558-026-02841-4",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02841-4 William Nordhaus (1941–2026)",
+   "image": null,
+   "published": "2026-12-18T00:00:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/d41586-026-04094-9",
+   "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
+   "url": "https://www.nature.com/articles/d41586-026-04094-9",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.",
+   "image": null,
+   "published": "2026-12-18T00:00:00+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
    "id": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
    "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
    "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
@@ -229,6 +577,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17222923/Screenshot-2026-12-17-at-4.28.52-PM-768x512.png",
    "published": "2026-12-17T22:30:07+00:00",
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+   "image": null,
+   "published": "2026-12-17T21:54:17-05:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/17/climate/trump-national-park-passes.html",
@@ -683,7 +1046,7 @@
   },
   {
    "id": "https://www.youtube.com/watch?v=yMF3P1lc__M",
-   "title": "How trains accidentally created climate change",
+   "title": "How trains started the climate crisis",
    "url": "https://www.youtube.com/watch?v=yMF3P1lc__M",
    "source": "YouTube – Simon Clark",
    "lang": "en",
@@ -787,6 +1150,21 @@
    "first_seen": "2026-12-17T09:40:15.759217+00:00"
   },
   {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
+   "title": "Can the Size Distribution and Optical Depth of Aerosol Can Be Seen From the Ground‐Based Hyperspectral Infrared Observation in Arctic?",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-17T09:21:39-08:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
    "id": "https://grist.org/energy/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts",
    "title": "The deadly pollution behind American’s data center boom, in 4 charts",
    "url": "https://grist.org/energy/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts/",
@@ -860,6 +1238,37 @@
    "image": null,
    "published": "2026-12-17T08:51:56+00:00",
    "first_seen": "2026-12-17T09:40:15.759217+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
+   "title": "A Winter Recurving Cyclone Pathway in the Southern Ocean Linked to East Antarctic Blocking‐Like Ridge",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-17T08:33:47-08:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122292?af=R",
+   "title": "Recent Satellite Observations of Persistent and Large Oil and Gas Methane Emission Activity From Venezuela",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122292?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-17T08:26:40-08:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
    "id": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
@@ -3179,216 +3588,6 @@
    "first_seen": "2026-12-14T18:59:33.164947+00:00"
   },
   {
-   "id": "https://www.desmog.com/2026/12/14/major-tory-reform-donor-is-ai-investor-in-business-with-uae",
-   "title": "Major Tory-Reform Donor is AI Investor in Business With UAE",
-   "url": "https://www.desmog.com/2026/12/14/major-tory-reform-donor-is-ai-investor-in-business-with-uae/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "One of the Conservative Party’s largest donors this year, who has also given significant sums to Nigel Farage’s Reform UK, runs a company co-owned by the United Arab Emirates (UAE) that is invested in artificial intelligence (AI) giants. Navroz Udwadia donated £372,000 to the Tories in July – making him the largest …",
-   "image": null,
-   "published": "2026-12-14T16:33:19+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town",
-   "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
-   "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "MATA DE SÃO JOÃO, Bahia — The future of the northern maned sloth hangs by a thread along the northern coast of Bahia, the Brazilian state home to most of the species. Classified as endangered on the IUCN’s Red List and vulnerable by the Chico Mendes Institute for Biodiversity Conservation (ICMBio), the species faces a …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11113824/preguica-perdida-na-cidade-WhatsApp-Image-2026-08-05-at-21.29.06-copia-1800x1012-1-768x512.jpeg",
-   "published": "2026-12-14T16:20:52+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific",
-   "title": "Survey of world’s least-known penguin finds boom and bust in the sub-Antarctic Pacific",
-   "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "It took the scientists three days, sailing 700 kilometers (more than 400 miles) southeast from New Zealand, to reach the remote, uninhabited, but bird-crowded Bounty Islands in November 2022. They landed their vessel, the yacht Evohe, at several sites on these bare granite islands, which have no beaches, to count one …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11114832/ecp-pair-close-up-2-768x512-2.jpg",
-   "published": "2026-12-14T16:03:11+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-   "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-   "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg",
-   "published": "2026-12-14T15:49:50+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/deutschland/ki-boom-mit-nebenwirkungen",
-   "title": "KI-Boom mit Nebenwirkungen",
-   "url": "https://klimareporter.de/deutschland/ki-boom-mit-nebenwirkungen",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Bundesregierung will die Kapazität der Rechenzentren bis 2030 mindestens verdoppeln. Greenpeace sieht bei fast allen untersuchten Großprojekten erhebliche Mängel.",
-   "image": null,
-   "published": "2026-12-14T15:26:08+01:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.sueddeutsche.de/wissen/amoc-golfstrom-europa-kipppunkt-wargame-li.3590346",
-   "title": "Klimawandel: Simulation: Was passiert mit Europa, wenn die AMOC kollabiert?",
-   "url": "https://www.sueddeutsche.de/wissen/amoc-golfstrom-europa-kipppunkt-wargame-li.3590346",
-   "source": "Süddeutsche – Wissen",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Neue Eisbrecher und Wärmezelte: Wenn die Atlantikströmung AMOC zusammenbricht, könnte es sehr kalt werden. Wie Regierungen und Hilfsorganisationen in einem „Wargame“ für den Ernstfall übten.",
-   "image": null,
-   "published": "2026-12-14T15:23:55+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://taz.de/BP-verkauft-von-Nordsee-Oelfelder-Der-Oel-Dinosaurier-sieht-das-Ende/!6238377",
-   "title": "Verkauf von Nordsee-Ölfeldern: Der Öl-Dinosaurier BP sieht das Ende gekommen",
-   "url": "https://taz.de/BP-verkauft-von-Nordsee-Oelfelder-Der-Oel-Dinosaurier-sieht-das-Ende/!6238377/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Der Fossilkonzern BP verkauft seine Ölfelder in der Nordsee für bis zu 3,6 Milliarden US-Dollar. Greenpeace spricht vom „Untergang“ der Ölindustrie. mehr...",
-   "image": "https://taz.de/picture/8924488/948/42777392.jpeg",
-   "published": "2026-12-14T15:01:00+01:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence",
-   "title": "Wolves in the Netherlands: Comeback, contempt and coexistence",
-   "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In March 2015, a lone gray wolf was photographed on the side of a rural highway in the Netherlands, marking its first appearance in the country since 1881, when the last known wild wolf here was shot. It had wandered across the border from Germany. Residents assumed it was an isolated event. But by 2019, […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10173450/6-Wolf-on-the-Veluwe-Marielle-van-Uitert-768x512-1.jpg",
-   "published": "2026-12-14T14:43:02+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-   "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-   "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land and ocean in Australia have smashed records while dangerous heat is worsening, …",
-   "image": "https://i.guim.co.uk/img/media/d15293f73bc5fdfe689beafc5ffba1967457b1f8/409_370_2466_1972/master/2466.jpg?width=140&quality=85&auto=format&fit=max&s=961df72e5765805ea3f156d674a8148f",
-   "published": "2026-12-14T14:00:53+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/parts-of-the-u-s-grid-are-now-dirtier-than-chinas",
-   "title": "Parts of the U.S. grid are now dirtier than China’s",
-   "url": "https://yaleclimateconnections.org/2026/12/parts-of-the-u-s-grid-are-now-dirtier-than-chinas/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "See if your region is one of the 12 that have fallen behind.",
-   "image": null,
-   "published": "2026-12-14T12:00:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/how-a-student-wind-turbine-competition-inspired-a-future-engineer",
-   "title": "How a student wind turbine competition inspired a future engineer",
-   "url": "https://yaleclimateconnections.org/2026/12/how-a-student-wind-turbine-competition-inspired-a-future-engineer/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The KidWind Challenge gives young people hands-on experience designing and testing small wind turbines.",
-   "image": null,
-   "published": "2026-12-14T11:59:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks",
-   "title": "High Costs Stall New York’s Thermal Energy Push",
-   "url": "https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "New York wants to use thermal energy networks to reduce buildings’ reliance on fossil fuels, but high project costs could stand in the way. The networks can heat and cool multiple properties through a shared system of underground water pipes and heat pumps—often using less electricity than conventional methods. New …",
-   "image": null,
-   "published": "2026-12-14T10:00:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://grist.org/energy/montana-coal-company-threatens-legal-action-over-cleanup-costs",
-   "title": "Montana coal company threatens legal action over cleanup costs",
-   "url": "https://grist.org/energy/montana-coal-company-threatens-legal-action-over-cleanup-costs/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The state wants to improve its guidelines for cleaning up retired mines. One of its largest coal companies is balking.",
-   "image": null,
-   "published": "2026-12-14T09:45:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://grist.org/science/november-heat-record-map-ugly-red",
-   "title": "November was so hot, scientists added new shades of red to the map",
-   "url": "https://grist.org/science/november-heat-record-map-ugly-red/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Forget “aqua splash.” The color of the year should be “ugly red.”",
-   "image": null,
-   "published": "2026-12-14T09:30:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/14/radical-transformation",
    "title": "A radical transformation",
    "url": "https://theecologist.org/2026/dec/14/radical-transformation",
@@ -3646,7 +3845,7 @@
   },
   {
    "id": "https://www.youtube.com/watch?v=AEaIMxTEfrg",
-   "title": "How AI's hidden costs get into in your power bill",
+   "title": "How AI growth is distorting your power bill",
    "url": "https://www.youtube.com/watch?v=AEaIMxTEfrg",
    "source": "YouTube – DW Planet A",
    "lang": "en",
@@ -3657,21 +3856,6 @@
    "summary": "A data center gold rush is seeing new projects pop up all over the US. They rake up a huge power bill – and ordinary consumers are the ones to foot it. Why? #AI #DataCenters #PlanetA Credits: Reporter: Adam Baheej Adada Supervising Editors: Malte Rohwer-Kahlmann, Michael Trobridge Video Editing & Animation: Adam …",
    "image": "https://i2.ytimg.com/vi/AEaIMxTEfrg/hqdefault.jpg",
    "published": "2026-12-11T13:00:23+00:00",
-   "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-   "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-   "source": "Carbon Brief",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
-   "image": null,
-   "published": "2026-12-11T12:36:10+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
   },
   {
@@ -3688,21 +3872,6 @@
    "image": null,
    "published": "2026-12-11T07:00:00+00:00",
    "first_seen": "2026-12-11T08:32:31.877823+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
-   "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO2 and Topography",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-11T03:05:18-08:00",
-   "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
    "id": "https://www.commondreams.org/further/a-baby-is-one-naza-the-true-face-of-evil",
@@ -4033,52 +4202,6 @@
    "summary": "BAAJA will fasttrack “pipelines, power plants, coal mines, [and] LNG terminals,” the White House bragged.",
    "image": "https://truthout.org/app/uploads/2026/12/2026_12-04-trump-baaja-1200x900.jpg",
    "published": "2026-12-04T20:01:51+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/04/giving-rivers-voice",
-   "title": "Giving rivers a voice",
-   "url": "https://theecologist.org/2026/dec/04/giving-rivers-voice",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Giving rivers a voice Channel News brendan 4th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-04T15:00:58+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/EXejy3uDdZw",
-   "title": "How bad were Europe's 2026 heatwaves, really?",
-   "url": "https://www.youtube.com/shorts/EXejy3uDdZw",
-   "source": "YouTube – Simon Clark",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video",
-    "extremwetter"
-   ],
-   "summary": "Europe was devastated by heatwaves throughout summer 2026. Shockingly though, most of the deaths were attributable to climate change. Here's what that means for the future... Check out the study: https://www.lshtm.ac.uk/newsevents/news/2026/more-50000-heat-related-deaths-estimated-european-urban-areas-during-summer",
-   "image": "https://i2.ytimg.com/vi/EXejy3uDdZw/hqdefault.jpg",
-   "published": "2026-12-04T11:00:39+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/04/new-way-thinking-about-rivers",
-   "title": "'A new way of thinking about rivers'",
-   "url": "https://theecologist.org/2026/dec/04/new-way-thinking-about-rivers",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "'A new way of thinking about rivers' Channel News brendan 4th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-04T09:45:01+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   }
  ]
