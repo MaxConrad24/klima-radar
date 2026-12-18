@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:55:00+01:00",
+  "lede": "Der Rekord-El-Niño fordert weiter Menschenleben. In den peruanischen Anden hat ein Erdrutsch nach Starkregen mindestens 13 Menschen getötet. In der Karibik zeigt ein neuer Bericht, dass das Mesoamerikanische Riff nach den Hitzewellen seit 2023 fast die Hälfte seiner Korallen verloren hat. Gleichzeitig zahlt der UN-Fonds für Schäden und Verluste erstmals Geld aus: rund 84 Millionen Dollar an fünf Länder. Das ist ein Anfang, steht aber in keinem Verhältnis zu den Schäden, die allein dieser El Niño anrichtet.\n\nPolitisch geht es vielerorts in die andere Richtung. In Sachsen-Anhalt will die neue AfD-Regierung den Kohleausstieg zurückdrehen und Wind- und Solarparks stoppen. In den USA soll die Lockerung der Methanregeln für Öl und Gas festgeschrieben werden. Hoffnung macht ein Urteil aus Indonesien: Das Oberste Gericht erklärt drei Zellstofflieferanten für Torfbrände und Rauch haftbar. Eine IIED-Analyse zeigt zudem, dass fast die Hälfte der zwischenstaatlichen Rohstoffabkommen für die Energiewende geheim ist und Umweltschutz darin kaum vorkommt.\n\nAus der Forschung kommt eine überraschend gute Zahl: Copernicus meldet für 2026 die niedrigsten globalen Feueremissionen seit Beginn der Messreihe. Das liegt vor allem an ruhigeren Brandsaisons in Afrika und kann sich mit El Niño schnell wieder ändern. Eine Hereon-Studie zeigt außerdem, dass Offshore-Windparks den Meeresboden der Nordsee großräumig umlagern.",
+  "items": [
+    {
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+      "source": "BBC News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "In den peruanischen Anden hat ein Erdrutsch mindestens 13 Menschen getötet. Eine mehrere Meter hohe Lawine aus Schlamm und Geröll begrub Wohnhäuser. Ausgelöst wurde sie durch außergewöhnlich starke Regenfälle, die El Niño verstärkt hatte.",
+      "why": "Peru und Ecuador erleben seit Wochen tödliche El-Niño-Überschwemmungen, und Fachleute erwarten, dass sich die Lage bis Februar weiter verschärft."
+    },
+    {
+      "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+      "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Laut dem neuen Mesoamerican Reef Report Card ist die Korallenbedeckung des größten Barriereriffs der westlichen Hemisphäre von rund 17 Prozent im Jahr 2023 auf 9 Prozent im Jahr 2025 gefallen. Der Gesundheitsindex des Riffs erreicht mit 2,3 von 5 einen Tiefstwert, und fast acht von zehn untersuchten Standorten sind in schlechtem oder kritischem Zustand. Als Ursachen nennt der Bericht die extremen Meereshitzewellen seit 2023 zusammen mit Verschmutzung, Küstenbebauung und Fischerei.",
+      "why": "Das Riff vor Mexiko, Belize, Guatemala und Honduras sichert Fischerei, Tourismus und Küstenschutz für Millionen Menschen. Mit dem laufenden El Niño droht die nächste Bleiche."
+    },
+    {
+      "title": "Globale Feueremissionen so niedrig wie seit 24 Jahren nicht - trotz Bränden in Europa",
+      "url": "https://www.spiegel.de/wissenschaft/globale-feueremissionen-so-niedrig-wie-seit-24-jahren-nicht-trotz-braenden-in-europa-a-2a4c2fb0-7578-4f62-b58c-4a464667223d",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Nach der Jahresbilanz des Copernicus-Atmosphärendienstes CAMS haben Vegetationsbrände bis zum 12. Dezember rund 1.320 Megatonnen Kohlenstoff freigesetzt. Das ist der niedrigste Wert seit Beginn der Datenreihe 2003. Ausschlaggebend waren vor allem schwächere Brandsaisons in Afrika, während es in Europa, Nordamerika und Indonesien heftig brannte.",
+      "why": "Der globale Tiefstwert verdeckt regionale Extreme, und mit El Niño könnte sich das Bild 2027 schnell drehen."
+    },
+    {
+      "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+      "source": "ScienceDaily / Communications Earth & Environment",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Team des Helmholtz-Zentrums Hereon hat in Modellsimulationen berechnet, dass bestehende Offshore-Windparks in der Nordsee jedes Jahr bis zu 1,5 Millionen Tonnen Schlick samt dem darin gebundenen Kohlenstoff umlagern. Etwa die Hälfte davon entfällt auf die Deutsche Bucht. Die Anlagen verändern die Schichtung des Wassers und bremsen Strömungen, sodass sich Sedimente an anderen Stellen absetzen. Die Ergebnisse beruhen auf Modellen und müssen noch durch Messungen bestätigt werden.",
+      "why": "Der geplante starke Ausbau der Offshore-Windkraft sollte ökologisch begleitet werden, etwa mit Blick auf das Wattenmeer und den Meeresboden als Kohlenstoffspeicher."
+    },
+    {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+      "source": "ScienceDaily / Nature Communications",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Forschende der Concordia University haben in der Beaufortsee das Bakterium Porticoccus arcticus untersucht. Genanalysen deuten darauf hin, dass es mithilfe von Aceton CO₂ in seinen Stoffwechsel einbaut und zugleich Licht als Energiequelle nutzt. In manchen Proben machte es bis zu neun Prozent der Bakterien aus.",
+      "why": "Der Fund erweitert das Verständnis mikrobieller Kohlenstoffkreisläufe in einem Ozean, der sich besonders schnell erwärmt."
+    },
+    {
+      "title": "Schäden in Entwicklungsländern: Klimafonds bewilligt erste Millionenhilfen",
+      "url": "https://taz.de/Schaeden-in-Entwicklungslaendern/!6239501/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der UN-Fonds für klimabedingte Schäden und Verluste zahlt erstmals Geld aus: 83,6 Millionen US-Dollar, rund 78 Millionen Euro, gehen an Armenien, Côte d'Ivoire, Jamaika, Somalia und Vanuatu. Finanziert werden sollen etwa der Wiederaufbau von Infrastruktur und die Umsiedlung von Menschen, die Klimafolgen vertrieben haben. Fachleute kritisieren die geringen Zusagen reicher Länder und dass die Auszahlungen den Katastrophen weit hinterherhinken.",
+      "why": "Jahre nach dem Beschluss bei der COP27 wird die Klimagerechtigkeit erstmals praktisch umgesetzt, allerdings nur mit einem Bruchteil der tatsächlichen Schäden."
+    },
+    {
+      "title": "AfD in Sachsen-Anhalt: Wie die neue Regierung Umwelt- und Klimaschutz angreift",
+      "url": "https://www.spiegel.de/wissenschaft/afd-in-sachsen-anhalt-wie-die-neue-regierung-umwelt-und-klimaschutz-angreift-a-6fada590-c4f0-46a8-9a62-68abc6b73b3d",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der Spiegel analysiert die umwelt- und klimapolitischen Vorhaben der neuen AfD-geführten Landesregierung in Sachsen-Anhalt. Dazu gehören, den Kohleausstieg rückgängig zu machen, Wind- und Solarparks zu stoppen und Umweltstandards zu schwächen. Der Beitrag zeigt auch, wo Bundes- und EU-Recht einer Landesregierung Grenzen setzen.",
+      "why": "Erstmals regiert die AfD ein Bundesland, das für Braunkohle und Erneuerbare zentral ist. Die Folgen könnten weit über Sachsen-Anhalt hinausreichen."
+    },
+    {
+      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "news",
+      "summary": "Indonesiens Oberstes Gericht hat drei Zellstofffirmen, die Asia Pulp & Paper beliefern, für Torfbrände in Südsumatra verschuldensunabhängig haftbar gemacht. Geklagt hatten elf Anwohnende und Greenpeace Indonesien. Die Unternehmen müssen Torfböden schützen und wiedervernässen, dürfen sie nicht weiter entwässern und müssen Umweltgruppen die Kontrolle erlauben. Über individuelle Entschädigungen ist noch nicht entschieden.",
+      "why": "Es ist das erste Urteil dieser Art zu Rauchschäden in Indonesien und könnte anderen betroffenen Gemeinden den Weg vor Gericht ebnen."
+    },
+    {
+      "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+      "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "news",
+      "summary": "Die US-Umweltbehörde EPA will die Methanregeln der Biden-Zeit für die Öl- und Gasindustrie weitgehend ersetzen. Geplant sind lockerere Vorgaben für Abfackeln und Ablassen von Gas sowie für Ventile, Pumpen und Leitungen. Wenig produktive, aber stark emittierende Bohrlöcher sollen ausgenommen werden, und das satellitengestützte Programm gegen Super-Emitter soll abgeschafft werden. Die endgültige Regel soll im kommenden Jahr folgen.",
+      "why": "Methan ist kurzfristig ein sehr starkes Treibhausgas, und laxe Regeln im größten Förderland wiegen global schwer."
+    },
+    {
+      "title": "Nearly half of the world’s critical minerals agreements are secret",
+      "url": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Das International Institute for Environment and Development hat 114 zwischenstaatliche Rohstoffabkommen seit 2021 ausgewertet, etwa zu Kupfer, Kobalt und Seltenen Erden. Nur etwa die Hälfte davon ist öffentlich, und die USA allein haben 39 abgeschlossen. Verträge mit ärmeren Ländern begünstigen oft die reiche Seite. So verbieten EU-Abkommen mit Chile und Mexiko Exportzölle, die eine Weiterverarbeitung vor Ort fördern würden, und der US-Deal mit der DR Kongo erwähnt Umweltschutz nicht einmal.",
+      "why": "Die Analyse zeigt, wie sich in der Rohstoffpolitik der Energiewende alte extraktivistische Machtverhältnisse fortsetzen."
+    },
+    {
+      "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
+      "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Umwelt-Newsletter des Guardian argumentiert, dass Lieferketten für Lebensmittel durch Extremwetter, Cyberangriffe und geopolitische Schocks zunehmend vom Zusammenbruch bedroht sind. Am Beispiel der britischen Vorsorgekampagne „Be Ready“ kritisiert er, dass Regierungen auf solche Krisen kaum vorbereitet sind.",
+      "why": "Der Beitrag verbindet Klimafolgen, Versorgungssicherheit und Staatsversagen, gerade jetzt, da El Niño und Kriege weltweit die Ernährungslage verschärfen. (Meinungsbeitrag)"
+    },
+    {
+      "title": "How trains accidentally created climate change",
+      "url": "https://www.youtube.com/watch?v=yMF3P1lc__M",
+      "source": "YouTube – Simon Clark",
+      "lang": "en",
+      "category": "video",
+      "summary": "Der Klimaphysiker Simon Clark erzählt, welche Rolle die Eisenbahn für die Industrialisierung und damit für den Aufstieg der Kohle spielte. Das Video verbindet Technik- und Wirtschaftsgeschichte mit der Frage, wie das fossile Zeitalter in Gang kam.",
+      "why": "Die historische Perspektive zeigt, wie tief fossile Energie in die Infrastruktur moderner Ökonomien eingeschrieben ist. (Meinungsbeitrag)"
+    }
+  ]
+}
