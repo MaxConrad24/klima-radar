@@ -1,7 +1,127 @@
 {
- "updated": "2026-12-18T16:45:42.006643+00:00",
- "count": 278,
+ "updated": "2026-12-18T21:08:43.063306+00:00",
+ "count": 281,
  "items": [
+  {
+   "id": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan",
+   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into …",
+   "image": null,
+   "published": "2026-12-18T20:11:38+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
+   "published": "2026-12-18T19:30:42+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs",
+   "title": "Congress’ long-awaited farm bill is filled with climate trade-offs",
+   "url": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The legislation invests in climate-resilient agriculture while preserving subsidies for farming practices that contribute to global warming.",
+   "image": null,
+   "published": "2026-12-18T19:04:40+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf …",
+   "image": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
+   "published": "2026-12-18T19:00:15+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises",
+   "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+   "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and the hospital’s abandoned rooms go unused. …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
+   "published": "2026-12-18T18:11:18+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations",
+   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+   "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations Fund for responding to Loss and Damage approved its first package of grants toward that end, voting …",
+   "image": null,
+   "published": "2026-12-18T18:11:07+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/i5qH2FnQBTs",
+   "title": "America's Massive Truck Problem",
+   "url": "https://www.youtube.com/shorts/i5qH2FnQBTs",
+   "source": "YouTube – Climate Town",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "New video up all about the brave patriots who buy pickups to drive to and from their sales jobs. Honk that horn, baby",
+   "image": "https://i2.ytimg.com/vi/i5qH2FnQBTs/hqdefault.jpg",
+   "published": "2026-12-18T17:59:14+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+   "title": "At least 21 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+   "published": "2026-12-18T17:01:26+00:00",
+   "first_seen": "2026-12-17T21:12:45.891913+00:00"
+  },
   {
    "id": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary",
    "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
@@ -322,6 +442,81 @@
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
   },
   {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R",
+   "title": "Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+   "image": null,
+   "published": "2026-12-18T08:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R",
+   "title": "Ultrafast single-photon emission through mid-infrared gating",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+   "image": null,
+   "published": "2026-12-18T08:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aek0601?af=R",
+   "title": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek0601?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+   "image": null,
+   "published": "2026-12-18T08:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
+   "title": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+   "image": null,
+   "published": "2026-12-18T08:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aem9401?af=R",
+   "title": "Tree rings show global CO2-driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem9401?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+   "image": null,
+   "published": "2026-12-18T08:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
    "id": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
    "title": "Food insecurity is a serious and existential threat – but our governments are failing us",
    "url": "https://www.theguardian.com/environment/2026/dec/17/food-insecurity-is-a-serious-and-existential-threat-but-our-governments-are-failing-us",
@@ -534,6 +729,21 @@
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s41467-026-80621-6",
+   "title": "Climate change reshapes landfill methane dynamics",
+   "url": "https://www.nature.com/articles/s41467-026-80621-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-18T00:00:00+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
    "id": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
    "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
    "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
@@ -606,21 +816,6 @@
    "summary": "The 2027 “America the Beautiful” pass will show a photograph of a fire lookout tower rising above a forested mountaintop.",
    "image": null,
    "published": "2026-12-17T21:06:51+00:00",
-   "first_seen": "2026-12-17T21:12:45.891913+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
-   "published": "2026-12-17T20:51:07+00:00",
    "first_seen": "2026-12-17T21:12:45.891913+00:00"
   },
   {
@@ -3361,21 +3556,6 @@
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
   {
-   "id": "https://www.spiegel.de/ausland/brasilien-indigenenanfuehrer-raoni-metuktire-mit-94-jahren-gestorben-a-2bd338be-828a-48ff-bcda-2f1c04747cb2",
-   "title": "Brasilien: Indigenenanführer Raoni Metuktire mit 94 Jahren gestorben",
-   "url": "https://www.spiegel.de/ausland/brasilien-indigenenanfuehrer-raoni-metuktire-mit-94-jahren-gestorben-a-2bd338be-828a-48ff-bcda-2f1c04747cb2#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Er tourte mit Sting, traf Päpste und legte sich mit Jair Bolsonaro an: Raoni Metuktire setzte sich jahrzehntelang für den Schutz des Regenwalds und die Rechte indigener Völker ein. Nun ist er im Alter von 94 Jahren gestorben.",
-   "image": "https://cdn.prod.www.spiegel.de/images/77440959-d374-498c-9789-a9c1bdb5dcdf_w520_r2.08_fpx58.67_fpy50.jpg",
-   "published": "2026-12-14T22:07:00+01:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/ynwO06nWgkg",
    "title": "Buy a Climate Town T-Shirt!",
    "url": "https://www.youtube.com/shorts/ynwO06nWgkg",
@@ -3434,127 +3614,6 @@
    "summary": "Against the rusting hulk of a former Seattle gas works plant, Washington state representative Shaun Scott cited the toll of worsening heatwaves and wildfires as justification for proposing a so-called state “climate superfund” bill come January. Despite legal and political headwinds, the measure would make Washington …",
    "image": null,
    "published": "2026-12-14T21:38:21+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated",
-   "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-   "url": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests. A shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been possible without the buildup of heat-trapping greenhouse gases …",
-   "image": null,
-   "published": "2026-12-14T20:09:53+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu",
-   "title": "DNA swabs reveal vultures’ mysterious eating habits, and whales are on the menu",
-   "url": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Vultures are hardcore, feasting on carcasses and destroying disease with their acid-filled stomachs. These birds do a tremendous service removing the dead, but researchers who study vultures in dense tropical forests have been unsure what exactly vultures are eating. It’s hard to sneak up on a vulture in the forest. …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14192111/Picture1-768x512.jpg",
-   "published": "2026-12-14T19:34:51+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
-   "title": "New environment minister appointed to tackle climate change challenge",
-   "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cdc/live/014b68d0-f7d5-11f1-b390-bfacab8ed0b3.jpg",
-   "published": "2026-12-14T19:30:30+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-   "title": "‘I know what it means to wake up without water’: the growing crisis of scarcity",
-   "url": "https://www.theguardian.com/environment/2026/dec/14/un-water-conference-scarcity-access",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "State officials, philanthropic leaders and civil society groups met to try to address issue of water access in developing world “I’m standing here as a minister of water, without water in my own village,” said South Africa’s Pemmy Majodina. “I know what it means to wake up without water, to wake up at 4am, walk 4km to …",
-   "image": "https://i.guim.co.uk/img/media/d28f6f11c1e59071b6f4ca34f656909e49b3f620/238_0_2973_2378/master/2973.jpg?width=140&quality=85&auto=format&fit=max&s=b0cd9d2e6250c7e1942d9b9662dcc6d9",
-   "published": "2026-12-14T19:20:29+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon",
-   "title": "Chief Raoni Metuktire spent his life defending the Amazon",
-   "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Raoni Metuktire, one of the world’s most recognizable Indigenous leaders, has died. Raoni spent a lifetime defending the Kayapó’s territories and became a global symbol of efforts to save the Amazon. Raoni was born in the 1930s in Kayapó territory in what is now Mato Grosso. The Kayapó, who also call themselves …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14190540/raoni_ricardo-stuckert-768x512.jpg",
-   "published": "2026-12-14T19:12:14+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary",
-   "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
-   "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Indonesia’s proposal to create a second habitat for the critically endangered Javan rhinoceros deserves serious consideration. It should also invite serious scrutiny. At COP31 in Antalya, presidential special envoy Hashim Djojohadikusumo raised the prospect of moving some Javan rhinos (Rhinoceros sondaicus) from Ujung …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/03/03054609/JavanRhino_Face-768x512.jpg",
-   "published": "2026-12-14T18:45:06+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef",
-   "title": "Rio’s ‘pink Amazon’: Fishermen and a biologist team up to document a hidden reef",
-   "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Biologist Ricardo Gomes knows the waters off Rio de Janeiro like few others, having documented marine life along the city’s coast for 33 years. In April, he went diving to photograph a group of shortnose guitarfish near the Cagarras Islands, an archipelago easily visible from Ipanema Beach and located just a few …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11173159/banner_rio_pink_reefs-768x512.jpg",
-   "published": "2026-12-14T18:24:04+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center",
-   "title": "Elon Musk’s SpaceXSI Discloses “Ongoing” Air Pollution Violations at Its Gas-fired Colossus 2 Data Center",
-   "url": "https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Elon Musk’s AI company SpaceX Super Intelligence (SpaceXSI), formerly xAI, reported an “ongoing” overshoot of air pollution limits between October 31 and November 5 at its sprawling gas-fired Colossus 2 data center complex, which spans the border of Tennessee and Mississippi near Memphis, according to emails obtained …",
-   "image": null,
-   "published": "2026-12-14T17:41:31+00:00",
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
   },
   {
@@ -4187,21 +4246,6 @@
    "summary": "Cities are installing floating wetlands to bring nature into urban spaces. But can they make up for the natural wetlands we've lost? #DWEnvironment #Wetlands #Water #NatureRestoration #NatureBasedSolutions #Biodiversity #PlanetA",
    "image": "https://i3.ytimg.com/vi/b-1aRHntcsw/hqdefault.jpg",
    "published": "2026-12-05T14:00:02+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://truthout.org/articles/trump-vows-to-build-keystone-xl-touting-baaja-as-victory-for-big-oil-projects",
-   "title": "Trump Vows to Build Keystone XL, Touting BAAJA as Victory for Big Oil Projects",
-   "url": "https://truthout.org/articles/trump-vows-to-build-keystone-xl-touting-baaja-as-victory-for-big-oil-projects/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "BAAJA will fasttrack “pipelines, power plants, coal mines, [and] LNG terminals,” the White House bragged.",
-   "image": "https://truthout.org/app/uploads/2026/12/2026_12-04-trump-baaja-1200x900.jpg",
-   "published": "2026-12-04T20:01:51+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   }
  ]
