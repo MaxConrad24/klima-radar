@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:12:45.891913+00:00",
+ "updated": "2026-12-18T09:27:38.147425+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -36,7 +36,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Common Dreams",
@@ -71,7 +71,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 24,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Grist",
@@ -141,7 +141,7 @@
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
    "items": 8,
-   "kept": 7
+   "kept": 2
   },
   {
    "name": "Nature – Climate change",
@@ -154,7 +154,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 39,
+   "items": 40,
    "kept": 15
   },
   {
@@ -197,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -218,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Truthout",
