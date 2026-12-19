@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:40:00+01:00",
+  "lede": "Der Rekord-El-Niño zeigt sich jetzt auch im Kohlenstoffkreislauf. Laut Nature steigt die CO₂-Konzentration in der Atmosphäre so schnell wie nie seit Beginn der modernen Messungen, weil Hitze und Dürre in den Tropen Wälder und Böden als Kohlenstoffsenken schwächen. Der britische Wetterdienst erwartet für 2027 einen Rekordanstieg auf über 432 ppm. Am Boden sind die Folgen sichtbar: In Dar es Salaam, der größten Stadt Tansanias, sind bei Überschwemmungen mindestens acht Menschen gestorben, und es soll weiter regnen. Eine neue interaktive Karte zeigt, welche Regionen bis zum Sommer 2027 mit Dürre oder Starkregen rechnen müssen.\n\nPolitisch setzen die USA den Rückbau fort. Die NOAA hat erstmals einen kommerziellen Plan für Tiefseebergbau im Pazifik zertifiziert, obwohl das Gebiet in internationalen Gewässern liegt. Die EPA lockert die Abgasgrenzen für Lkw. Gleichzeitig sind für Rechenzentren 130 neue Gaskraftwerke geplant, die zusammen so viel ausstoßen könnten wie Kanada. Auch Großbritannien hat seine Zusage für den Waldschutz im Globalen Süden verfehlt, obwohl die Regierung das Gegenteil behauptet hatte. In Kolumbien zeigt sich, wie Windparks scheitern können, wenn Fischergemeinden übergangen werden.\n\nEs gibt auch ermutigende Nachrichten. Baumringe aus aller Welt zeigen, dass die Photosynthese von Blättern im 20. Jahrhundert mit steigendem CO₂ deutlich zugenommen hat. Die DR Kongo will ihre Emissionen bis 2035 vor allem durch weniger Entwaldung um 21 Prozent senken. Und in Sachsen-Anhalt entstehen durch die Energiewende besonders viele Arbeitsplätze, ausgerechnet dort, wo die neue AfD-Regierung Wind- und Solarparks stoppen will.",
+  "items": [
+    {
+      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "source": "Nature",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Nature berichtet über Satellitendaten von NASA/JPL (OCO-2) und dem japanischen GOSAT. Sie zeigen, dass der CO₂-Gehalt der Atmosphäre seit Mai 2026 fast doppelt so schnell wächst wie im Schnitt des vergangenen Jahrzehnts, mit Rekordraten im September und Oktober. Der Grund ist der El Niño: Hitze und Trockenheit in den Tropen bremsen die Photosynthese, und Feuer, etwa auf Torfböden in Indonesien, setzen zusätzlich Kohlenstoff frei. Der britische Met Office erwartet deshalb 2027 einen Anstieg um rund 3,5 ppm auf etwa 432 ppm am Mauna Loa.",
+      "why": "Das schwächere Aufnahmevermögen der Landökosysteme ist eine Rückkopplung, die sich mit weiterer Erwärmung verstärken könnte."
+    },
+    {
+      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+      "source": "The Guardian / Science Advances",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Eine weltweite Auswertung von Baumringen, erschienen in Science Advances, kommt zu dem Ergebnis, dass die Photosynthese der Blätter zwischen 1901 und 2014 um etwa ein Viertel gestiegen ist. Gleichzeitig öffneten die Bäume ihre Spaltöffnungen weniger weit und verloren dadurch weniger Wasser. Die Forschenden führen beides auf den steigenden CO₂-Gehalt der Luft zurück.",
+      "why": "Der Befund stützt die Rolle der Wälder als Kohlenstoffsenke. Die aktuellen El-Niño-Daten zeigen aber, dass Hitze und Dürre diesen Effekt schnell zunichtemachen können."
+    },
+    {
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+      "source": "BBC News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Nach tagelangem Starkregen sind in Dar es Salaam mindestens acht Menschen ums Leben gekommen. Flüsse wie der Msimbazi traten über die Ufer, Wohnviertel stehen unter Wasser, und Bus- und Straßenverbindungen, darunter die Fernstraße nach Morogoro, wurden unterbrochen. Die Wetterbehörden rechnen in den kommenden Tagen mit weiterem Regen.",
+      "why": "Ostafrika erlebt im El-Niño-Jahr ungewöhnlich starke Kurzregenzeiten. Am stärksten trifft es die Bewohner informeller Siedlungen in den Flusstälern."
+    },
+    {
+      "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Der neue „El Niño Explorer“ zeigt in monatlichen Szenarien bis Juni 2027, wie der laufende El Niño, einer der stärksten seit Beginn der Aufzeichnungen, Niederschläge und Temperaturen auf vier Kontinenten verändern könnte. So lässt sich erkennen, wo Dürre und wo Überschwemmungen drohen.",
+      "why": "Das Werkzeug kann Behörden, Landwirtschaft und Hilfsorganisationen helfen, sich rechtzeitig auf die Folgen vorzubereiten."
+    },
+    {
+      "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+      "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "news",
+      "summary": "Die US-Behörde NOAA hat den Explorations- und Förderplan der The Metals Company für rund 65.000 Quadratkilometer in der Clarion-Clipperton-Zone zwischen Hawaii und Mexiko zertifiziert. Nun folgt eine Umweltprüfung, bevor über eine Abbaulizenz entschieden wird. Kritik kommt von pazifischen und hawaiianischen Gruppen sowie der Deep Sea Conservation Coalition. Sie betont, dass die USA das UN-Seerechtsübereinkommen nicht ratifiziert haben und keine Rechte an internationalem Meeresboden vergeben können.",
+      "why": "Der Alleingang der USA untergräbt das internationale Moratorium, das 46 Staaten unterstützen, und könnte einzigartige Tiefseeökosysteme zerstören."
+    },
+    {
+      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+      "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "source": "New York Times",
+      "lang": "en",
+      "category": "news",
+      "summary": "Die US-Umweltbehörde EPA hat eine neue Regel beschlossen, die die Grenzwerte für Schadstoffe aus Lkw-Abgasen lockert. Es geht um giftige Gase wie Stickoxide, die Asthma und andere Erkrankungen auslösen können.",
+      "why": "Nach den Methanregeln ist das der nächste Rückschritt der Trump-Regierung beim Umweltschutz im Verkehr, und er trifft vor allem Anwohnende großer Transportrouten."
+    },
+    {
+      "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+      "url": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Das Environmental Integrity Project zählt inzwischen 130 geplante Gaskraftwerke für Rechenzentren in den USA, 76 Prozent mehr als im April, mit zusammen rund 191 Gigawatt Leistung. Bei Volllast kämen sie auf Emissionen in der Größenordnung Kanadas. BloombergNEF schätzt eher die Hälfte. Weil effiziente Turbinen knapp sind, kommen oft umgebaute Flugzeug- und Schiffsmotoren zum Einsatz, die mehr Luftschadstoffe ausstoßen. Rund vier von zehn Projekten liegen in Texas.",
+      "why": "Die Recherche zeigt, wie der KI-Boom der Tech-Konzerne eine neue fossile Infrastruktur für Jahrzehnte festschreibt."
+    },
+    {
+      "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+      "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+      "source": "Carbon Brief",
+      "lang": "en",
+      "category": "news",
+      "summary": "Großbritannien hatte zugesagt, von 2021 bis 2026 mindestens 1,5 Milliarden Pfund für den Waldschutz in Entwicklungsländern auszugeben. Nach Daten, die Carbon Brief über eine Informationsfreiheitsanfrage erhalten hat, waren es nur rund 1,33 Milliarden, also etwa 170 Millionen weniger. Minister hatten im Mai noch erklärt, das Ziel sei übertroffen worden. Der größte Einzelposten war ein Kompensationsprojekt der Weltbank.",
+      "why": "Der Fall zeigt, wie wenig verlässlich die Klimafinanzierungszusagen reicher Länder sind, gerade jetzt, da Entwaldung und El-Niño-Brände zunehmen."
+    },
+    {
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "source": "Carbon Brief",
+      "lang": "en",
+      "category": "news",
+      "summary": "Die DR Kongo hat bei den Vereinten Nationen ein neues Klimaziel eingereicht: 21 Prozent weniger Treibhausgase bis 2035 gegenüber 2016, also rund 700 Millionen Tonnen CO₂. Fast alles davon soll durch weniger Waldverlust im Kongobecken erreicht werden. Fachleute sagen Carbon Brief, dass dafür die Treiber der Entwaldung wie kleinbäuerliche Rodung, Holzkohle und Bergbau weit stärker angegangen werden müssen.",
+      "why": "Das Kongobecken ist der zweitgrößte Regenwald der Erde. Ob das Ziel erreichbar ist, hängt stark von internationaler Finanzierung ab."
+    },
+    {
+      "title": "Neue Klimaklage aus Peru gegen RWE, Energiewende-Jobs, EU‑Parlament kippt Verbrenner‑Aus",
+      "url": "https://klimareporter.de/europaeische-union/neue-klimaklage-aus-peru-gegen-rwe-energiewende-jobs-eu-parlament-kippt-verbrenner-aus",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der Wochenrückblick von Klimareporter fasst drei Themen zusammen: die neue Klage von vier Menschen aus Huaraz gegen RWE, die Abschwächung des Verbrenner-Aus durch das Europaparlament und neue Zahlen zu Arbeitsplätzen in der Energiewende. Demnach schaffen die erneuerbaren Energien immer mehr Jobs, besonders viele in Sachsen-Anhalt.",
+      "why": "Die Zahlen zu Arbeitsplätzen widersprechen den Plänen der neuen AfD-Landesregierung, Wind- und Solarparks zu stoppen."
+    },
+    {
+      "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Kolumbien plant Offshore-Windparks an der Karibikküste, etwa das 425-Megawatt-Projekt Vientos de Barranquilla, das noch keine Genehmigungen hat. In Orten wie Galerazamba erfuhren die Menschen davon nur aus den Nachrichten. Fischer ohne anerkannte ethnische Zugehörigkeit haben kaum Mitspracherechte. In La Guajira haben überstürzte Konsultationen mit den Wayuu alte Konflikte neu entfacht, und bisher ist dort kein einziges Kilowatt ans Netz gegangen.",
+      "why": "Das Beispiel zeigt, dass eine Energiewende, die lokale Gemeinschaften übergeht, alte extraktivistische Muster wiederholt und politisch scheitern kann."
+    },
+    {
+      "title": "Have Emissions (Finally) Peaked?",
+      "url": "https://www.youtube.com/watch?v=pDNy_duOWT4",
+      "source": "YouTube – Climate Adam",
+      "lang": "en",
+      "category": "video",
+      "summary": "Der Klimawissenschaftler Adam Levy geht der Frage nach, ob die globalen CO₂-Emissionen 2026 ihren Höhepunkt erreicht haben könnten. Er ordnet die jüngsten Emissionsdaten ein und erklärt, warum ein Höchststand allein nicht reicht und die Emissionen schnell gegen null sinken müssen.",
+      "why": "Das Video ist eine gut verständliche Einordnung der Emissionsbilanz zum Jahresende, gerade weil die CO₂-Konzentration wegen El Niño gleichzeitig Rekorde bricht."
+    }
+  ]
+}
