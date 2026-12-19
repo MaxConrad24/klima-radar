@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:04:29.973783+00:00",
+ "updated": "2026-12-19T15:53:20.495736+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,19 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 8
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -78,8 +70,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 29,
-   "kept": 7
+   "items": 37,
+   "kept": 8
   },
   {
    "name": "Grist",
@@ -145,6 +137,13 @@
    "kept": 8
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 4
+  },
+  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -155,7 +154,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 40,
+   "items": 41,
    "kept": 15
   },
   {
@@ -198,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 7
+   "kept": 4
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -219,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Truthout",
@@ -233,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "YouTube – Andrewism",
@@ -296,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -310,14 +309,14 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 8
+   "kept": 9
   }
  ]
 }

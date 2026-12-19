@@ -1,7 +1,158 @@
 {
- "updated": "2026-12-19T09:04:29.973783+00:00",
- "count": 275,
+ "updated": "2026-12-19T15:53:20.495736+00:00",
+ "count": 271,
  "items": [
+  {
+   "id": "https://klimareporter.de/deutschland/quaschning-erklaert-chrupalla-hat-extremsommer-verpasst",
+   "title": "Quaschning erklärt: Chrupalla hat Extremsommer verpasst",
+   "url": "https://klimareporter.de/deutschland/quaschning-erklaert-chrupalla-hat-extremsommer-verpasst",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "41,8 Grad Rekordhitze, 16.000 Hitzetote, 40 Milliarden Euro Schäden. Für AfD-Chef Chrupalla war das ein \"ganz normaler Sommer\". Wie kann man eine Politik befürworten, der Wirtschaft und Menschen offenbar völlig egal sind?",
+   "image": null,
+   "published": "2026-12-19T16:34:00+01:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://taz.de/So-sehr-verstaerkt-der-Klimawandel-die-Duerre-im-Wald/!6236250",
+   "title": "Studie zu Waldumbau: Wie stark der Klimawandel die Dürre im Wald verstärkt",
+   "url": "https://taz.de/So-sehr-verstaerkt-der-Klimawandel-die-Duerre-im-Wald/!6236250/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Eine Studie zeigt, wie stark sich der Abstand zwischen extremen Dürreereignissen durch die Klimaveränderung verringert. Und was helfen würde. mehr...",
+   "image": "https://taz.de/picture/8930347/948/42126741.jpeg",
+   "published": "2026-12-19T14:24:00+01:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "title": "America’s Loss Is the World’s Climate Gain",
+   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the …",
+   "image": null,
+   "published": "2026-12-19T14:20:59+00:00",
+   "first_seen": "2026-12-18T09:27:38.147425+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/x-NUHThItGM",
+   "title": "Cars vs. Bikes: True costs",
+   "url": "https://www.youtube.com/shorts/x-NUHThItGM",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "When it comes to transport, the cost of car driving is much higher than cycling. That's thanks to infrastructure, construction and maintenance costs. #mobility #cycling #transport #carculture #DWenvironment",
+   "image": "https://i1.ytimg.com/vi/x-NUHThItGM/hqdefault.jpg",
+   "published": "2026-12-19T14:00:34+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://grist.org/science/environmentalists-are-warming-up-to-geoengineering",
+   "title": "Environmentalists are warming up to geoengineering",
+   "url": "https://grist.org/science/environmentalists-are-warming-up-to-geoengineering/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "But questions remain.",
+   "image": null,
+   "published": "2026-12-19T14:00:00+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+   "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+   "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
+   "published": "2026-12-19T13:00:05+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/usBO6IbNl2g",
+   "title": "How trains accidentally created climate change...",
+   "url": "https://www.youtube.com/shorts/usBO6IbNl2g",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "I like trains.",
+   "image": "https://i2.ytimg.com/vi/usBO6IbNl2g/hqdefault.jpg",
+   "published": "2026-12-19T12:30:35+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
+   "title": "The U.S. Banned Trichloroethylene, a Toxic Chemical. It’s Still on the Market.",
+   "url": "https://www.nytimes.com/2026/12/19/climate/trichloroethylene-chemical-ban-products.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "At least 55 companies sold products this year containing trichloroethylene, which is known to cause cancer, to consumers.",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-toxic-products-01-vhmg/00cli-toxic-products-01-vhmg-mediumSquareAt3X.jpg",
+   "published": "2026-12-19T10:01:03+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding",
+   "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
+   "url": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Earlier this year, the Alabama attorney general’s office spent $44,231 to hire an expert witness to examine the books of the state’s largest gas utility and …",
+   "image": null,
+   "published": "2026-12-19T10:00:00+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium",
+   "title": "When the Amazon is your aquarium",
+   "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/19095133/Mongabay_Thumbnail_FishCatch_Featured-768x512.jpg",
+   "published": "2026-12-19T09:56:31+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
   {
    "id": "https://klimareporter.de/strom/nukleare-luftschloesser",
    "title": "Nukleare Luftschlösser",
@@ -64,6 +215,66 @@
    "first_seen": "2026-12-19T09:04:29.973783+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s43247-026-04265-6",
+   "title": "The effects of global climate change on forest carbon sequestration potential in vegetation",
+   "url": "https://www.nature.com/articles/s43247-026-04265-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-19T00:00:00+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04323-z",
+   "title": "Reduced global increase of water storage need to buffer runoff variability than originally projected under climate change",
+   "url": "https://www.nature.com/articles/s43247-026-04323-z",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-19T00:00:00+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04338-6",
+   "title": "Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
+   "url": "https://www.nature.com/articles/s43247-026-04338-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-19T00:00:00+00:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
+   "title": "Soil Amendments Provide a Potential Solution to Reduce Wetland Methane Emissions",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-18T22:41:41-08:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
    "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
@@ -92,6 +303,21 @@
    "image": null,
    "published": "2026-12-18T22:11:38+00:00",
    "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
+   "title": "Topside Ionosphere Response to the Extreme Ultraviolet Late Phase of the Solar Flare",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-18T21:48:48-08:00",
+   "first_seen": "2026-12-19T15:53:20.495736+00:00"
   },
   {
    "id": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests",
@@ -848,21 +1074,6 @@
    "summary": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission …",
    "image": null,
    "published": "2026-12-17T23:36:04+00:00",
-   "first_seen": "2026-12-18T09:27:38.147425+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "title": "America’s Loss Is the World’s Climate Gain",
-   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the …",
-   "image": null,
-   "published": "2026-12-17T22:57:03+00:00",
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
   },
   {
@@ -2594,14 +2805,14 @@
    "id": "https://www.nature.com/articles/s41558-026-02818-3",
    "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
    "url": "https://www.nature.com/articles/s41558-026-02818-3",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft",
     "extremwetter"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02818-3 Marine heatwaves (MHWs) are typically considered in terms of duration and intensity, yet their spatial structure influences the impacts of these events. This work shows improved representation of mesoscale dynamics in …",
    "image": null,
    "published": "2026-12-16T00:00:00+00:00",
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
@@ -3103,21 +3314,6 @@
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
   },
   {
-   "id": "https://www.tagesschau.de/video/video-1701610.html",
-   "title": "Uni Gießen: Wie verletzte Wildtiere wieder fit gemacht werden | tagesthemen mittendrin",
-   "url": "https://www.tagesschau.de/video/video-1701610.html",
-   "source": "tagesschau – Wissen",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Der Klimawandel setzt Wildtieren in Deutschland zu, Menschen dringen immer mehr in ihre Lebensräume ein. Auch deshalb kommt es häufiger vor, dass sie sich verletzen und Hilfe brauchen – und die bekommen sie an der Justus-Liebig-Universität in Gießen.",
-   "image": null,
-   "published": "2026-12-15T16:12:49+01:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/-gD4lcCM9H8",
    "title": "Tree loss for this",
    "url": "https://www.youtube.com/shorts/-gD4lcCM9H8",
@@ -3146,234 +3342,6 @@
    "image": "https://i.guim.co.uk/img/media/b25df0ea5a5ee053549ecada13ef64fd06ff1c35/0_307_2101_1681/master/2101.jpg?width=140&quality=85&auto=format&fit=max&s=bc2fa3172d88b49bf5eb677ce1df34c2",
    "published": "2026-12-15T16:00:01+00:00",
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation",
-   "title": "Jane Goodall’s legacy lives on in new grants through her foundation",
-   "url": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Jane Goodall, one of the most famous and lauded conservationists of all time, died on Oct. 1, 2025, but her life’s work continues on. The Jane Goodall Legacy Foundation (JGLF), based in Geneva, has recently awarded grants to 10 projects around the world, totaling more than $1.5 million. “We build and steward the only …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/13121306/Dr_Jane_Goodall_chimpanzee_Freud_Tanzania_Gombe_National_Park_by_Michael_Neugebauer-768x512.jpg",
-   "published": "2026-12-15T15:43:06+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity",
-   "title": "New dog-faced bat species adds to Atlantic Forest’s remarkable biodiversity",
-   "url": "https://news.mongabay.com/2026/12/new-dog-faced-bat-species-adds-to-atlantic-forests-remarkable-biodiversity/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A new bat species in South America is a member of a genus colorfully known as the dog-faced bats, for their dog-shaped heads and snouts. Dubbed the southern rufous dog-faced bat or Molossops olrogi, the new species is found primarily in the Atlantic Forest of Brazil and northern Argentina. The new species of …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14110336/IMG_9361_edit-768x512.jpg",
-   "published": "2026-12-15T15:02:57+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
-   "title": "Guardian telethon helps push charity appeal donations beyond £250,000",
-   "url": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Readers call team of journalists with donations to help poorer communities devastated by floods, drought and fires Donate to the charity appeal here More than £250,000 has been raised so far by generous readers for this year’s annual Guardian charity appeal , which is in support of poorer communities devastated by …",
-   "image": "https://i.guim.co.uk/img/media/b0c0f49a2dd4d3c0d5641709f5063ed0e7dcccbb/298_0_4873_3898/master/4873.jpg?width=140&quality=85&auto=format&fit=max&s=0bf59e11c498d2b9d0848ee1c496902f",
-   "published": "2026-12-15T15:01:38+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
-   "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
-   "published": "2026-12-15T14:10:23+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions",
-   "title": "We Can Pull Off Climate Solutions",
-   "url": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions of lives it impacts. It’s understandable that some would get tired of trying […]",
-   "image": null,
-   "published": "2026-12-15T13:30:00+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c",
-   "title": "EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
-   "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Das Aus für Diesel und Benziner soll gelockert werden: Das Europaparlament hat sich für eine Aufweichung europäischer Klimaregeln für Neuwagen ausgesprochen. Nun muss der Kompromiss noch mit den Mitgliedstaaten verhandelt werden.",
-   "image": "https://cdn.prod.www.spiegel.de/images/87074a32-4f67-4660-b701-fb7052cc4d1f_w520_r2.08_fpx60_fpy50.jpg",
-   "published": "2026-12-15T13:24:00+01:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/dermatologist-warns-of-climate-changes-effects-on-skin-health",
-   "title": "Dermatologist warns of climate change’s effects on skin health",
-   "url": "https://yaleclimateconnections.org/2026/12/dermatologist-warns-of-climate-changes-effects-on-skin-health/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "A global survey highlights growing concerns about skin conditions linked to extreme weather and infectious diseases.",
-   "image": null,
-   "published": "2026-12-15T11:59:00+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wissenschaft/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377",
-   "title": "Super-El-Niño erklärt: Wie sich das Klimaphänomen weltweit bemerkbar macht",
-   "url": "https://www.spiegel.de/wissenschaft/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Eine SPIEGEL-Grafik zeigt, was ein Super-El-Niño 2026 überall auf dem Globus anrichtet: Im Frühjahr braute sich im Pazifik Unheil zusammen, nun nähert sich der Höhepunkt.",
-   "image": "https://cdn.prod.www.spiegel.de/images/4908288e-b309-47e0-a212-37a7bf355602_w520_r2.08_fpx51_fpy49.png",
-   "published": "2026-12-15T11:57:00+01:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
-   "title": "Brände in Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
-   "url": "https://www.spiegel.de/wissenschaft/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Es brennt im Amazonasregenwald. Infolge des aktuellen Super-El-Niños bleibt der Regen aus. Ein deutscher Erdsystemforscher hat simuliert: Wie weit ist es noch, bis das ganze Ökosystem kippt?",
-   "image": "https://cdn.prod.www.spiegel.de/images/f3c023c5-9154-4588-a526-79be8a28ebab_w520_r2.08_fpx59_fpy88.jpg",
-   "published": "2026-12-15T11:57:00+01:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wissenschaft/natur/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
-   "title": "Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
-   "url": "https://www.spiegel.de/wissenschaft/natur/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Es brennt im Amazonasregenwald. Infolge des aktuellen Super-El-Niños bleibt der Regen aus. Ein deutscher Erdsystemforscher hat simuliert: Wie weit ist es noch, bis das ganze Ökosystem kippt?",
-   "image": "https://cdn.prod.www.spiegel.de/images/f3c023c5-9154-4588-a526-79be8a28ebab_w520_r2.08_fpx59_fpy88.jpg",
-   "published": "2026-12-15T11:57:00+01:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/der-erde-geht-der-boden-aus",
-   "title": "Der Erde geht der Boden aus",
-   "url": "https://klimareporter.de/erdsystem/der-erde-geht-der-boden-aus",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Pro Jahr werden weltweit fruchtbare Landflächen von der Größe Ägyptens geschädigt. Ein neuer UN-Report warnt vor dramatischen Folgen für Ernährungssicherheit, Wasserversorgung und Weltwirtschaft.",
-   "image": null,
-   "published": "2026-12-15T11:07:58+01:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
-   "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
-   "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-trump-pollution2-pgvj/14daily-trump-pollution2-pgvj-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-15T11:00:10+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
-   "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "We pay dearly for short-termism and cuts on climate, employment, defence and health. Prevention isn’t just better than cure – it’s vastly cheaper Chancellor John Healey did something bold in his budget – he created a new category of public spending for prevention , to try to overcome governments’ perennial bias …",
-   "image": "https://i.guim.co.uk/img/media/2335682b973a968434c062932f3e827f8e6a8370/513_0_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=6bf5842ced6faa27bab40053f29e1d78",
-   "published": "2026-12-15T10:00:18+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops",
-   "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-   "url": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security. In the latest Global Land Outlook report, published …",
-   "image": null,
-   "published": "2026-12-15T10:00:00+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
-  },
-  {
-   "id": "https://grist.org/science/trump-science-cuts-great-lakes",
-   "title": "How Trump’s science cuts rippled across the Great Lakes",
-   "url": "https://grist.org/science/trump-science-cuts-great-lakes/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Administration policies reduced staff, slowed monitoring, and delayed research around the region, according to a new report.",
-   "image": null,
-   "published": "2026-12-15T09:45:00+00:00",
-   "first_seen": "2026-12-15T13:18:34.375052+00:00"
   },
   {
    "id": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
@@ -3784,21 +3752,6 @@
    "first_seen": "2026-12-12T17:59:47.119621+00:00"
   },
   {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
-   "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-12T02:08:18-08:00",
-   "first_seen": "2026-12-13T17:29:29.783751+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=SkEo0LP8wMs",
    "title": "Why Does Modern Life Feel So Empty?",
    "url": "https://www.youtube.com/watch?v=SkEo0LP8wMs",
@@ -4142,21 +4095,6 @@
    "summary": "We throw away millions of tons of electronics per year. But Swedish startup @hands2ocean is giving e-waste a second life, starting with an unlikely source. #ElectronicsRecycling #CircularEconomy #Sweden #OceanPollution #DWEnvironment #PlanetA",
    "image": "https://i1.ytimg.com/vi/hTlegGN4z0Q/hqdefault.jpg",
    "published": "2026-12-06T14:00:16+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/b-1aRHntcsw",
-   "title": "Cities turn to floating wetlands",
-   "url": "https://www.youtube.com/shorts/b-1aRHntcsw",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Cities are installing floating wetlands to bring nature into urban spaces. But can they make up for the natural wetlands we've lost? #DWEnvironment #Wetlands #Water #NatureRestoration #NatureBasedSolutions #Biodiversity #PlanetA",
-   "image": "https://i3.ytimg.com/vi/b-1aRHntcsw/hqdefault.jpg",
-   "published": "2026-12-05T14:00:02+00:00",
    "first_seen": "2026-12-06T17:24:29.394984+00:00"
   }
  ]
