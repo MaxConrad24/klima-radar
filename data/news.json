@@ -1,21 +1,37 @@
 {
- "updated": "2026-12-18T21:08:43.063306+00:00",
- "count": 281,
+ "updated": "2026-12-19T09:04:29.973783+00:00",
+ "count": 275,
  "items": [
   {
-   "id": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan",
-   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-   "source": "Inside Climate News",
-   "lang": "en",
+   "id": "https://klimareporter.de/strom/nukleare-luftschloesser",
+   "title": "Nukleare Luftschlösser",
+   "url": "https://klimareporter.de/strom/nukleare-luftschloesser",
+   "source": "Klimareporter°",
+   "lang": "de",
    "category": "news",
    "tags": [
     "news"
    ],
-   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into …",
+   "summary": "Frankreich will bis zu 20 neue AKW bauen – tatsächlich? Der Energieweg im Nachbarland bleibt teuer und riskant.",
    "image": null,
-   "published": "2026-12-18T20:11:38+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+   "published": "2026-12-19T08:03:45+01:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The …",
+   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+   "published": "2026-12-19T06:49:56+00:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
@@ -29,7 +45,98 @@
    ],
    "summary": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
-   "published": "2026-12-18T19:30:42+00:00",
+   "published": "2026-12-19T02:17:18+00:00",
+   "first_seen": "2026-12-18T21:08:43.063306+00:00"
+  },
+  {
+   "id": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk",
+   "title": "Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays",
+   "url": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/",
+   "source": "Severe Weather Europe",
+   "lang": "en",
+   "category": "extremwetter",
+   "tags": [
+    "extremwetter"
+   ],
+   "summary": "The primary driver behind this sharp holiday week pattern flip is an intense high-latitude dipole pattern. An exceptionally strong warm anomaly is building across northern ... Read more The post Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays by author …",
+   "image": null,
+   "published": "2026-12-19T01:03:47+00:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+   "published": "2026-12-18T22:19:43+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase",
+   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
+   "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public. Starting in the new year, APS will be able to raise its rates for …",
+   "image": null,
+   "published": "2026-12-18T22:11:38+00:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests",
+   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
+   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181128/AP26352422258686-768x512.jpg",
+   "published": "2026-12-18T21:16:42+00:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods",
+   "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
+   "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly 159,000 cases and at least 203 deaths …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18211242/AP26350757797910-1-768x512.jpg",
+   "published": "2026-12-18T21:14:22+00:00",
+   "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan",
+   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
+   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into …",
+   "image": null,
+   "published": "2026-12-18T20:11:38+00:00",
    "first_seen": "2026-12-18T21:08:43.063306+00:00"
   },
   {
@@ -150,21 +257,6 @@
    "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is expected to subside. The El Niño Explorer, …",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
    "published": "2026-12-18T15:37:13+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-   "published": "2026-12-18T15:35:20+00:00",
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
@@ -3284,21 +3376,6 @@
    "first_seen": "2026-12-15T13:18:34.375052+00:00"
   },
   {
-   "id": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests",
-   "title": "The women tracking jaguars in Mexico’s last rainforests",
-   "url": "https://news.mongabay.com/short-article/2026/12/the-women-tracking-jaguars-in-mexicos-last-rainforests/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In Mexico’s biodiverse La Chinantla region, Indigenous Chinantec women are monitoring wildlife in the forests where they’ve lived for generations. Using camera traps and their knowledge of the landscape, they’ve documented at least 24 mammal species, including jaguars, pumas and ocelots. The work is helping them learn …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15074349/Mongabay_Thumbnail_WomenJaguar_Featured-338x512.jpg",
-   "published": "2026-12-15T07:44:14+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
    "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
    "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
@@ -3342,96 +3419,6 @@
    "image": null,
    "published": "2026-12-15T06:09:51-08:00",
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-   "title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
-   "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to act The government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said. Seventy-five cross-party MPs have written to the prime minister calling on him to hold …",
-   "image": "https://i.guim.co.uk/img/media/76f9cf951e3029405318d7a197578ebef3ef54bb/477_0_3341_2673/master/3341.jpg?width=140&quality=85&auto=format&fit=max&s=8f524e98bcba9c658c6127d80ecd8ae5",
-   "published": "2026-12-15T06:00:14+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.sueddeutsche.de/wissen/waelder-klimawandel-setzlinge-baeume-li.3596436",
-   "title": "Studie zum Klimawandel: Europas Wälder brauchen Milliarden neuer Setzlinge",
-   "url": "https://www.sueddeutsche.de/wissen/waelder-klimawandel-setzlinge-baeume-li.3596436",
-   "source": "Süddeutsche – Wissen",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Temperaturen steigen – und viele Baumarten vertragen diesen Wandel nicht. Um Wälder in Europa zu erhalten, ist ein Umbau nötig. Eine Studie entwirft ein Szenario.",
-   "image": null,
-   "published": "2026-12-15T04:24:33+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims",
-   "title": "Nepal task force wants new fund to pay for monkey-damage claims",
-   "url": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "KATHMANDU — In May 2026, Laligurans Municipality in eastern Nepal declared a public holiday so residents could drive monkeys from their fields. In Kuruletenupa village in the same region, nearly 300 families have abandoned their settlements because they couldn’t live with the animals. In Baglung and Salyan in western …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15031830/AP20098392574222-768x512.jpg",
-   "published": "2026-12-15T03:43:48+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs",
-   "title": "Thai companies help funnel Myanmar’s conflict tin to China despite mounting environmental costs",
-   "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "KANCHANABURI & RANONG, Thailand/TANINTHARYI, Myanmar — On a rained-out Monday morning in October, reporters drove through the nearly abandoned Phu Nam Ron border checkpoint in Kanchanaburi province, Thailand, 2 kilometers, or just over a mile, east of the border with southern Myanmar’s Tanintharyi region. People are …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14103356/IMG_8783-resized-768x512.jpg",
-   "published": "2026-12-15T03:00:01+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
-   "title": "Trump Administration Halts Disaster Aid to Minnesota",
-   "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The decision follows months of accusations by the president and his top officials that the Democratic-led state has tolerated rampant abuse of federal programs.",
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14cli-minnesota-01-tfbc/14cli-minnesota-01-tfbc-mediumSquareAt3X.jpg",
-   "published": "2026-12-15T02:55:10+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition",
-   "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
-   "url": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Botanist Mark Darrach watched as two tourists headed off-trail on Mount Howard, a peak in the Wallowa Mountains of northeast Oregon, this past June. The pair stepped through a portion of Greenman’s biscuitroot—what environmentalists call an irreplaceable little plant whose lineage goes back about 6.5 million years. …",
-   "image": null,
-   "published": "2026-12-15T02:06:11+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
   {
    "id": "https://www.nature.com/articles/s43247-026-04296-z",
@@ -3511,51 +3498,6 @@
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict",
-   "title": "Protecting wildlife in DRC amid conflict",
-   "url": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Aline is a 22-year-old ranger at Kahuzi-Biega National Park in Democratic Republic of Congo. While walking through the dense forest where she used to work for three years before rebels attacked, she notices that none of the things she knows should be in her way are here. No gorillas, no monkeys. She is an Indigenous …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14123530/AP21010549846880-1-768x512-2.jpg",
-   "published": "2026-12-14T23:35:01+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-   "title": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-   "url": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found the Earth could not sustain present rates of economic and population growth past 2100. It …",
-   "image": "https://i.guim.co.uk/img/media/8a5473f5c1bf0b010523a0b1cc6a9ed32a120304/947_0_5192_4154/master/5192.jpg?width=140&quality=85&auto=format&fit=max&s=e2a5b68c78df9df7315fd70b0326bc19",
-   "published": "2026-12-14T23:30:04+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos",
-   "title": "El costo tóxico de quemar residuos plásticos",
-   "url": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Read this article in English. Prisioneros del Plástico: Segunda parte de una serie sobre los daños a la salud y al medio ambiente que provoca la quema de plástico al aire libre en países con escasos recursos, como Guatemala. Este historia contó con el apoyo del Centro Pulitzer. Hace unos diez años, Lisa Thompson …",
-   "image": null,
-   "published": "2026-12-14T22:23:02+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/ynwO06nWgkg",
    "title": "Buy a Climate Town T-Shirt!",
    "url": "https://www.youtube.com/shorts/ynwO06nWgkg",
@@ -3568,21 +3510,6 @@
    "summary": "Need a last-minute gift? Get your loved-one a sustainably-made Climate Town T-Shirt! Order by 12/17/26 to get it by Christmas! Live your dreams! Merch link here: https://merch.climatetownproductions.com/",
    "image": "https://i2.ytimg.com/vi/ynwO06nWgkg/hqdefault.jpg",
    "published": "2026-12-14T21:47:54+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys",
-   "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
-   "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Dec. 14 is World Monkey Day. It was first started in 2000 by two friends as a joke and is now celebrated yearly to raise awareness about our non-human primate cousins. More than 40% of the world’s primate species, including apes, monkeys, lemurs and others, are classified as endangered or worse. Conservationists and …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11172447/bugio-ruivo4-768x512.jpg",
-   "published": "2026-12-14T21:46:48+00:00",
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
   },
   {
@@ -3599,22 +3526,6 @@
    "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2307376323-1200x900.jpg",
    "published": "2026-12-14T21:44:14+00:00",
    "first_seen": "2026-12-15T08:38:16.533658+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/14/washington-state-climate-superfund-bills-lawsuits-suncor",
-   "title": "Washington State Latest to Seek ‘Polluter Pays’ Bill for Climate Harms",
-   "url": "https://www.desmog.com/2026/12/14/washington-state-climate-superfund-bills-lawsuits-suncor/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Against the rusting hulk of a former Seattle gas works plant, Washington state representative Shaun Scott cited the toll of worsening heatwaves and wildfires as justification for proposing a so-called state “climate superfund” bill come January. Despite legal and political headwinds, the measure would make Washington …",
-   "image": null,
-   "published": "2026-12-14T21:38:21+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
   },
   {
    "id": "https://www.youtube.com/watch?v=SjCDHgrSOcY",
