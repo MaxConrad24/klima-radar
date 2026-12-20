@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-19T20:15:32.315270+00:00",
- "count": 262,
+ "updated": "2026-12-20T09:15:10.612160+00:00",
+ "count": 246,
  "items": [
+  {
+   "id": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
+   "title": "Energiepaket ohne Impulse, Sachsen-Anhalt ohne Windinvestoren und Mieterstrom ohne sichere Vergütung",
+   "url": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Kalenderwoche 51: Die Regierung sollte an einer sozial gerechten Wärmewende arbeiten, damit alle aus der fossilen Kostenfalle aussteigen können, sagt Carolin Dähling von der Energiegenossenschaft Green Planet Energy, Mitglied im Herausgeberrat von Klimareporter°. Eine AfD-Landesregierung könne die Energiewende nicht …",
+   "image": null,
+   "published": "2026-12-20T09:00:00+01:00",
+   "first_seen": "2026-12-20T09:15:10.612160+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04281-6",
+   "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
+   "url": "https://www.nature.com/articles/s43247-026-04281-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-20T00:00:00+00:00",
+   "first_seen": "2026-12-20T09:15:10.612160+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr …",
+   "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
+   "published": "2026-12-19T23:43:01+00:00",
+   "first_seen": "2026-12-19T20:15:32.315270+00:00"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o",
    "title": "Wales' longest drought in 20 years comes to an end",
@@ -16,21 +62,6 @@
    "summary": "Parts of the country were under drought status for a total of 148 days.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
    "published": "2026-12-19T19:17:14+00:00",
-   "first_seen": "2026-12-19T20:15:32.315270+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-   "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of …",
-   "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
-   "published": "2026-12-19T19:00:45+00:00",
    "first_seen": "2026-12-19T20:15:32.315270+00:00"
   },
   {
@@ -2559,21 +2590,6 @@
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
   },
   {
-   "id": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities",
-   "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities",
-   "url": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "As salmon grow scarcer, Indigenous communities are turning to other fish that can contain far more mercury, especially as the permafrost thaws.",
-   "image": null,
-   "published": "2026-12-16T09:15:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
    "title": "Climate shifts on the Chinese Loess Plateau modulate Yellow River sediment load",
    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
@@ -2634,52 +2650,6 @@
    "first_seen": "2026-12-16T20:16:28.171200+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
-   "title": "Jobmotor Energiewende – vor allem in Sachsen-Anhalt",
-   "url": "https://klimareporter.de/strom/jobmotor-energiewende-vor-allem-in-sachsen-anhalt",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Zahl der Arbeitsplätze im Bereich Ökoenergien ist seit 2021 bundesweit um fast 30 Prozent gestiegen. Nirgendwo ist die Bedeutung der Branche für den Arbeitsmarkt so groß wie in Sachsen-Anhalt, wo die AfD-Regierung die Energiewende stoppen will.",
-   "image": null,
-   "published": "2026-12-16T07:14:42+01:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://taz.de/Klimakrise-und-El-Nino/!6238725",
-   "title": "Klimakrise und El Niño: El Niño sorgt für Starkregen, Dürre, Krankheit – und Schnee?",
-   "url": "https://taz.de/Klimakrise-und-El-Nino/!6238725/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Das Wetterphänomen El Niño erreicht bald seinen Höhepunkt, sagen Forscher:innen. Richtig vorbei ist es demnach erst im Frühling. mehr...",
-   "image": "https://taz.de/picture/8927235/948/42754708.jpeg",
-   "published": "2026-12-16T07:06:00+01:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions",
-   "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
-   "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "AMEYA, Ethiopia — In 2022, Elifnesh Alemu and her husband were drinking coffee at home in Seri, a small village near Chebra town in southwestern Ethiopia, when shouts outside broke the quiet of the night. Elephants had entered the village. Fearing for their crops, the couple rushed to their nearby farm, close to …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14162657/BERI-6-1-768x512.jpg",
-   "published": "2026-12-16T07:00:52+00:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
    "title": "Oil recruitment pipelines shut off",
    "url": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
@@ -2693,54 +2663,6 @@
    "image": null,
    "published": "2026-12-16T07:00:00+00:00",
    "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-   "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems …",
-   "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=16b3dc8a9de51c46c77e2e5216fef710",
-   "published": "2026-12-16T05:00:30+00:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "title": "Warning about men’s fertility found in zebrafish study, say scientists",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in …",
-   "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
-   "published": "2026-12-16T05:00:29+00:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding",
-   "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
-   "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "HONG KONG — In September 2025, Super Typhoon Ragasa, one of the strongest storms that ever hit the city, brought the Asian financial hub to a halt for more than 42 hours, toppled more than 1,200 trees, and caused landslides and flooding in urban and rural areas. Luckily, Mai Po Nature Reserve, in Hong Kong’s […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-scaled-e1797332681555-768x512.jpg",
-   "published": "2026-12-16T03:50:49+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120645?af=R",
@@ -2773,92 +2695,16 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency",
-   "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
-   "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "NADI, Fiji — Amplified by long-term ocean warming, the impacts of the strongest El Niño since modern records began in 1950 are being felt across the Pacific Islands, where drought is drying up rivers, wildfires are burning through upland forests, and wildlife and agriculture are under threat. Pacific Island …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15094609/IMG_20170723_125335731-768x512.jpg",
-   "published": "2026-12-16T01:46:14+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation",
-   "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
-   "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "When villagers found her, she had long been dead. Her flesh had rotted away, leaving only scattered bones and a mutilated skull. Her horn — the reason for her slaughter — had been hacked off, likely ground into powder and sold as a bogus remedy for everything from cancer to hangovers. Mainland Southeast Asia’s last […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15162826/33_Gibbon-768x512.jpg",
-   "published": "2026-12-16T01:30:50+00:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
-   "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
-   "url": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Eskimo curlew, still considered critically endangered by an international body, was once among the most abundant birds in the Americas.",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-extinct-jmfg/15xp-extinct-jmfg-mediumSquareAt3X.jpg",
-   "published": "2026-12-16T01:19:58+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation",
-   "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
-   "url": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "EAST ACEH, Indonesia — A farmer from the Jambo Reuhat community in East Aceh district, North Sumatra, died on Dec. 5 after an encounter with Indonesian police, which local people have described as a recurrence of a decades-long conflict with a palm oil company. Police officers who attended the scene have since been …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15113321/35517816063_a88b046529_o-768x512-1.jpg",
-   "published": "2026-12-16T01:00:57+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon",
-   "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
-   "url": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire Mexico-United States border, its construction led to the imprisonment of …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15232850/01-bioceanic-corridor-Portada-Trenes-2-768x512.jpg",
-   "published": "2026-12-16T00:10:19+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
-  },
-  {
    "id": "https://www.nature.com/articles/s41558-026-02793-9",
    "title": "Artificial intelligence drives divergent emission futures",
    "url": "https://www.nature.com/articles/s41558-026-02793-9",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02793-9 Artificial intelligence could reshape emissions in many ways yet estimates of this are absent in most climate futures. Using expert elicitation and an integrated assessment model, researchers estimate the range of such impacts by …",
    "image": null,
    "published": "2026-12-16T00:00:00+00:00",
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
@@ -3073,96 +2919,6 @@
    "image": null,
    "published": "2026-12-16T00:00:00+00:00",
    "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone",
-   "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
-   "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "By 2050, there could be more plastic waste in the sea than fish. This is according to a 2016 report released by the World Economic Forum and the Ellen MacArthur Foundation. At that time, the ocean’s plastic waste was estimated to be around 19-23 million metric tons. Today, by comparison, scientists reckon that the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14124534/DSC_0501-768x512.jpg",
-   "published": "2026-12-15T23:44:33+00:00",
-   "first_seen": "2026-12-16T05:01:24.622507+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
-   "title": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
-   "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Zum ersten Mal in der Geschichte der G20-Gipfeltreffen spielt der Klimawandel keine Rolle in der abschließenden Erklärung. Auch der russische Angriffskrieg gegen die Ukraine bleibt unerwähnt.",
-   "image": "https://cdn.prod.www.spiegel.de/images/d2f592da-16c5-44ac-a258-0ef212cb0cb0_w520_r2.08_fpx46_fpy73.jpg",
-   "published": "2026-12-15T22:10:00+01:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/ausland/g20-gipfel-keine-erwaehnung-von-klimawandel-und-ukraine-krieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc",
-   "title": "G20-Gipfel: Keine Erwähnung von Klimawandel und Ukraine-Krieg in Abschlusserklärung",
-   "url": "https://www.spiegel.de/ausland/g20-gipfel-keine-erwaehnung-von-klimawandel-und-ukraine-krieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Zum ersten Mal in der Geschichte der G20-Gipfeltreffen spielt der Klimawandel keine Rolle in der abschließenden Erklärung. Auch der russische Angriffskrieg gegen die Ukraine bleibt unerwähnt.",
-   "image": "https://cdn.prod.www.spiegel.de/images/d2f592da-16c5-44ac-a258-0ef212cb0cb0_w520_r2.08_fpx46_fpy73.jpg",
-   "published": "2026-12-15T22:10:00+01:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-   "title": "When Disaster Aid Suddenly Stops",
-   "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/15cli-newsletter-Gelles-01/15cli-newsletter-Gelles-01-mediumSquareAt3X.jpg",
-   "published": "2026-12-15T21:45:47+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets",
-   "title": "How illegal cattle from Colombia’s national parks reach international markets",
-   "url": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Armed groups are laundering cattle raised illegally in the Colombian Amazon, including inside the Chiribiquete, Nukak and La Macarena protected areas, into legal supply chains, reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters and corrupt officials are complicit in …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2017/06/24163334/colombia_5666-768x512-2.jpg",
-   "published": "2026-12-15T21:23:58+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans",
-   "title": "Marmosets take turns when communicating, just like humans",
-   "url": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Phee. Twitter. Trill. Chatter spills from the split of a forked algaroba tree in eastern Brazil in the mild dawn light as marmosets stir from their huddle. As the day begins, the monkeys call back and forth in patterns that might sound eerily familiar. Marmosets (Callithrix jacchus) and humans last shared a common …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15201344/marmosets_Junker_photo4-768x512.jpg",
-   "published": "2026-12-15T20:18:43+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
   },
   {
    "id": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
