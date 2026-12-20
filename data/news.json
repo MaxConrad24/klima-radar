@@ -1,7 +1,143 @@
 {
- "updated": "2026-12-20T09:15:10.612160+00:00",
- "count": 246,
+ "updated": "2026-12-20T16:06:58.589573+00:00",
+ "count": 241,
  "items": [
+  {
+   "id": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974",
+   "title": "Nach dem Scheitern von Antalya: Die nächste Weltklimakonferenz kommt nach Afrika",
+   "url": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In Addis Abeba wollen Ak­ti­vis­t*in­nen aus afrikanischen Staaten stärker auftreten. Sie setzen auch auf Verhandlungen außerhalb der Klimakonferenz. mehr...",
+   "image": "https://taz.de/picture/8937766/948/42818301.jpeg",
+   "published": "2026-12-20T15:55:00+01:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/ioPA4UKqyJU",
+   "title": "Germany's first \"electricity highway\"",
+   "url": "https://www.youtube.com/shorts/ioPA4UKqyJU",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Germany produces a lot of wind power in the north, but much of it is needed in the south. High-voltage \"electricity highways\" are supposed to solve the issue but they're not without controversy. #DWEnvironment #Electricity #Renewables #EnergyTransition",
+   "image": "https://i2.ytimg.com/vi/ioPA4UKqyJU/hqdefault.jpg",
+   "published": "2026-12-20T14:00:28+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county",
+   "title": "Could wind and solar reinvigorate this rural Indiana county?",
+   "url": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way.",
+   "image": null,
+   "published": "2026-12-20T14:00:00+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604",
+   "title": "Natürliche CO₂-Speicherung: Gegen Klimawandel ist ein Moos gewachsen",
+   "url": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Zur Klimaschutzstrategie Schleswig-Holsteins gehört die Wiedervernässung von Mooren. Es ist eine günstige Methode zur CO₂-Bindung und schützt die Natur. mehr...",
+   "image": "https://taz.de/picture/8918126/948/Bagger-bauen-einen-Torf-Wall.jpeg",
+   "published": "2026-12-20T13:07:00+01:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
+   "title": "Under Trump, Efforts to Dispose of Military Explosives Have Stalled",
+   "url": "https://www.nytimes.com/2026/12/20/climate/military-explosives-open-detonation-trump.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-detonation-sites-index/2026-detonation-sites-index-mediumSquareAt3X-v5.png",
+   "published": "2026-12-20T10:01:05+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+   "published": "2026-12-20T10:00:38+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+   "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+   "published": "2026-12-20T10:00:16+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act",
+   "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+   "url": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "It was just after midnight and 5-year-old Havok was dying. The young beluga whale showed signs of distress for several hours in his tank at a Connecticut aquarium: rolling more than 40 times, flipping upside down and floating motionless on his back, according to federal records. By 4 a.m. his breath came in heavy, wet …",
+   "image": null,
+   "published": "2026-12-20T10:00:00+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline",
+   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+   "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipment malfunctions or system failures from fiscal year 2023 to 2025, according to a report released this month by the nonprofit Environment Texas. It was the first decrease …",
+   "image": null,
+   "published": "2026-12-20T09:55:00+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
   {
    "id": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
    "title": "Energiepaket ohne Impulse, Sachsen-Anhalt ohne Windinvestoren und Mieterstrom ohne sichere Vergütung",
@@ -260,6 +396,68 @@
    "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
    "published": "2026-12-19T06:49:56+00:00",
    "first_seen": "2026-12-19T09:04:29.973783+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
+   "title": "A 35‐year Satellite‐Constrained Estimate of Stratospheric Water Vapor Radiative Forcing From Methane Oxidation",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-19T04:57:52-08:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125568?af=R",
+   "title": "Contrasting Shifts in Tropical Cyclone Seasonality Across Global Basins",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125568?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-19T04:22:58-08:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125359?af=R",
+   "title": "Stronger Southern Ocean Cooling and Weaker North Atlantic Wind Stress Required for a Shallow Glacial AMOC in Coupled Climate Models",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125359?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-19T04:15:58-08:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125951?af=R",
+   "title": "A New Favorable Wind–Temperature Configuration for Dust Emission and Targeted Meteorological Observation: Insights From the 2026 Spring Festival Transboundary Dust Storm Event Forecasting",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125951?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-19T04:13:31-08:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
@@ -2348,66 +2546,6 @@
    "first_seen": "2026-12-16T20:16:28.171200+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
-   "title": "Man Who Saved a Rare Seabird From Extinction Has Died",
-   "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "David Wingate spent decades restoring a barren island as part of his efforts to rescue the Bermuda petrel, a seabird known as the cahow. He was 91.",
-   "image": null,
-   "published": "2026-12-16T15:29:51+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/strom/energiewende-ampel-faerbt-sich-rot-ein",
-   "title": "Energiewende-Ampel färbt sich rot ein",
-   "url": "https://klimareporter.de/strom/energiewende-ampel-faerbt-sich-rot-ein",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die politische Bremse, die die Union bei der Energiewende anzieht, schlägt sich mehr und mehr in den Bilanzen nieder. Außer bei der Photovoltaik werden derzeit alle Ziele beim Ausbau der Erneuerbaren, beim fossilen Ausstieg und beim Klimaschutz verfehlt, zeigt der neue Monitoring-Bericht.",
-   "image": null,
-   "published": "2026-12-16T15:11:29+01:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/16/a-toxic-avenger-in-twilight",
-   "title": "A Toxic Avenger in Twilight",
-   "url": "https://www.desmog.com/2026/12/16/a-toxic-avenger-in-twilight/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "This is the third installment of “Unrepentant,” a Public Health Watch investigation that examines Formosa Plastics’ record in Texas and the dangers associated with vinyl chloride, an ingredient in PVC plastic. LAFAYETTE, Louisiana — On the day William Baggett Jr. met the woman who would upend his life, he was an …",
-   "image": null,
-   "published": "2026-12-16T14:33:51+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving",
-   "title": "Insects don’t have to be useful to be worth saving",
-   "url": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. In 2002, Belgian artist Jan Fabre found a use for some 1.4 million beetle wing cases. He used them to decorate the ceiling and chandelier of the Hall of Mirrors in Belgium’s Royal Palace. …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16123935/dillema-orchid-bee-768x512.jpeg",
-   "published": "2026-12-16T14:32:20+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
    "id": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
    "title": "COP: Keine faulen Kompromisse mit den Petrostaaten",
    "url": "https://www.blaetter.de/ausgabe/2027/januar/cop-keine-faulen-kompromisse-mit-den-petrostaaten",
@@ -2420,173 +2558,6 @@
    "summary": "COP: Keine faulen Kompromisse mit den Petrostaaten Blätter Redaktion 16. Dezember 2026 - 14:21 Bild: Lynda Tabuya, fidschianische Umweltministerin, auf der COP31 in Antalya. Die Inselstaaten sind existentiell durch den Klimawandel bedroht. (Bild vom 18.11.2026, IMAGO / ZUMA Press Wire) Die Klimakonferenz sei …",
    "image": null,
    "published": "2026-12-16T13:21:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms",
-   "title": "Global warming can increase the intensity of snowstorms",
-   "url": "https://yaleclimateconnections.org/2026/12/global-warming-can-increase-the-intensity-of-snowstorms/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "A warmer atmosphere can hold more moisture, which can lead to more snow.",
-   "image": null,
-   "published": "2026-12-16T11:59:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/16/uk-moves-to-close-antibiotics-loophole-on-farms-under-new-eu-deal",
-   "title": "UK Moves to Close Antibiotics Loophole on Farms Under New EU Deal",
-   "url": "https://www.desmog.com/2026/12/16/uk-moves-to-close-antibiotics-loophole-on-farms-under-new-eu-deal/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Campaigners have welcomed a new UK-EU food agreement that could cut the amount of antibiotics used on farmed animals, but have called on the UK government to go further to make sure the rule changes lead to lasting progress against dangerous superbugs. As part of the UK’s push for closer ties with the European Union, …",
-   "image": null,
-   "published": "2026-12-16T11:50:02+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/16/frances-grdf-backs-gas-boiler-marketing-push-despite-official-warning",
-   "title": "France’s GRDF Backs Gas Boiler Marketing Push Despite Official Warning",
-   "url": "https://www.desmog.com/2026/12/16/frances-grdf-backs-gas-boiler-marketing-push-despite-official-warning/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "France’s biggest gas distribution company is backing a promotional campaign to persuade households to buy new gas boilers this winter despite being warned to stop marketing the fossil fuel. Gas Network Distribution France, or GRDF, entered into a new public service contract in July stipulating that it must not promote …",
-   "image": null,
-   "published": "2026-12-16T11:38:36+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection",
-   "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
-   "url": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "One in 10 Caribbean manta rays identified in a 12-year study had telltale marks of injuries from fishing gear and vessel strikes, researchers have found. The researchers had originally planned to estimate the population of Atlantic manta rays (Mobula yarae) in the northwestern Caribbean off Mexico. To do so, they …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16102636/AD6I0988-manta-gigante-768x512.jpeg",
-   "published": "2026-12-16T10:31:53+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://taz.de/G20-Gipfel/!6238943",
-   "title": "G20-Gipfel: Trump will Fossile wieder groß machen",
-   "url": "https://taz.de/G20-Gipfel/!6238943/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Beim G20-Gipfel trommelt der US-Präsident für Öl, Gas und Kohle. Von der Klimakrise ist im Abschlussdokument keine Rede. mehr...",
-   "image": "https://taz.de/picture/8929290/948/0782.jpeg",
-   "published": "2026-12-16T10:18:00+01:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
-   "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-   "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No. 3 spot in the Senate leadership when the 120th Congress begins in January, on Wednesday …",
-   "image": null,
-   "published": "2026-12-16T10:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk",
-   "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
-   "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Shelby County, Alabama. Read part one and part two of the series. Matt Scalici spent much of his teenage years wandering the hills and watersheds around the Little and Big […]",
-   "image": null,
-   "published": "2026-12-16T09:55:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues",
-   "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-   "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from the large, rusted open-ocean fishing boats they were discussing, they were surrounded instead by calm, turquoise waters, palm trees and an on-site spa. As delegates …",
-   "image": null,
-   "published": "2026-12-16T09:50:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/10-feet-below-grade",
-   "title": "After 60 years of flooding, New York City is finally trying to fix ‘The Hole’",
-   "url": "https://grist.org/extreme-weather/10-feet-below-grade/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The city wants to help one tiny enclave, built atop marsh and meadowland, adapt to climate change. But the plan comes at a cost.",
-   "image": null,
-   "published": "2026-12-16T09:45:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis",
-   "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
-   "url": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Bangladesh plans to install three more floating storage and regasification units (FSRUs), also known as liquefied natural gas terminals, on its coast, located at Payra, Mongla and Akram Point, by 2029. Two existing units at Maheshkhali, on the country’s eastern coast, currently operate with a combined capacity of 31 …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22080813/sundarbans_india_bangladesh_20240419_044943_52_2479_3B_Visual_clip-1-e1797412298615-768x512.jpeg",
-   "published": "2026-12-16T09:33:27+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free",
-   "title": "How to teach a macaw to fly free",
-   "url": "https://news.mongabay.com/short-article/2026/12/how-to-teach-a-macaw-to-fly-free/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Traditional parrot reintroductions often fail because captive birds lack survival skills. In Brazil, researchers are testing a new approach: free-flight training at an early age to build navigation and foraging skills and predator awareness. The first cohort showed 100% survival after two years. Now, researchers are …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16092454/Mongabay_Thumbnail_Free_Featured-338x512.jpg",
-   "published": "2026-12-16T09:25:26+00:00",
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
   },
   {
@@ -3284,37 +3255,6 @@
    "first_seen": "2026-12-13T17:29:29.783751+00:00"
   },
   {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point.",
-   "image": null,
-   "published": "2026-12-13T08:10:55-05:00",
-   "first_seen": "2026-12-13T17:29:29.783751+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-   "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
-   "image": null,
-   "published": "2026-12-13T06:59:39-05:00",
-   "first_seen": "2026-12-13T17:29:29.783751+00:00"
-  },
-  {
    "id": "https://truthout.org/articles/as-canada-and-us-fast-track-major-development-indigenous-youth-push-back",
    "title": "As Canada and US Fast-Track Major Development, Indigenous Youth Push Back",
    "url": "https://truthout.org/articles/as-canada-and-us-fast-track-major-development-indigenous-youth-push-back/",
@@ -3704,21 +3644,6 @@
    "image": "https://i2.ytimg.com/vi/1-SiY5tl5rs/hqdefault.jpg",
    "published": "2026-12-06T18:00:01+00:00",
    "first_seen": "2026-12-06T23:25:00.092783+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/hTlegGN4z0Q",
-   "title": "Rescuing electronics from the sea",
-   "url": "https://www.youtube.com/shorts/hTlegGN4z0Q",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "We throw away millions of tons of electronics per year. But Swedish startup @hands2ocean is giving e-waste a second life, starting with an unlikely source. #ElectronicsRecycling #CircularEconomy #Sweden #OceanPollution #DWEnvironment #PlanetA",
-   "image": "https://i1.ytimg.com/vi/hTlegGN4z0Q/hqdefault.jpg",
-   "published": "2026-12-06T14:00:16+00:00",
-   "first_seen": "2026-12-06T17:24:29.394984+00:00"
   }
  ]
 }
