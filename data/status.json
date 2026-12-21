@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:25:08.020758+00:00",
+ "updated": "2026-12-21T20:14:01.178716+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -22,7 +22,7 @@
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -78,7 +78,7 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Inside Climate News",
@@ -113,7 +113,7 @@
    "url": "https://mondediplo.com/backend",
    "ok": true,
    "items": 10,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Mongabay",
@@ -141,7 +141,7 @@
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
    "items": 8,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Nature – Climate change",
@@ -183,7 +183,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 5
+   "kept": 9
   },
   {
    "name": "Severe Weather Europe",
@@ -197,7 +197,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -218,7 +218,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 5
+   "kept": 8
   },
   {
    "name": "Truthout",
@@ -232,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "YouTube – Andrewism",
@@ -309,14 +309,14 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 9
+   "kept": 6
   }
  ]
 }
