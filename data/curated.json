@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:40:00+01:00",
-  "lede": "Der Rekord-El-Niño zeigt sich jetzt auch im Kohlenstoffkreislauf. Laut Nature steigt die CO₂-Konzentration in der Atmosphäre so schnell wie nie seit Beginn der modernen Messungen, weil Hitze und Dürre in den Tropen Wälder und Böden als Kohlenstoffsenken schwächen. Der britische Wetterdienst erwartet für 2027 einen Rekordanstieg auf über 432 ppm. Am Boden sind die Folgen sichtbar: In Dar es Salaam, der größten Stadt Tansanias, sind bei Überschwemmungen mindestens acht Menschen gestorben, und es soll weiter regnen. Eine neue interaktive Karte zeigt, welche Regionen bis zum Sommer 2027 mit Dürre oder Starkregen rechnen müssen.\n\nPolitisch setzen die USA den Rückbau fort. Die NOAA hat erstmals einen kommerziellen Plan für Tiefseebergbau im Pazifik zertifiziert, obwohl das Gebiet in internationalen Gewässern liegt. Die EPA lockert die Abgasgrenzen für Lkw. Gleichzeitig sind für Rechenzentren 130 neue Gaskraftwerke geplant, die zusammen so viel ausstoßen könnten wie Kanada. Auch Großbritannien hat seine Zusage für den Waldschutz im Globalen Süden verfehlt, obwohl die Regierung das Gegenteil behauptet hatte. In Kolumbien zeigt sich, wie Windparks scheitern können, wenn Fischergemeinden übergangen werden.\n\nEs gibt auch ermutigende Nachrichten. Baumringe aus aller Welt zeigen, dass die Photosynthese von Blättern im 20. Jahrhundert mit steigendem CO₂ deutlich zugenommen hat. Die DR Kongo will ihre Emissionen bis 2035 vor allem durch weniger Entwaldung um 21 Prozent senken. Und in Sachsen-Anhalt entstehen durch die Energiewende besonders viele Arbeitsplätze, ausgerechnet dort, wo die neue AfD-Regierung Wind- und Solarparks stoppen will.",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:30:00+01:00",
+  "lede": "Der Rekord-El-Niño erreicht seinen Höhepunkt, und Südamerika trägt die Folgen. In Ecuador sind bei Sturzfluten in der Küstenprovinz Manabí mindestens zwölf Menschen gestorben, seit August sind es landesweit mindestens 74. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand ausgerufen. Auch Peru meldet Erdrutsche und Krankheitsausbrüche. In Nordamerika sorgt eine blockierte Wetterlage mit ungewöhnlicher Wärme über Grönland und Nordkanada dafür, dass zu Weihnachten arktische Kaltluft bis an den Golf von Mexiko vordringt.\n\nNeue Forschung zeigt, wie tief die Veränderungen gehen. Baumringe aus Tasmanien rekonstruieren 2.000 Jahre Temperaturgeschichte und belegen, dass die Erwärmung seit den 1950er-Jahren das ganze Jahr betrifft. Das PIK zeigt, dass der Klimawandel Walddürren wie 2018 in Deutschland fast dreimal so häufig macht. Eine Studie in Nature Climate Change warnt, dass künstliche Intelligenz die globalen Emissionen bis 2040 um bis zu elf Prozent erhöhen könnte, wenn die Politik nicht gegensteuert.\n\nPolitisch richtet sich der Blick nach dem Scheitern von Antalya auf die COP32 in Addis Abeba, wo afrikanische Bewegungen lauter auftreten wollen. Eine Recherche der New York Times zeigt, wie Nationalstolz und Geopolitik die Hilfe bei Nepals Flutkatastrophe verzögerten, eine andere, wie sich Trump über einen Deal in Venezuela Zugriff auf Öl sichert. In Europa fällt die Bilanz gemischt aus: Österreichs Emissionen stagnieren trotz neuem Klimagesetz, Irland erhält für seine EU-Ratspräsidentschaft schlechte Umweltnoten, und in Deutschland halten Windinvestoren in Sachsen-Anhalt ihr Geld zurück.",
   "items": [
     {
-      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
-      "url": "https://www.nature.com/articles/d41586-026-04094-9",
-      "source": "Nature",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "source": "The Guardian / PNAS",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Nature berichtet über Satellitendaten von NASA/JPL (OCO-2) und dem japanischen GOSAT. Sie zeigen, dass der CO₂-Gehalt der Atmosphäre seit Mai 2026 fast doppelt so schnell wächst wie im Schnitt des vergangenen Jahrzehnts, mit Rekordraten im September und Oktober. Der Grund ist der El Niño: Hitze und Trockenheit in den Tropen bremsen die Photosynthese, und Feuer, etwa auf Torfböden in Indonesien, setzen zusätzlich Kohlenstoff frei. Der britische Met Office erwartet deshalb 2027 einen Anstieg um rund 3,5 ppm auf etwa 432 ppm am Mauna Loa.",
-      "why": "Das schwächere Aufnahmevermögen der Landökosysteme ist eine Rückkopplung, die sich mit weiterer Erwärmung verstärken könnte."
+      "summary": "Ein internationales Team um Kathryn Allen von der University of Tasmania hat aus den Jahresringen von vier tasmanischen Nadelbaumarten, darunter Huon- und King-Billy-Kiefer, zwei getrennte Temperaturreihen über fast 2.000 Jahre erstellt: eine für den Sommer und eine für die Monate Juli bis Oktober. Die in PNAS veröffentlichten Daten zeigen, dass die Erwärmung seit den 1950er-Jahren in beiden Jahreszeiten auftritt. Laut den Forschenden könnte es mehr als 100.000 Jahre her sein, dass es in Australien so warm war wie heute.",
+      "why": "Lange Klimareihen von der Südhalbkugel sind selten. Diese zeigen, wie außergewöhnlich die heutige Erwärmung ist, während Australien gerade einen Rekord-Dezember erlebt."
     },
     {
-      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-      "source": "The Guardian / Science Advances",
+      "title": "AI is worse for the climate than previously known, studies find",
+      "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+      "source": "Yale Climate Connections / Nature Climate Change",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Eine weltweite Auswertung von Baumringen, erschienen in Science Advances, kommt zu dem Ergebnis, dass die Photosynthese der Blätter zwischen 1901 und 2014 um etwa ein Viertel gestiegen ist. Gleichzeitig öffneten die Bäume ihre Spaltöffnungen weniger weit und verloren dadurch weniger Wasser. Die Forschenden führen beides auf den steigenden CO₂-Gehalt der Luft zurück.",
-      "why": "Der Befund stützt die Rolle der Wälder als Kohlenstoffsenke. Die aktuellen El-Niño-Daten zeigen aber, dass Hitze und Dürre diesen Effekt schnell zunichtemachen können."
+      "summary": "Eine neue Studie in Nature Climate Change kombiniert Expertenbefragungen mit einem integrierten Bewertungsmodell. Je nach Wachstum der KI und politischen Rahmenbedingungen könnten die kumulierten globalen CO₂-Emissionen bis 2040 um bis zu 11 Prozent über einem Szenario ohne KI liegen oder um 1,4 Prozent darunter. Dana Nuccitelli ordnet ein, dass neben dem Strombedarf der Rechenzentren vor allem weniger beachtete Effekte ins Gewicht fallen, etwa eine produktivere Öl- und Gasförderung durch KI.",
+      "why": "Die Ergebnisse zeigen, dass die Klimabilanz der KI vor allem von politischen Entscheidungen abhängt und nicht von technischem Fortschritt allein."
     },
     {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
-      "source": "BBC News",
+      "title": "Studie zu Waldumbau: Wie stark der Klimawandel die Dürre im Wald verstärkt",
+      "url": "https://taz.de/So-sehr-verstaerkt-der-Klimawandel-die-Duerre-im-Wald/!6236250/",
+      "source": "taz / Global Change Biology",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Forschende des Potsdam-Instituts für Klimafolgenforschung haben das Dürrejahr 2018 in einem Waldmodell mit rund 48.000 Stichprobenflächen einmal mit und einmal ohne Erderhitzung simuliert. Etwa 18 Tage Trockenstress gehen demnach auf den Klimawandel zurück, und Dürren dieser Stärke treten statt alle 384 nur noch etwa alle 143 Jahre auf. Der Umbau von Fichten- und Kiefernforsten zu Laubwald könnte das ausgleichen, aber nur, wenn jährlich fast dreimal so viel Fläche umgebaut würde wie heute.",
+      "why": "Die Studie beziffert, wie viel Anpassung im deutschen Wald nötig ist, und zeigt, dass Waldumbau ohne Klimaschutz nicht ausreicht."
+    },
+    {
+      "title": "At least 12 dead, many missing in Ecuador after flash flooding, landslides",
+      "url": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths",
+      "source": "The Weather Channel",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Nach tagelangem Starkregen sind in Dar es Salaam mindestens acht Menschen ums Leben gekommen. Flüsse wie der Msimbazi traten über die Ufer, Wohnviertel stehen unter Wasser, und Bus- und Straßenverbindungen, darunter die Fernstraße nach Morogoro, wurden unterbrochen. Die Wetterbehörden rechnen in den kommenden Tagen mit weiterem Regen.",
-      "why": "Ostafrika erlebt im El-Niño-Jahr ungewöhnlich starke Kurzregenzeiten. Am stärksten trifft es die Bewohner informeller Siedlungen in den Flusstälern."
+      "summary": "Nach stundenlangem Starkregen haben Sturzfluten und Schlammlawinen am Freitag in San Vicente und Manta in der Küstenprovinz Manabí mindestens zwölf Menschen getötet, mehrere werden noch vermisst. Seit August sind in Ecuador mindestens 74 Menschen durch El-Niño-bedingte Unwetter gestorben, rund 142.000 sind betroffen. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand verhängt, und vielerorts fällt der Unterricht aus. Im benachbarten Peru starben bei einem Erdrutsch in Huancavelica mindestens 21 Menschen.",
+      "why": "Ecuador und Peru gehören zu den ersten Ländern, die den möglicherweise stärksten El Niño seit 1950 mit voller Wucht zu spüren bekommen."
     },
     {
-      "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-      "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-      "source": "Mongabay",
+      "title": "Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays",
+      "url": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/",
+      "source": "Severe Weather Europe",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Der neue „El Niño Explorer“ zeigt in monatlichen Szenarien bis Juni 2027, wie der laufende El Niño, einer der stärksten seit Beginn der Aufzeichnungen, Niederschläge und Temperaturen auf vier Kontinenten verändern könnte. So lässt sich erkennen, wo Dürre und wo Überschwemmungen drohen.",
-      "why": "Das Werkzeug kann Behörden, Landwirtschaft und Hilfsorganisationen helfen, sich rechtzeitig auf die Folgen vorzubereiten."
+      "summary": "Über Nordkanada, Labrador und Grönland hat sich ein ungewöhnlich warmes Hoch festgesetzt und lenkt den Polarstrahlstrom weit nach Süden. Über die Weihnachtstage strömt deshalb arktische Kaltluft bis an die Golfküste. Für einen Korridor von Kansas bis Minnesota werden mehr als 25 Zentimeter Schnee und teils Blizzard-Bedingungen erwartet, im Südosten drohen schwere Gewitter, Tornados und Überschwemmungen.",
+      "why": "Das Muster aus Wärme im hohen Norden und Kälteeinbrüchen weiter südlich wird intensiv erforscht. Der Sturm trifft zudem die reisestärkste Woche des Jahres."
     },
     {
-      "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-      "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-      "source": "Inside Climate News",
+      "title": "Super El Niño 2027. The Real Trouble Is Just Beginning!",
+      "url": "https://www.youtube.com/watch?v=QG41v4VIoJs",
+      "source": "YouTube – Just Have a Think",
       "lang": "en",
-      "category": "news",
-      "summary": "Die US-Behörde NOAA hat den Explorations- und Förderplan der The Metals Company für rund 65.000 Quadratkilometer in der Clarion-Clipperton-Zone zwischen Hawaii und Mexiko zertifiziert. Nun folgt eine Umweltprüfung, bevor über eine Abbaulizenz entschieden wird. Kritik kommt von pazifischen und hawaiianischen Gruppen sowie der Deep Sea Conservation Coalition. Sie betont, dass die USA das UN-Seerechtsübereinkommen nicht ratifiziert haben und keine Rechte an internationalem Meeresboden vergeben können.",
-      "why": "Der Alleingang der USA untergräbt das internationale Moratorium, das 46 Staaten unterstützen, und könnte einzigartige Tiefseeökosysteme zerstören."
+      "category": "video",
+      "summary": "Dave Borlace gibt einen Überblick darüber, welche Folgen der außergewöhnlich starke El Niño 2026/27 bereits weltweit hat, von gestörten Fischereien im Pazifik über Korallenbleiche bis zur Dürre im Amazonasgebiet. Er erklärt außerdem, warum die schwersten Auswirkungen erst 2027 zu erwarten sind, wenn die im Ozean gespeicherte Wärme an die Atmosphäre abgegeben wird.",
+      "why": "Das Video ordnet die vielen Einzelmeldungen über Fluten, Dürren und Rekordtemperaturen verständlich in einen größeren Zusammenhang ein."
     },
     {
-      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-      "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
       "source": "New York Times",
       "lang": "en",
-      "category": "news",
-      "summary": "Die US-Umweltbehörde EPA hat eine neue Regel beschlossen, die die Grenzwerte für Schadstoffe aus Lkw-Abgasen lockert. Es geht um giftige Gase wie Stickoxide, die Asthma und andere Erkrankungen auslösen können.",
-      "why": "Nach den Methanregeln ist das der nächste Rückschritt der Trump-Regierung beim Umweltschutz im Verkehr, und er trifft vor allem Anwohnende großer Transportrouten."
+      "category": "analyse",
+      "summary": "Die New York Times hat die Gletscherkatastrophe im Langtang-Gebiet vom August untersucht, bei der eine Eis- und Gerölllawine an der Grenze zu Tibet eine verheerende Flut auslöste. Laut der Recherche lehnte Nepal tagelang internationale Hilfe ab. China reagierte vor der Flut nicht auf eine Anfrage nach Informationen. Die Katastrophe gilt als die tödlichste ihrer Art in der Geschichte Nepals.",
+      "why": "Die Recherche zeigt, dass Klimarisiken im Hochgebirge erst durch fehlende grenzüberschreitende Zusammenarbeit und politische Eitelkeiten zur Katastrophe werden."
     },
     {
-      "title": "Gas plants planned for US data centers could rival Canada’s emissions",
-      "url": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
-      "source": "Grist",
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "source": "New York Times",
       "lang": "en",
       "category": "analyse",
-      "summary": "Das Environmental Integrity Project zählt inzwischen 130 geplante Gaskraftwerke für Rechenzentren in den USA, 76 Prozent mehr als im April, mit zusammen rund 191 Gigawatt Leistung. Bei Volllast kämen sie auf Emissionen in der Größenordnung Kanadas. BloombergNEF schätzt eher die Hälfte. Weil effiziente Turbinen knapp sind, kommen oft umgebaute Flugzeug- und Schiffsmotoren zum Einsatz, die mehr Luftschadstoffe ausstoßen. Rund vier von zehn Projekten liegen in Texas.",
-      "why": "Die Recherche zeigt, wie der KI-Boom der Tech-Konzerne eine neue fossile Infrastruktur für Jahrzehnte festschreibt."
+      "summary": "Die New York Times analysiert einen ungewöhnlichen Deal zwischen Präsident Trump und einem venezolanischen Milliardär. Er bringt die USA ihrem langjährigen Ziel näher, Kontrolle über ausländische Ölvorkommen auszuüben. Venezuela besitzt die größten nachgewiesenen Ölreserven der Welt.",
+      "why": "Der Fall zeigt, wie eng Machtpolitik und fossile Kapitalinteressen verflochten sind und wie sehr das der Klimapolitik entgegenläuft."
     },
     {
-      "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-      "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-      "source": "Carbon Brief",
-      "lang": "en",
+      "title": "Nach dem Scheitern von Antalya: Die nächste Weltklimakonferenz kommt nach Afrika",
+      "url": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974/",
+      "source": "taz",
+      "lang": "de",
       "category": "news",
-      "summary": "Großbritannien hatte zugesagt, von 2021 bis 2026 mindestens 1,5 Milliarden Pfund für den Waldschutz in Entwicklungsländern auszugeben. Nach Daten, die Carbon Brief über eine Informationsfreiheitsanfrage erhalten hat, waren es nur rund 1,33 Milliarden, also etwa 170 Millionen weniger. Minister hatten im Mai noch erklärt, das Ziel sei übertroffen worden. Der größte Einzelposten war ein Kompensationsprojekt der Weltbank.",
-      "why": "Der Fall zeigt, wie wenig verlässlich die Klimafinanzierungszusagen reicher Länder sind, gerade jetzt, da Entwaldung und El-Niño-Brände zunehmen."
+      "summary": "Die COP32 findet 2027 in Addis Abeba statt, und afrikanische Klimabewegungen wollen dort deutlich sichtbarer auftreten als im türkischen Antalya. Die afrikanische Verhandlungsgruppe fordert 120 Milliarden für die Anpassung an den Klimawandel, ein Thema, das in Antalya vertagt wurde. Oxfam schlägt vor, dafür extreme Vermögen, Privatjets und fossile Konzerngewinne zu besteuern. Parallel sollen Konferenzen zum Ausstieg aus fossilen Energien in Dublin und auf Tuvalu Fortschritte außerhalb der COP erzielen.",
+      "why": "Nach dem Scheitern von COP31 wird es entscheidend sein, ob die Stimmen der am stärksten Betroffenen bei der nächsten Konferenz mehr Gewicht bekommen."
     },
     {
-      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-      "source": "Carbon Brief",
-      "lang": "en",
+      "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren",
+      "url": "https://meinbezirk.at/steiermark/c-wirtschaft/oesterreich-muss-treibhausgase-deutlich-staerker-reduzieren_a9083199",
+      "source": "MeinBezirk / Wegener Center Graz",
+      "lang": "de",
       "category": "news",
-      "summary": "Die DR Kongo hat bei den Vereinten Nationen ein neues Klimaziel eingereicht: 21 Prozent weniger Treibhausgase bis 2035 gegenüber 2016, also rund 700 Millionen Tonnen CO₂. Fast alles davon soll durch weniger Waldverlust im Kongobecken erreicht werden. Fachleute sagen Carbon Brief, dass dafür die Treiber der Entwaldung wie kleinbäuerliche Rodung, Holzkohle und Bergbau weit stärker angegangen werden müssen.",
-      "why": "Das Kongobecken ist der zweitgrößte Regenwald der Erde. Ob das Ziel erreichbar ist, hängt stark von internationaler Finanzierung ab."
+      "summary": "Laut einer Prognose des Wegener Centers der Universität Graz stößt Österreich 2026 rund 67,4 Millionen Tonnen CO₂-Äquivalente aus, ein halbes Prozent mehr als im Vorjahr. In den Sektoren außerhalb des EU-Emissionshandels liegt das Land über seiner Obergrenze. Um das Ziel für 2027 zu erreichen, müssten die Emissionen dort um rund acht Prozent sinken. Das neue Klimagesetz sieht Klimaneutralität bis 2040 vor, enthält aber eine Klausel, nach der die Ziele in Krisenzeiten angepasst werden können.",
+      "why": "Das Beispiel zeigt, wie weit Klimaziele und tatsächliche Emissionen in Europa auseinanderliegen, auch wenn es ein neues Klimagesetz gibt."
     },
     {
-      "title": "Neue Klimaklage aus Peru gegen RWE, Energiewende-Jobs, EU‑Parlament kippt Verbrenner‑Aus",
-      "url": "https://klimareporter.de/europaeische-union/neue-klimaklage-aus-peru-gegen-rwe-energiewende-jobs-eu-parlament-kippt-verbrenner-aus",
+      "title": "Energiepaket ohne Impulse, Sachsen-Anhalt ohne Windinvestoren und Mieterstrom ohne sichere Vergütung",
+      "url": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
       "source": "Klimareporter°",
       "lang": "de",
       "category": "news",
-      "summary": "Der Wochenrückblick von Klimareporter fasst drei Themen zusammen: die neue Klage von vier Menschen aus Huaraz gegen RWE, die Abschwächung des Verbrenner-Aus durch das Europaparlament und neue Zahlen zu Arbeitsplätzen in der Energiewende. Demnach schaffen die erneuerbaren Energien immer mehr Jobs, besonders viele in Sachsen-Anhalt.",
-      "why": "Die Zahlen zu Arbeitsplätzen widersprechen den Plänen der neuen AfD-Landesregierung, Wind- und Solarparks zu stoppen."
+      "summary": "Im Wochenkommentar bilanziert Carolin Dähling von Green Planet Energy, dass das Energiepaket der Bundesregierung kaum Impulse setzt. Außer beim Solarausbau werden fast alle Ziele verfehlt. In Sachsen-Anhalt halten Windprojektierer seit dem Regierungswechsel ihre Investitionen zurück. Beim Mieterstrom bremsen Bürokratie und unsichere Vergütung, und für die Wärmewende fordert sie einen klaren Abschied von Öl und Gas, der sozial gerecht gestaltet wird.",
+      "why": "Die Bilanz zeigt, dass die Energiewende in Deutschland politisch an Schwung verliert und die Kosten vor allem Mieterinnen und Mieter treffen. (Meinungsbeitrag)"
     },
     {
-      "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
-      "source": "Mongabay",
+      "title": "Ireland ‘could have done more’ for environment during EU presidency",
+      "url": "https://www.irishtimes.com/environment/2026/12/21/ireland-could-have-done-more-for-environment-during-eu-presidency/",
+      "source": "The Irish Times",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Kolumbien plant Offshore-Windparks an der Karibikküste, etwa das 425-Megawatt-Projekt Vientos de Barranquilla, das noch keine Genehmigungen hat. In Orten wie Galerazamba erfuhren die Menschen davon nur aus den Nachrichten. Fischer ohne anerkannte ethnische Zugehörigkeit haben kaum Mitspracherechte. In La Guajira haben überstürzte Konsultationen mit den Wayuu alte Konflikte neu entfacht, und bisher ist dort kein einziges Kilowatt ans Netz gegangen.",
-      "why": "Das Beispiel zeigt, dass eine Energiewende, die lokale Gemeinschaften übergeht, alte extraktivistische Muster wiederholt und politisch scheitern kann."
-    },
-    {
-      "title": "Have Emissions (Finally) Peaked?",
-      "url": "https://www.youtube.com/watch?v=pDNy_duOWT4",
-      "source": "YouTube – Climate Adam",
-      "lang": "en",
-      "category": "video",
-      "summary": "Der Klimawissenschaftler Adam Levy geht der Frage nach, ob die globalen CO₂-Emissionen 2026 ihren Höhepunkt erreicht haben könnten. Er ordnet die jüngsten Emissionsdaten ein und erklärt, warum ein Höchststand allein nicht reicht und die Emissionen schnell gegen null sinken müssen.",
-      "why": "Das Video ist eine gut verständliche Einordnung der Emissionsbilanz zum Jahresende, gerade weil die CO₂-Konzentration wegen El Niño gleichzeitig Rekorde bricht."
+      "category": "news",
+      "summary": "Das Europäische Umweltbüro (EEB), ein Netzwerk von 190 Umweltorganisationen, beurteilt Irlands EU-Ratspräsidentschaft kritisch: Die Bemühungen seien gemischt, die Ergebnisse negativ. Dublin habe die Abschwächung der Vogelschutz- und Habitatrichtlinie vorangetrieben und Kürzungen im nächsten EU-Haushalt mitgetragen, die Geld für Umwelt und nachhaltige Landwirtschaft streichen. Lob gibt es für die Gesprächsbereitschaft gegenüber Umweltverbänden.",
+      "why": "Die Bilanz passt zum allgemeinen Rückbau des Green Deal in der EU, bei dem der Naturschutz zunehmend unter Druck gerät."
     }
   ]
 }

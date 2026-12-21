@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:30:00+01:00",
+  "lede": "Der Rekord-El-Niño erreicht seinen Höhepunkt, und Südamerika trägt die Folgen. In Ecuador sind bei Sturzfluten in der Küstenprovinz Manabí mindestens zwölf Menschen gestorben, seit August sind es landesweit mindestens 74. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand ausgerufen. Auch Peru meldet Erdrutsche und Krankheitsausbrüche. In Nordamerika sorgt eine blockierte Wetterlage mit ungewöhnlicher Wärme über Grönland und Nordkanada dafür, dass zu Weihnachten arktische Kaltluft bis an den Golf von Mexiko vordringt.\n\nNeue Forschung zeigt, wie tief die Veränderungen gehen. Baumringe aus Tasmanien rekonstruieren 2.000 Jahre Temperaturgeschichte und belegen, dass die Erwärmung seit den 1950er-Jahren das ganze Jahr betrifft. Das PIK zeigt, dass der Klimawandel Walddürren wie 2018 in Deutschland fast dreimal so häufig macht. Eine Studie in Nature Climate Change warnt, dass künstliche Intelligenz die globalen Emissionen bis 2040 um bis zu elf Prozent erhöhen könnte, wenn die Politik nicht gegensteuert.\n\nPolitisch richtet sich der Blick nach dem Scheitern von Antalya auf die COP32 in Addis Abeba, wo afrikanische Bewegungen lauter auftreten wollen. Eine Recherche der New York Times zeigt, wie Nationalstolz und Geopolitik die Hilfe bei Nepals Flutkatastrophe verzögerten, eine andere, wie sich Trump über einen Deal in Venezuela Zugriff auf Öl sichert. In Europa fällt die Bilanz gemischt aus: Österreichs Emissionen stagnieren trotz neuem Klimagesetz, Irland erhält für seine EU-Ratspräsidentschaft schlechte Umweltnoten, und in Deutschland halten Windinvestoren in Sachsen-Anhalt ihr Geld zurück.",
+  "items": [
+    {
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "source": "The Guardian / PNAS",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein internationales Team um Kathryn Allen von der University of Tasmania hat aus den Jahresringen von vier tasmanischen Nadelbaumarten, darunter Huon- und King-Billy-Kiefer, zwei getrennte Temperaturreihen über fast 2.000 Jahre erstellt: eine für den Sommer und eine für die Monate Juli bis Oktober. Die in PNAS veröffentlichten Daten zeigen, dass die Erwärmung seit den 1950er-Jahren in beiden Jahreszeiten auftritt. Laut den Forschenden könnte es mehr als 100.000 Jahre her sein, dass es in Australien so warm war wie heute.",
+      "why": "Lange Klimareihen von der Südhalbkugel sind selten. Diese zeigen, wie außergewöhnlich die heutige Erwärmung ist, während Australien gerade einen Rekord-Dezember erlebt."
+    },
+    {
+      "title": "AI is worse for the climate than previously known, studies find",
+      "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
+      "source": "Yale Climate Connections / Nature Climate Change",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Eine neue Studie in Nature Climate Change kombiniert Expertenbefragungen mit einem integrierten Bewertungsmodell. Je nach Wachstum der KI und politischen Rahmenbedingungen könnten die kumulierten globalen CO₂-Emissionen bis 2040 um bis zu 11 Prozent über einem Szenario ohne KI liegen oder um 1,4 Prozent darunter. Dana Nuccitelli ordnet ein, dass neben dem Strombedarf der Rechenzentren vor allem weniger beachtete Effekte ins Gewicht fallen, etwa eine produktivere Öl- und Gasförderung durch KI.",
+      "why": "Die Ergebnisse zeigen, dass die Klimabilanz der KI vor allem von politischen Entscheidungen abhängt und nicht von technischem Fortschritt allein."
+    },
+    {
+      "title": "Studie zu Waldumbau: Wie stark der Klimawandel die Dürre im Wald verstärkt",
+      "url": "https://taz.de/So-sehr-verstaerkt-der-Klimawandel-die-Duerre-im-Wald/!6236250/",
+      "source": "taz / Global Change Biology",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Forschende des Potsdam-Instituts für Klimafolgenforschung haben das Dürrejahr 2018 in einem Waldmodell mit rund 48.000 Stichprobenflächen einmal mit und einmal ohne Erderhitzung simuliert. Etwa 18 Tage Trockenstress gehen demnach auf den Klimawandel zurück, und Dürren dieser Stärke treten statt alle 384 nur noch etwa alle 143 Jahre auf. Der Umbau von Fichten- und Kiefernforsten zu Laubwald könnte das ausgleichen, aber nur, wenn jährlich fast dreimal so viel Fläche umgebaut würde wie heute.",
+      "why": "Die Studie beziffert, wie viel Anpassung im deutschen Wald nötig ist, und zeigt, dass Waldumbau ohne Klimaschutz nicht ausreicht."
+    },
+    {
+      "title": "At least 12 dead, many missing in Ecuador after flash flooding, landslides",
+      "url": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths",
+      "source": "The Weather Channel",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Nach stundenlangem Starkregen haben Sturzfluten und Schlammlawinen am Freitag in San Vicente und Manta in der Küstenprovinz Manabí mindestens zwölf Menschen getötet, mehrere werden noch vermisst. Seit August sind in Ecuador mindestens 74 Menschen durch El-Niño-bedingte Unwetter gestorben, rund 142.000 sind betroffen. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand verhängt, und vielerorts fällt der Unterricht aus. Im benachbarten Peru starben bei einem Erdrutsch in Huancavelica mindestens 21 Menschen.",
+      "why": "Ecuador und Peru gehören zu den ersten Ländern, die den möglicherweise stärksten El Niño seit 1950 mit voller Wucht zu spüren bekommen."
+    },
+    {
+      "title": "Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays",
+      "url": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/",
+      "source": "Severe Weather Europe",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Über Nordkanada, Labrador und Grönland hat sich ein ungewöhnlich warmes Hoch festgesetzt und lenkt den Polarstrahlstrom weit nach Süden. Über die Weihnachtstage strömt deshalb arktische Kaltluft bis an die Golfküste. Für einen Korridor von Kansas bis Minnesota werden mehr als 25 Zentimeter Schnee und teils Blizzard-Bedingungen erwartet, im Südosten drohen schwere Gewitter, Tornados und Überschwemmungen.",
+      "why": "Das Muster aus Wärme im hohen Norden und Kälteeinbrüchen weiter südlich wird intensiv erforscht. Der Sturm trifft zudem die reisestärkste Woche des Jahres."
+    },
+    {
+      "title": "Super El Niño 2027. The Real Trouble Is Just Beginning!",
+      "url": "https://www.youtube.com/watch?v=QG41v4VIoJs",
+      "source": "YouTube – Just Have a Think",
+      "lang": "en",
+      "category": "video",
+      "summary": "Dave Borlace gibt einen Überblick darüber, welche Folgen der außergewöhnlich starke El Niño 2026/27 bereits weltweit hat, von gestörten Fischereien im Pazifik über Korallenbleiche bis zur Dürre im Amazonasgebiet. Er erklärt außerdem, warum die schwersten Auswirkungen erst 2027 zu erwarten sind, wenn die im Ozean gespeicherte Wärme an die Atmosphäre abgegeben wird.",
+      "why": "Das Video ordnet die vielen Einzelmeldungen über Fluten, Dürren und Rekordtemperaturen verständlich in einen größeren Zusammenhang ein."
+    },
+    {
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "source": "New York Times",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die New York Times hat die Gletscherkatastrophe im Langtang-Gebiet vom August untersucht, bei der eine Eis- und Gerölllawine an der Grenze zu Tibet eine verheerende Flut auslöste. Laut der Recherche lehnte Nepal tagelang internationale Hilfe ab. China reagierte vor der Flut nicht auf eine Anfrage nach Informationen. Die Katastrophe gilt als die tödlichste ihrer Art in der Geschichte Nepals.",
+      "why": "Die Recherche zeigt, dass Klimarisiken im Hochgebirge erst durch fehlende grenzüberschreitende Zusammenarbeit und politische Eitelkeiten zur Katastrophe werden."
+    },
+    {
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "source": "New York Times",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Die New York Times analysiert einen ungewöhnlichen Deal zwischen Präsident Trump und einem venezolanischen Milliardär. Er bringt die USA ihrem langjährigen Ziel näher, Kontrolle über ausländische Ölvorkommen auszuüben. Venezuela besitzt die größten nachgewiesenen Ölreserven der Welt.",
+      "why": "Der Fall zeigt, wie eng Machtpolitik und fossile Kapitalinteressen verflochten sind und wie sehr das der Klimapolitik entgegenläuft."
+    },
+    {
+      "title": "Nach dem Scheitern von Antalya: Die nächste Weltklimakonferenz kommt nach Afrika",
+      "url": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die COP32 findet 2027 in Addis Abeba statt, und afrikanische Klimabewegungen wollen dort deutlich sichtbarer auftreten als im türkischen Antalya. Die afrikanische Verhandlungsgruppe fordert 120 Milliarden für die Anpassung an den Klimawandel, ein Thema, das in Antalya vertagt wurde. Oxfam schlägt vor, dafür extreme Vermögen, Privatjets und fossile Konzerngewinne zu besteuern. Parallel sollen Konferenzen zum Ausstieg aus fossilen Energien in Dublin und auf Tuvalu Fortschritte außerhalb der COP erzielen.",
+      "why": "Nach dem Scheitern von COP31 wird es entscheidend sein, ob die Stimmen der am stärksten Betroffenen bei der nächsten Konferenz mehr Gewicht bekommen."
+    },
+    {
+      "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren",
+      "url": "https://meinbezirk.at/steiermark/c-wirtschaft/oesterreich-muss-treibhausgase-deutlich-staerker-reduzieren_a9083199",
+      "source": "MeinBezirk / Wegener Center Graz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Laut einer Prognose des Wegener Centers der Universität Graz stößt Österreich 2026 rund 67,4 Millionen Tonnen CO₂-Äquivalente aus, ein halbes Prozent mehr als im Vorjahr. In den Sektoren außerhalb des EU-Emissionshandels liegt das Land über seiner Obergrenze. Um das Ziel für 2027 zu erreichen, müssten die Emissionen dort um rund acht Prozent sinken. Das neue Klimagesetz sieht Klimaneutralität bis 2040 vor, enthält aber eine Klausel, nach der die Ziele in Krisenzeiten angepasst werden können.",
+      "why": "Das Beispiel zeigt, wie weit Klimaziele und tatsächliche Emissionen in Europa auseinanderliegen, auch wenn es ein neues Klimagesetz gibt."
+    },
+    {
+      "title": "Energiepaket ohne Impulse, Sachsen-Anhalt ohne Windinvestoren und Mieterstrom ohne sichere Vergütung",
+      "url": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Im Wochenkommentar bilanziert Carolin Dähling von Green Planet Energy, dass das Energiepaket der Bundesregierung kaum Impulse setzt. Außer beim Solarausbau werden fast alle Ziele verfehlt. In Sachsen-Anhalt halten Windprojektierer seit dem Regierungswechsel ihre Investitionen zurück. Beim Mieterstrom bremsen Bürokratie und unsichere Vergütung, und für die Wärmewende fordert sie einen klaren Abschied von Öl und Gas, der sozial gerecht gestaltet wird.",
+      "why": "Die Bilanz zeigt, dass die Energiewende in Deutschland politisch an Schwung verliert und die Kosten vor allem Mieterinnen und Mieter treffen. (Meinungsbeitrag)"
+    },
+    {
+      "title": "Ireland ‘could have done more’ for environment during EU presidency",
+      "url": "https://www.irishtimes.com/environment/2026/12/21/ireland-could-have-done-more-for-environment-during-eu-presidency/",
+      "source": "The Irish Times",
+      "lang": "en",
+      "category": "news",
+      "summary": "Das Europäische Umweltbüro (EEB), ein Netzwerk von 190 Umweltorganisationen, beurteilt Irlands EU-Ratspräsidentschaft kritisch: Die Bemühungen seien gemischt, die Ergebnisse negativ. Dublin habe die Abschwächung der Vogelschutz- und Habitatrichtlinie vorangetrieben und Kürzungen im nächsten EU-Haushalt mitgetragen, die Geld für Umwelt und nachhaltige Landwirtschaft streichen. Lob gibt es für die Gesprächsbereitschaft gegenüber Umweltverbänden.",
+      "why": "Die Bilanz passt zum allgemeinen Rückbau des Green Deal in der EU, bei dem der Naturschutz zunehmend unter Druck gerät."
+    }
+  ]
+}
