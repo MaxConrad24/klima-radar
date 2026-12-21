@@ -1,7 +1,266 @@
 {
- "updated": "2026-12-20T20:34:49.128364+00:00",
- "count": 236,
+ "updated": "2026-12-21T10:25:08.020758+00:00",
+ "count": 223,
  "items": [
+  {
+   "id": "https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258",
+   "title": "Weihnachtsbaum: Der Nordmanntanne stehen dürre Jahre bevor",
+   "url": "https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Die Nordmanntanne macht etwa 80 Prozent der Weihnachtsbäume in Deutschland aus. Doch die Klimakrise setzt dem Baum zu. Ein Experte erklärt, was jetzt nötig wäre und nennt attraktive Alternativen.",
+   "image": "https://cdn.prod.www.spiegel.de/images/0c87479a-2dab-4b4b-9082-7bcf0d9745cb_w520_r2.08_fpx44.65_fpy50.jpg",
+   "published": "2026-12-21T11:17:00+01:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://taz.de/Ueberschwemmungen-in-Ecuador/!6240204",
+   "title": "Überschwemmungen in Ecuador: 19 Tote in Küstenstadt",
+   "url": "https://taz.de/Ueberschwemmungen-in-Ecuador/!6240204/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Heftige Regenfälle im Zusammenhang mit El Niño haben in Ecuador Überschwemmungen ausgelöst. In San Vicente kamen mindestens 19 Menschen ums Leben. mehr...",
+   "image": "https://taz.de/picture/8939464/948/ecuador-uberschwemmung-el-nino.jpeg",
+   "published": "2026-12-21T10:18:00+01:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+   "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
+   "published": "2026-12-21T10:00:38+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean",
+   "title": "Corals Are Struggling To Reproduce on Their Own. Scientists Are Stepping in To Help.",
+   "url": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "BAYAHIBE, Dominican Republic—A storm was brewing. And the Navy’s orders were clear. No boats were to venture out from the port of Bayahibe, leaving marine biologist Rita Sellares no choice but to swim from shore to her destination. Standing on the edge of a pier jutting out into the Caribbean Sea, she slipped into her …",
+   "image": null,
+   "published": "2026-12-21T10:00:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues",
+   "title": "‘Sleep With One Eye Open’: The Hidden Dangers of Alabama Dams",
+   "url": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Dam Next Door: Fourth in a partnership with WBHM and BirminghamWatch about structural stability and safety issues at the Lake Purdy Dam near Birmingham. Read the first three installments here. Steve Newton knows a dam thing or two. For decades, he’s been the go-to expert when it comes to dam safety in Alabama, and …",
+   "image": null,
+   "published": "2026-12-21T09:55:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://grist.org/culture/at-disasterville-the-national-guard-uses-vr-to-take-teenagers-to-the-climate-front-lines",
+   "title": "At ‘Disasterville,’ the National Guard uses VR to take teenagers to the climate front lines",
+   "url": "https://grist.org/culture/at-disasterville-the-national-guard-uses-vr-to-take-teenagers-to-the-climate-front-lines/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The guard’s latest recruitment campaign transforms high school gyms into virtual disaster zones. Can role-playing as first responders help students trust the real ones?",
+   "image": null,
+   "published": "2026-12-21T09:45:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://grist.org/extreme-weather/who-will-pay-to-fix-nebraskas-dam-problem",
+   "title": "Who will pay to fix Nebraska’s dam problem?",
+   "url": "https://grist.org/extreme-weather/who-will-pay-to-fix-nebraskas-dam-problem/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "The state’s flood protection system is old — and the rains are getting worse.",
+   "image": null,
+   "published": "2026-12-21T09:30:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://grist.org/energy/baaja-reader-questions-oil-gas-data-centers",
+   "title": "You had BAAJA questions. Experts didn’t agree on the answers.",
+   "url": "https://grist.org/energy/baaja-reader-questions-oil-gas-data-centers/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "We asked sources across the climate world about the new permitting law — and heard vastly different predictions.",
+   "image": null,
+   "published": "2026-12-21T09:15:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://grist.org/culture/christmas-thriftmas-gift-giving-cool-presents",
+   "title": "The thrill of ‘Thriftmas’ is making secondhand gift-giving cool",
+   "url": "https://grist.org/culture/christmas-thriftmas-gift-giving-cool-presents/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "With prices climbing ever higher, Americans are finding holiday joy in pre-loved presents.",
+   "image": null,
+   "published": "2026-12-21T09:00:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/erdsystem/el-nino-erzeugt-keine-hitze",
+   "title": "El Niño erzeugt keine Hitze",
+   "url": "https://klimareporter.de/erdsystem/el-nino-erzeugt-keine-hitze",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Klima-Rekordjahr 2026? Das \"Pferderennen\" um die Jahrestemperaturen lenkt ab, sagt Klimaforscher James Hansen. Entscheidend sei die Energie, die sich im Ozean staut. Und die wächst schneller, als Klimamodelle vorhersagen.",
+   "image": null,
+   "published": "2026-12-21T08:21:46+01:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints",
+   "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
+   "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly beyond their means. The up-front cost was hefty, she recounted. Without a subsidy, purchasing and installing them were expensive, preventing most of their neighbors from …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512-1.jpg",
+   "published": "2026-12-21T05:43:08+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland",
+   "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
+   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1-768x512.jpeg",
+   "published": "2026-12-21T05:41:16+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "title": "America’s Loss Is the World’s Climate Gain",
+   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the …",
+   "image": null,
+   "published": "2026-12-21T03:02:24+00:00",
+   "first_seen": "2026-12-18T09:27:38.147425+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+   "published": "2026-12-21T02:46:13+00:00",
+   "first_seen": "2026-12-18T16:45:42.006643+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature",
+   "title": "In memoriam: 94 lives devoted to nature",
+   "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
+   "published": "2026-12-21T01:36:55+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-81346-2",
+   "title": "A zoning scheme for multiple environmental needs in a changing climate",
+   "url": "https://www.nature.com/articles/s41467-026-81346-2",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-21T00:00:00+00:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+   "published": "2026-12-20T20:59:44+00:00",
+   "first_seen": "2026-12-20T16:06:58.589573+00:00"
+  },
   {
    "id": "https://taz.de/Korkbranche-im-Klimastress/!6239926",
    "title": "Korkbranche im Klimastress: Wie lange können die Korken noch knallen?",
@@ -16,6 +275,38 @@
    "image": "https://taz.de/picture/8937359/948/33912536.jpeg",
    "published": "2026-12-20T19:37:00+01:00",
    "first_seen": "2026-12-20T20:34:49.128364+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
+   "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-20T19:06:26-08:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
+   "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+   "image": null,
+   "published": "2026-12-20T18:54:15-08:00",
+   "first_seen": "2026-12-21T10:25:08.020758+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
@@ -122,21 +413,6 @@
    "summary": "The controversial decision in Iowa last month to blow up old military explosives raised calls for safer disposal methods. Two such efforts have been delayed.",
    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-detonation-sites-index/2026-detonation-sites-index-mediumSquareAt3X-v5.png",
    "published": "2026-12-20T10:01:05+00:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
-   "published": "2026-12-20T10:00:39+00:00",
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
   },
   {
@@ -276,21 +552,6 @@
    "image": "https://taz.de/picture/8930347/948/42126741.jpeg",
    "published": "2026-12-19T14:24:00+01:00",
    "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "title": "America’s Loss Is the World’s Climate Gain",
-   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the …",
-   "image": null,
-   "published": "2026-12-19T14:20:59+00:00",
-   "first_seen": "2026-12-18T09:27:38.147425+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/x-NUHThItGM",
@@ -597,21 +858,6 @@
    "first_seen": "2026-12-19T15:53:20.495736+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-   "published": "2026-12-18T22:19:43+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
    "id": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase",
    "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
    "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
@@ -819,7 +1065,7 @@
    ],
    "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
    "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
-   "published": "2026-12-18T15:35:06+00:00",
+   "published": "2026-12-18T15:35:07+00:00",
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
@@ -1895,81 +2141,6 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-   "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-   "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
-   "image": null,
-   "published": "2026-12-17T10:02:32+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
-   "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
-   "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively …",
-   "image": null,
-   "published": "2026-12-17T10:00:00+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
-   "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-plan Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a £20bn “council housebuilding revolution” and the prospect of water companies being …",
-   "image": "https://i.guim.co.uk/img/media/75b11cc35834cfa229943300dadec773fad8cc2a/1199_504_3770_3016/master/3770.jpg?width=140&quality=85&auto=format&fit=max&s=b10a3745c6d00ead4a527aae05cbaad2",
-   "published": "2026-12-17T09:51:20+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/trump-fema-cameron-hamilton-noem-hurricanes",
-   "title": "Trump wanted FEMA gone by now. Here’s how it survived.",
-   "url": "https://grist.org/extreme-weather/trump-fema-cameron-hamilton-noem-hurricanes/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The agency has stable leadership after a chaotic year, but experts and insiders say it’s not ready for the next disaster.",
-   "image": null,
-   "published": "2026-12-17T09:45:00+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://grist.org/culture/30-years-later-kim-stanley-robinson-reflects-on-his-mars-trilogy",
-   "title": "30 years later, Kim Stanley Robinson reflects on his ‘Mars’ trilogy",
-   "url": "https://grist.org/culture/30-years-later-kim-stanley-robinson-reflects-on-his-mars-trilogy/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The acclaimed series begins in December 2026. In the real world, we aren’t colonizing Mars — but other themes from the books are still startlingly relevant.",
-   "image": null,
-   "published": "2026-12-17T09:30:00+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
    "title": "Can the Size Distribution and Optical Depth of Aerosol Can Be Seen From the Ground‐Based Hyperspectral Infrared Observation in Arctic?",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
@@ -1983,81 +2154,6 @@
    "image": null,
    "published": "2026-12-17T09:21:39-08:00",
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://grist.org/energy/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts",
-   "title": "The deadly pollution behind American’s data center boom, in 4 charts",
-   "url": "https://grist.org/energy/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "You don’t have to live near a data center for it to make you sick.",
-   "image": null,
-   "published": "2026-12-17T09:15:00+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://grist.org/health/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts",
-   "title": "The deadly pollution behind America’s data center boom, in 4 charts",
-   "url": "https://grist.org/health/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "You don’t have to live near a data center for it to make you sick.",
-   "image": null,
-   "published": "2026-12-17T09:15:00+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://grist.org/climate-energy/south-korea-wants-to-ditch-coal-it-wont-be-easy",
-   "title": "South Korea wants to ditch coal. It won’t be easy.",
-   "url": "https://grist.org/climate-energy/south-korea-wants-to-ditch-coal-it-wont-be-easy/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The country unveiled expanded plans to retire its coal plants by 2040 even as geopolitical turmoil and growing electricity demand complicate the transition.",
-   "image": null,
-   "published": "2026-12-17T09:00:00+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/verkehr/die-bahn-erobert-alte-trassen-zurueck",
-   "title": "Die Bahn erobert alte Trassen zurück",
-   "url": "https://klimareporter.de/verkehr/die-bahn-erobert-alte-trassen-zurueck",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Die Reaktivierung stillgelegter Schienenstrecken nimmt Fahrt auf. Bis 2035 könnten mehr als 900 Kilometer wieder zum Netz kommen. Das Problem bleibt die Finanzierung des Betriebs.",
-   "image": null,
-   "published": "2026-12-17T08:58:11+01:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://www.severe-weather.eu/long-range-2/stratospheric-warming-watch-january-2027-signal-polar-vortex-weakening-forecast-cold-united-states-canada-europe-fa",
-   "title": "Stratospheric Warming Watch: Polar Vortex Disruption Signal Now Growing for January 2027",
-   "url": "https://www.severe-weather.eu/long-range-2/stratospheric-warming-watch-january-2027-signal-polar-vortex-weakening-forecast-cold-united-states-canada-europe-fa/",
-   "source": "Severe Weather Europe",
-   "lang": "en",
-   "category": "extremwetter",
-   "tags": [
-    "extremwetter"
-   ],
-   "summary": "The Polar Vortex is forecast to stretch into North America next week, bringing its “cold arm” into the United States just in time for Christmas. ... Read more The post Stratospheric Warming Watch: Polar Vortex Disruption Signal Now Growing for January 2027 by author Andrej Flis appeared first on Severe Weather Europe .",
-   "image": null,
-   "published": "2026-12-17T08:51:56+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
@@ -2106,22 +2202,6 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
-   "id": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo",
-   "title": "2026 will be UK's hottest year on record",
-   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
-   "published": "2026-12-17T07:12:25+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
    "id": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
    "title": "Supramolecular plastics from carbon dioxide",
    "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R",
@@ -2168,21 +2248,6 @@
    "first_seen": "2026-12-17T21:12:45.891913+00:00"
   },
   {
-   "id": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-   "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-   "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as …",
-   "image": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
-   "published": "2026-12-17T06:45:48+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
    "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
    "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
@@ -2196,113 +2261,6 @@
    "image": null,
    "published": "2026-12-17T06:24:06-05:00",
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "title": "Iran War Pushed Global Coal Use to a Record High",
-   "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-17T06:00:06+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades",
-   "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-   "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers monitored 443 female Asian elephants (Elephas maximus) in Udawalawe …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17052412/3.-Elephant-Social-Structure-small-herd-with-Lanta-camera-filled-roadside-c-4-1-1-768x512.jpg",
-   "published": "2026-12-17T05:24:27+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-   "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are …",
-   "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
-   "published": "2026-12-17T05:00:05+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows",
-   "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
-   "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-768x512.jpg",
-   "published": "2026-12-17T03:30:52+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://www.spiegel.de/wirtschaft/klimawandel-peruanische-klaeger-fordern-schutzmassnahmen-von-rwe-vor-gericht-a-18e2f937-9eed-4324-b4dc-b7e811b3e2d5",
-   "title": "Klimawandel: Peruanische Kläger fordern Schutzmaßnahmen von RWE vor Gericht",
-   "url": "https://www.spiegel.de/wirtschaft/klimawandel-peruanische-klaeger-fordern-schutzmassnahmen-von-rwe-vor-gericht-a-18e2f937-9eed-4324-b4dc-b7e811b3e2d5#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Die Eismassen hoch über dem peruanischen Huaraz schwinden, eine Flutwelle könnte die Stadt treffen. Schutzmaßnahmen dagegen soll der deutsche RWE-Konzern mitzahlen. Dafür ziehen vier Bewohner in Essen vor Gericht.",
-   "image": "https://cdn.prod.www.spiegel.de/images/471c4448-d75c-4290-9990-a30bec58d1dc_w520_r2.08_fpx30_fpy55.jpg",
-   "published": "2026-12-17T03:23:00+01:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
-   "title": "The year in rainforests 2026",
-   "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tropical primary forest …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17030621/colombia_260722092819_0180z-768x512.jpg",
-   "published": "2026-12-17T03:07:19+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-   "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an …",
-   "image": "https://i.guim.co.uk/img/media/de224279e6717dffb727b497ccbb4b4458eaa5c2/648_0_6797_5437/master/6797.jpg?width=140&quality=85&auto=format&fit=max&s=11669db6395d8f544d939ccbea064f1e",
-   "published": "2026-12-17T00:01:58+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
   },
   {
    "id": "https://www.nature.com/articles/d41586-026-03975-3",
@@ -2335,52 +2293,6 @@
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
   },
   {
-   "id": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall",
-   "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
-   "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager in Seminole County, situated along the St. Johns River in central Florida. Up to 30 inches of rain …",
-   "image": null,
-   "published": "2026-12-16T23:54:39+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands",
-   "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
-   "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A planned U.S. government lease sale to auction off rights to seabed resources in the waters surrounding the Commonwealth of the Northern Mariana Islands (CNMI) will not go ahead today, an official told Mongabay. In August, the newly established Marine Minerals Administration (MMA), an agency in the U.S. Department of …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16230556/l.-38827990125_857b7eb23f_o-1-768x512.jpg",
-   "published": "2026-12-16T23:40:41+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal",
-   "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
-   "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "On a busy street in Karachi, the capital of Pakistan’s Sindh province, a stray cat darted into traffic and was struck by a passing vehicle. As cars sped past, the animal lay on the road, writhing in pain and gasping for breath. In the coastal megacity of more than 20 million people, municipal services focus […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11162830/Syed-Faisal-holds-a-rescued-dog-in-Karachi.-Photo-courtesy-of-Syed-Faisal-_-One-Man-Ambulance-768x512.jpeg",
-   "published": "2026-12-16T23:30:15+00:00",
-   "first_seen": "2026-12-17T09:40:15.759217+00:00"
-  },
-  {
    "id": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
    "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
    "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
@@ -2394,36 +2306,6 @@
    "image": null,
    "published": "2026-12-16T23:01:00+00:00",
    "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging",
-   "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
-   "url": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "“The Peruvian state has an obligation to protect our nature, our water resources, our territories, our forests. However, it is running harmful projects,” said Javier Macedo, an apu, Indigenous leader, and president of the Federation of Native Communities of the Lower Ucayali (FECONBU), after learning that the Peruvian …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia-768x512.jpg",
-   "published": "2026-12-16T22:22:26+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
-   "title": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
-   "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
-   "image": "https://static01.nyt.com/images/2023/08/31/multimedia/16cli-geothermal/00cli-geothermal-01-ckth-mediumSquareAt3X.jpg",
-   "published": "2026-12-16T21:01:58+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
   },
   {
    "id": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
@@ -3091,66 +2973,6 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
-   "id": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
-   "url": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
-   "source": "Carbon Brief",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor… The post Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2 appeared first on Carbon Brief .",
-   "image": null,
-   "published": "2026-12-14T01:01:00+00:00",
-   "first_seen": "2026-12-14T02:27:48.733242+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-80081-y",
-   "title": "Warming over 2 °C reduces plant sexual reproductive success in water-limited regions: a meta-analysis",
-   "url": "https://www.nature.com/articles/s41467-026-80081-y",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-14T00:00:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-81135-x",
-   "title": "Increased deforestation and forest degradation counteract Brazil’s REDD+ results in 2022",
-   "url": "https://www.nature.com/articles/s41467-026-81135-x",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-14T00:00:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43016-026-01472-4",
-   "title": "Nighttime heat drives nonlinear milk yield losses and economic costs across US dairy systems",
-   "url": "https://www.nature.com/articles/s43016-026-01472-4",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-14T00:00:00+00:00",
-   "first_seen": "2026-12-14T18:59:33.164947+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
    "title": "Why is the 'Electric Vehicle to Grid' revolution failing?",
    "url": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
@@ -3555,21 +3377,6 @@
    "image": "https://media.jacobin.com/images/2026/12/982073462538.jpg",
    "published": "2026-12-07T14:01:57.970000+00:00",
    "first_seen": "2026-12-08T00:30:23.296618+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/07/toxic-cocktail-we-never-ordered",
-   "title": "The toxic cocktail we never ordered",
-   "url": "https://theecologist.org/2026/dec/07/toxic-cocktail-we-never-ordered",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "The toxic cocktail we never ordered Channel News brendan 7th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-07T00:01:00+00:00",
-   "first_seen": "2026-12-07T13:08:32.889707+00:00"
   }
  ]
 }

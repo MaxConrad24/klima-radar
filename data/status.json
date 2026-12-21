@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:34:49.128364+00:00",
+ "updated": "2026-12-21T10:25:08.020758+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,19 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 8
+   "kept": 6
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -44,7 +36,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Common Dreams",
@@ -78,8 +70,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 46,
-   "kept": 12
+   "items": 51,
+   "kept": 14
   },
   {
    "name": "Grist",
@@ -162,7 +154,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 42,
+   "items": 41,
    "kept": 15
   },
   {
@@ -198,7 +190,7 @@
    "url": "https://www.severe-weather.eu/feed/",
    "ok": true,
    "items": 15,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Spiegel – Klimawandel",
@@ -215,11 +207,18 @@
    "kept": 0
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 10
+  },
+  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Truthout",
@@ -317,7 +316,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 8
+   "kept": 9
   }
  ]
 }
