@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:57:45.867212+00:00",
+ "updated": "2026-12-22T21:57:17.045871+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -10,6 +10,14 @@
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+   "name": "Jacobin",
+   "url": "https://jacobin.com/feed/",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "TimeoutError: The read operation timed out"
+  },
+  {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
    "ok": false,
@@ -18,26 +26,10 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
-   "items": 42,
+   "items": 41,
    "kept": 5
   },
   {
@@ -94,7 +86,7 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "Inside Climate News",
@@ -102,13 +94,6 @@
    "ok": true,
    "items": 10,
    "kept": 10
-  },
-  {
-   "name": "Jacobin",
-   "url": "https://jacobin.com/feed/",
-   "ok": true,
-   "items": 20,
-   "kept": 0
   },
   {
    "name": "Jacobin (DE)",
@@ -151,6 +136,13 @@
    "ok": true,
    "items": 75,
    "kept": 9
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 6
   },
   {
    "name": "Nature – Climate change",
@@ -216,6 +208,13 @@
    "kept": 0
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 9
+  },
+  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
@@ -227,7 +226,7 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 6
+   "kept": 8
   },
   {
    "name": "Yale Climate Connections",

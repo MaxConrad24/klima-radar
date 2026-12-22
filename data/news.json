@@ -1,7 +1,145 @@
 {
- "updated": "2026-12-22T17:57:45.867212+00:00",
- "count": 223,
+ "updated": "2026-12-22T21:57:17.045871+00:00",
+ "count": 224,
  "items": [
+  {
+   "id": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous …",
+   "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
+   "published": "2026-12-22T21:41:13+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns",
+   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+   "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22195332/Amanda_Magnani_-9-768x512.jpg",
+   "published": "2026-12-22T21:15:13+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection",
+   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+   "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22210346/Kelp-1-Helen-Walne-768x512.jpg",
+   "published": "2026-12-22T21:08:05+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/climate-activists-can-help-unions-win-contracts-that-benefit-workers-and-earth",
+   "title": "Climate Activists Can Help Unions Win Contracts That Benefit Workers and Earth",
+   "url": "https://truthout.org/articles/climate-activists-can-help-unions-win-contracts-that-benefit-workers-and-earth/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "What if utility workers bargain not just for wages, but also for climate resilience and the clean energy transition?",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2176896388-1200x900.jpg",
+   "published": "2026-12-22T20:33:12+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/microplastics-are-changing-clouds-what-does-that-mean-for-a-warming-planet",
+   "title": "Microplastics Are Changing Clouds. What Does That Mean for a Warming Planet?",
+   "url": "https://truthout.org/articles/microplastics-are-changing-clouds-what-does-that-mean-for-a-warming-planet/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "The latest research into airborne microplastics grows more pressing as plastic production skyrockets.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2296604514-1200x900.jpg",
+   "published": "2026-12-22T20:12:23+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo",
+   "title": "Severe storm to cause major holiday disruption in the US",
+   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-22T19:30:55+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "title": "Small Solar Hits a Big Roadblock",
+   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
+   "published": "2026-12-22T18:46:37+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess",
+   "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-768x512.png",
+   "published": "2026-12-22T18:34:59+00:00",
+   "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
+   "published": "2026-12-22T18:31:08+00:00",
+   "first_seen": "2026-12-22T17:57:45.867212+00:00"
+  },
   {
    "id": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit",
    "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
@@ -196,22 +334,6 @@
    "summary": "The lake dropped to its lowest level ever in September 2026 before torrential rains partially refilled it.",
    "image": null,
    "published": "2026-12-22T11:59:00+00:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-   "published": "2026-12-22T10:57:52+00:00",
    "first_seen": "2026-12-22T17:57:45.867212+00:00"
   },
   {
@@ -805,7 +927,7 @@
   },
   {
    "id": "https://yaleclimateconnections.org/2026/12/el-calentamiento-de-los-mares-asesta-un-golpe-devastador-al-segundo-mayor-arrecife-de-barrera-del-mundo",
-   "title": "El calentamiento de los mares asesta un golpe devastador al segundo mayor arrecife de barrera del mundo.",
+   "title": "El calentamiento de los mares asesta un golpe devastador al segundo mayor arrecife de barrera del mundo",
    "url": "https://yaleclimateconnections.org/2026/12/el-calentamiento-de-los-mares-asesta-un-golpe-devastador-al-segundo-mayor-arrecife-de-barrera-del-mundo/",
    "source": "Yale Climate Connections",
    "lang": "en",
@@ -1927,112 +2049,6 @@
    "image": null,
    "published": "2026-12-18T21:48:48-08:00",
    "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests",
-   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-   "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181128/AP26352422258686-768x512.jpg",
-   "published": "2026-12-18T21:16:42+00:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods",
-   "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
-   "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru has recorded nearly 159,000 cases and at least 203 deaths …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18211242/AP26350757797910-1-768x512.jpg",
-   "published": "2026-12-18T21:14:22+00:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan",
-   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-   "url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into …",
-   "image": null,
-   "published": "2026-12-18T20:11:38+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs",
-   "title": "Congress’ long-awaited farm bill is filled with climate trade-offs",
-   "url": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The legislation invests in climate-resilient agriculture while preserving subsidies for farming practices that contribute to global warming.",
-   "image": null,
-   "published": "2026-12-18T19:04:40+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-   "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf …",
-   "image": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
-   "published": "2026-12-18T19:00:15+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises",
-   "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-   "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge; embankments collapse; and the hospital’s abandoned rooms go unused. …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18103006/galerazamba-saltworks-768x512.jpg",
-   "published": "2026-12-18T18:11:18+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations",
-   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-   "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations Fund for responding to Loss and Damage approved its first package of grants toward that end, voting …",
-   "image": null,
-   "published": "2026-12-18T18:11:07+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/i5qH2FnQBTs",
