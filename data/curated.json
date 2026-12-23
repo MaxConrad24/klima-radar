@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T11:30:00+01:00",
-  "lede": "Der Rekord-El-Niño erreicht seinen Höhepunkt, und Südamerika trägt die Folgen. In Ecuador sind bei Sturzfluten in der Küstenprovinz Manabí mindestens zwölf Menschen gestorben, seit August sind es landesweit mindestens 74. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand ausgerufen. Auch Peru meldet Erdrutsche und Krankheitsausbrüche. In Nordamerika sorgt eine blockierte Wetterlage mit ungewöhnlicher Wärme über Grönland und Nordkanada dafür, dass zu Weihnachten arktische Kaltluft bis an den Golf von Mexiko vordringt.\n\nNeue Forschung zeigt, wie tief die Veränderungen gehen. Baumringe aus Tasmanien rekonstruieren 2.000 Jahre Temperaturgeschichte und belegen, dass die Erwärmung seit den 1950er-Jahren das ganze Jahr betrifft. Das PIK zeigt, dass der Klimawandel Walddürren wie 2018 in Deutschland fast dreimal so häufig macht. Eine Studie in Nature Climate Change warnt, dass künstliche Intelligenz die globalen Emissionen bis 2040 um bis zu elf Prozent erhöhen könnte, wenn die Politik nicht gegensteuert.\n\nPolitisch richtet sich der Blick nach dem Scheitern von Antalya auf die COP32 in Addis Abeba, wo afrikanische Bewegungen lauter auftreten wollen. Eine Recherche der New York Times zeigt, wie Nationalstolz und Geopolitik die Hilfe bei Nepals Flutkatastrophe verzögerten, eine andere, wie sich Trump über einen Deal in Venezuela Zugriff auf Öl sichert. In Europa fällt die Bilanz gemischt aus: Österreichs Emissionen stagnieren trotz neuem Klimagesetz, Irland erhält für seine EU-Ratspräsidentschaft schlechte Umweltnoten, und in Deutschland halten Windinvestoren in Sachsen-Anhalt ihr Geld zurück.",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:35:00+01:00",
+  "lede": "Der Super-El-Niño zeigt in Südamerika seine tödliche Seite: In Peru begrub ein Erdrutsch an der Interozeanischen Fernstraße mindestens 23 Menschen, in Bolivien sind nach Überschwemmungen 35 Bergleute eingeschlossen. Gleichzeitig meldet die Karibik einen dramatischen Verlust am Mesoamerikanischen Barriereriff – fast die Hälfte der Korallen ist binnen zwei Jahren verschwunden.\n\nAus der Forschung kommen zwei Befunde, die für die Klimapolitik praktisch wichtig sind: Intakte Kronendächer bremsen die Erwärmung am europäischen Waldboden um mehr als ein Drittel – ein Argument für den Schutz alter Wälder. Und eine neue Studie warnt, dass Bodenmessungen allein nicht verlässlich belegen, wie viel CO₂ die beschleunigte Gesteinsverwitterung tatsächlich bindet – relevant für den boomenden Markt mit CO₂-Entnahmezertifikaten.\n\nPolitisch rückt der 30. Dezember näher: Dann gilt die EU-Entwaldungsverordnung nach zwei Verschiebungen endlich für große und mittlere Unternehmen. Analysen des Tages fragen außerdem, wie Klimagerechtigkeit in einer extrem ungleichen Welt aussehen kann und wie Gewerkschaften und Klimabewegung gemeinsam Tarifverträge für die Energiewende erkämpfen können.",
   "items": [
     {
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "source": "The Guardian / PNAS",
+      "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+      "url": "https://www.nature.com/articles/s41558-026-02824-5",
+      "source": "Nature Climate Change",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Ein internationales Team um Kathryn Allen von der University of Tasmania hat aus den Jahresringen von vier tasmanischen Nadelbaumarten, darunter Huon- und King-Billy-Kiefer, zwei getrennte Temperaturreihen über fast 2.000 Jahre erstellt: eine für den Sommer und eine für die Monate Juli bis Oktober. Die in PNAS veröffentlichten Daten zeigen, dass die Erwärmung seit den 1950er-Jahren in beiden Jahreszeiten auftritt. Laut den Forschenden könnte es mehr als 100.000 Jahre her sein, dass es in Australien so warm war wie heute.",
-      "why": "Lange Klimareihen von der Südhalbkugel sind selten. Diese zeigen, wie außergewöhnlich die heutige Erwärmung ist, während Australien gerade einen Rekord-Dezember erlebt."
+      "summary": "Die Studie untersucht, wie stark geschlossene Baumkronen den Waldboden in Europa vor der Erwärmung abschirmen. Laut den Autorinnen und Autoren erwärmt sich das Mikroklima unter ungestörten Kronendächern um mehr als ein Drittel langsamer als das Freiland. Störungen wie Kahlschlag oder Kronenverlust heben diesen Puffer auf.",
+      "why": "Zeigt, dass intakte Wälder für die Artenvielfalt am Boden ein Klimarefugium sind – ein starkes Argument gegen Auflichtung und Kahlschlag."
     },
     {
-      "title": "AI is worse for the climate than previously known, studies find",
-      "url": "https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/",
-      "source": "Yale Climate Connections / Nature Climate Change",
+      "title": "Soil signals alone do not reliably indicate carbon removal from enhanced rock weathering",
+      "url": "https://www.nature.com/articles/s43247-026-04308-y",
+      "source": "Communications Earth & Environment",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Eine neue Studie in Nature Climate Change kombiniert Expertenbefragungen mit einem integrierten Bewertungsmodell. Je nach Wachstum der KI und politischen Rahmenbedingungen könnten die kumulierten globalen CO₂-Emissionen bis 2040 um bis zu 11 Prozent über einem Szenario ohne KI liegen oder um 1,4 Prozent darunter. Dana Nuccitelli ordnet ein, dass neben dem Strombedarf der Rechenzentren vor allem weniger beachtete Effekte ins Gewicht fallen, etwa eine produktivere Öl- und Gasförderung durch KI.",
-      "why": "Die Ergebnisse zeigen, dass die Klimabilanz der KI vor allem von politischen Entscheidungen abhängt und nicht von technischem Fortschritt allein."
+      "summary": "Bei der beschleunigten Gesteinsverwitterung wird Gesteinsmehl auf Äcker gestreut, um CO₂ zu binden. Die Studie kommt zu dem Schluss, dass Messsignale im Boden allein kein verlässlicher Nachweis für die tatsächlich entzogene CO₂-Menge sind. Für eine glaubwürdige Bilanz brauche es zusätzliche Messungen entlang des weiteren Wasser- und Kohlenstoffwegs.",
+      "why": "Betrifft direkt die Glaubwürdigkeit von CO₂-Entnahmezertifikaten, die Unternehmen bereits in großem Stil kaufen."
     },
     {
-      "title": "Studie zu Waldumbau: Wie stark der Klimawandel die Dürre im Wald verstärkt",
-      "url": "https://taz.de/So-sehr-verstaerkt-der-Klimawandel-die-Duerre-im-Wald/!6236250/",
-      "source": "taz / Global Change Biology",
+      "title": "Microplastics are changing clouds — and possibly the climate",
+      "url": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Mikroplastik in der Atmosphäre kann als Keim für Wolkenbildung dienen und zugleich Sonnenlicht absorbieren. Grist erklärt den jungen Forschungsstand und warum die Netto-Wirkung auf das Klima noch unklar ist. Fest steht: Plastikverschmutzung reicht weit über Meere und Böden hinaus.",
+      "why": "Ein bislang kaum beachteter Faktor im Klimasystem, der Plastik- und Klimakrise miteinander verknüpft."
+    },
+    {
+      "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+      "source": "Mongabay / AP",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "In der Gemeinde San Gabán im Süden Perus verschüttete ein Erdrutsch Autos und Busse auf der Interozeanischen Fernstraße; mindestens 23 Menschen starben, darunter fünf Kinder. Die Behörden führen die Starkregen auf den außergewöhnlich kräftigen El Niño zurück. Peru hatte bereits zuvor wegen Überflutungen und einer Dengue-Welle den Notstand ausgerufen.",
+      "why": "Der Super-El-Niño 2026/27 fordert in Südamerika immer mehr Todesopfer – und der Höhepunkt wird erst für Dezember bis Februar erwartet."
+    },
+    {
+      "title": "Wetterphänomen El Niño in Bolivien: 35 Bergleute nach schweren Überschwemmungen eingeschlossen",
+      "url": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807/",
+      "source": "taz",
       "lang": "de",
-      "category": "wissenschaft",
-      "summary": "Forschende des Potsdam-Instituts für Klimafolgenforschung haben das Dürrejahr 2018 in einem Waldmodell mit rund 48.000 Stichprobenflächen einmal mit und einmal ohne Erderhitzung simuliert. Etwa 18 Tage Trockenstress gehen demnach auf den Klimawandel zurück, und Dürren dieser Stärke treten statt alle 384 nur noch etwa alle 143 Jahre auf. Der Umbau von Fichten- und Kiefernforsten zu Laubwald könnte das ausgleichen, aber nur, wenn jährlich fast dreimal so viel Fläche umgebaut würde wie heute.",
-      "why": "Die Studie beziffert, wie viel Anpassung im deutschen Wald nötig ist, und zeigt, dass Waldumbau ohne Klimaschutz nicht ausreicht."
+      "category": "extremwetter",
+      "summary": "Nach heftigen Überschwemmungen sitzen in Bolivien 35 Goldgräber in einer Mine fest. Die taz ordnet das Unglück in die Serie von El-Niño-Extremen in den Anden ein, die durch die Erderwärmung verschärft werden. Besonders gefährdet sind Menschen in informellen, schlecht gesicherten Arbeitsverhältnissen.",
+      "why": "Zeigt, wie Klimaextreme zuerst die Ärmsten und prekär Beschäftigten treffen."
     },
     {
-      "title": "At least 12 dead, many missing in Ecuador after flash flooding, landslides",
-      "url": "https://weather.com/2026/12/20/news/weather/ecuador-flash-flooding-landslides-deaths",
-      "source": "The Weather Channel",
+      "title": "‘Truly shocking’: Warming seas bring devastating blow to the world’s second-largest barrier reef",
+      "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
+      "source": "Yale Climate Connections",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Nach stundenlangem Starkregen haben Sturzfluten und Schlammlawinen am Freitag in San Vicente und Manta in der Küstenprovinz Manabí mindestens zwölf Menschen getötet, mehrere werden noch vermisst. Seit August sind in Ecuador mindestens 74 Menschen durch El-Niño-bedingte Unwetter gestorben, rund 142.000 sind betroffen. Die Regierung hat für alle 24 Provinzen einen 90-tägigen Notstand verhängt, und vielerorts fällt der Unterricht aus. Im benachbarten Peru starben bei einem Erdrutsch in Huancavelica mindestens 21 Menschen.",
-      "why": "Ecuador und Peru gehören zu den ersten Ländern, die den möglicherweise stärksten El Niño seit 1950 mit voller Wucht zu spüren bekommen."
+      "summary": "Das Mesoamerikanische Barriereriff in der Karibik hat in nur zwei Jahren fast die Hälfte seiner Korallenbedeckung verloren. Ursache sind wiederholte marine Hitzewellen, die Massenbleichen auslösten. Für Fischerei, Tourismus und Küstenschutz in Mexiko, Belize, Guatemala und Honduras ist das ein schwerer Schlag.",
+      "why": "Ein weiteres Großökosystem nähert sich unter der Erwärmung einem Kipppunkt."
     },
     {
-      "title": "Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays",
-      "url": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/",
-      "source": "Severe Weather Europe",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Über Nordkanada, Labrador und Grönland hat sich ein ungewöhnlich warmes Hoch festgesetzt und lenkt den Polarstrahlstrom weit nach Süden. Über die Weihnachtstage strömt deshalb arktische Kaltluft bis an die Golfküste. Für einen Korridor von Kansas bis Minnesota werden mehr als 25 Zentimeter Schnee und teils Blizzard-Bedingungen erwartet, im Südosten drohen schwere Gewitter, Tornados und Überschwemmungen.",
-      "why": "Das Muster aus Wärme im hohen Norden und Kälteeinbrüchen weiter südlich wird intensiv erforscht. Der Sturm trifft zudem die reisestärkste Woche des Jahres."
+      "title": "Der Klimawandel trifft auf eine sehr ungleiche Welt",
+      "url": "https://klimareporter.de/gesellschaft/der-klimawandel-trifft-auf-eine-sehr-ungleiche-welt",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "analyse",
+      "summary": "Der Beitrag argumentiert, dass Klimagerechtigkeit zweierlei verlangt: deutlich schnellere Emissionsminderung in den reichen Ländern und echte Unterstützung des Globalen Südens bei Anpassung sowie bei Verlusten und Schäden. Dabei gehe es nicht um Großzügigkeit, sondern um einen fairen Ausgleich für ungleich verteilte Verantwortung.",
+      "why": "Verbindet Klimakrise, globale Ungleichheit und die Finanzierungsfragen nach der gescheiterten COP31. (Meinungsbeitrag)"
     },
     {
-      "title": "Super El Niño 2027. The Real Trouble Is Just Beginning!",
-      "url": "https://www.youtube.com/watch?v=QG41v4VIoJs",
-      "source": "YouTube – Just Have a Think",
-      "lang": "en",
-      "category": "video",
-      "summary": "Dave Borlace gibt einen Überblick darüber, welche Folgen der außergewöhnlich starke El Niño 2026/27 bereits weltweit hat, von gestörten Fischereien im Pazifik über Korallenbleiche bis zur Dürre im Amazonasgebiet. Er erklärt außerdem, warum die schwersten Auswirkungen erst 2027 zu erwarten sind, wenn die im Ozean gespeicherte Wärme an die Atmosphäre abgegeben wird.",
-      "why": "Das Video ordnet die vielen Einzelmeldungen über Fluten, Dürren und Rekordtemperaturen verständlich in einen größeren Zusammenhang ein."
-    },
-    {
-      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-      "source": "New York Times",
+      "title": "Bargaining for Our Common Planet",
+      "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
+      "source": "Jacobin",
       "lang": "en",
       "category": "analyse",
-      "summary": "Die New York Times hat die Gletscherkatastrophe im Langtang-Gebiet vom August untersucht, bei der eine Eis- und Gerölllawine an der Grenze zu Tibet eine verheerende Flut auslöste. Laut der Recherche lehnte Nepal tagelang internationale Hilfe ab. China reagierte vor der Flut nicht auf eine Anfrage nach Informationen. Die Katastrophe gilt als die tödlichste ihrer Art in der Geschichte Nepals.",
-      "why": "Die Recherche zeigt, dass Klimarisiken im Hochgebirge erst durch fehlende grenzüberschreitende Zusammenarbeit und politische Eitelkeiten zur Katastrophe werden."
+      "summary": "Klimabewegung und Beschäftigte der fossilen Industrie stehen oft auf gegensätzlichen Seiten. Der Text zeigt am Beispiel des Versorgungssektors, wie beide gemeinsam Tarifverträge durchsetzen können, die gute Arbeit und Emissionsminderung verbinden. Die Energiewende wird so als Verteilungs- und Machtfrage verstanden.",
+      "why": "Ein Ansatz, der Klimapolitik und Klassenpolitik zusammendenkt statt gegeneinander auszuspielen. (Meinungsbeitrag)"
     },
     {
-      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "source": "New York Times",
+      "title": "EU Deforestation Regulation (EUDR)",
+      "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+      "source": "Europäische Kommission",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Die New York Times analysiert einen ungewöhnlichen Deal zwischen Präsident Trump und einem venezolanischen Milliardär. Er bringt die USA ihrem langjährigen Ziel näher, Kontrolle über ausländische Ölvorkommen auszuüben. Venezuela besitzt die größten nachgewiesenen Ölreserven der Welt.",
-      "why": "Der Fall zeigt, wie eng Machtpolitik und fossile Kapitalinteressen verflochten sind und wie sehr das der Klimapolitik entgegenläuft."
+      "category": "news",
+      "summary": "Ab dem 30. Dezember 2026 müssen große und mittlere Unternehmen nachweisen, dass Rinder, Kakao, Kaffee, Palmöl, Kautschuk, Soja und Holz, die sie in der EU verkaufen, nicht von entwaldeten Flächen stammen. Kleinst- und Kleinunternehmen folgen Mitte 2027. Die Verordnung war zuvor zweimal verschoben und abgeschwächt worden.",
+      "why": "Nach jahrelangem Ringen tritt eines der wichtigsten Instrumente gegen importierte Entwaldung in einer Woche in Kraft."
     },
     {
-      "title": "Nach dem Scheitern von Antalya: Die nächste Weltklimakonferenz kommt nach Afrika",
-      "url": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974/",
+      "title": "Grüner Zement aus Schleswig-Holstein: Saubere Öfen, schrumpfende Moore",
+      "url": "https://taz.de/Gruener-Zement-aus-Schleswig-Holstein/!6240528/",
       "source": "taz",
       "lang": "de",
       "category": "news",
-      "summary": "Die COP32 findet 2027 in Addis Abeba statt, und afrikanische Klimabewegungen wollen dort deutlich sichtbarer auftreten als im türkischen Antalya. Die afrikanische Verhandlungsgruppe fordert 120 Milliarden für die Anpassung an den Klimawandel, ein Thema, das in Antalya vertagt wurde. Oxfam schlägt vor, dafür extreme Vermögen, Privatjets und fossile Konzerngewinne zu besteuern. Parallel sollen Konferenzen zum Ausstieg aus fossilen Energien in Dublin und auf Tuvalu Fortschritte außerhalb der COP erzielen.",
-      "why": "Nach dem Scheitern von COP31 wird es entscheidend sein, ob die Stimmen der am stärksten Betroffenen bei der nächsten Konferenz mehr Gewicht bekommen."
+      "summary": "Der Bund fördert ein Zementwerk in Lägerdorf mit bis zu zwei Milliarden Euro, damit dort klimaneutraler Zement entsteht. Der BUND kritisiert, dass der dafür ausgeweitete Kreideabbau Moorwiesen und Lebensräume von Schwänen bedroht. Der Fall zeigt den Zielkonflikt zwischen Industrie-Dekarbonisierung und Naturschutz.",
+      "why": "Ein Schlüsselprojekt der deutschen Industrietransformation – mit ungelösten Folgen für Moore als Kohlenstoffspeicher."
     },
     {
-      "title": "Neue Prognose des Wegener Centers: Österreich muss Treibhausgase deutlich stärker reduzieren",
-      "url": "https://meinbezirk.at/steiermark/c-wirtschaft/oesterreich-muss-treibhausgase-deutlich-staerker-reduzieren_a9083199",
-      "source": "MeinBezirk / Wegener Center Graz",
-      "lang": "de",
-      "category": "news",
-      "summary": "Laut einer Prognose des Wegener Centers der Universität Graz stößt Österreich 2026 rund 67,4 Millionen Tonnen CO₂-Äquivalente aus, ein halbes Prozent mehr als im Vorjahr. In den Sektoren außerhalb des EU-Emissionshandels liegt das Land über seiner Obergrenze. Um das Ziel für 2027 zu erreichen, müssten die Emissionen dort um rund acht Prozent sinken. Das neue Klimagesetz sieht Klimaneutralität bis 2040 vor, enthält aber eine Klausel, nach der die Ziele in Krisenzeiten angepasst werden können.",
-      "why": "Das Beispiel zeigt, wie weit Klimaziele und tatsächliche Emissionen in Europa auseinanderliegen, auch wenn es ein neues Klimagesetz gibt."
-    },
-    {
-      "title": "Energiepaket ohne Impulse, Sachsen-Anhalt ohne Windinvestoren und Mieterstrom ohne sichere Vergütung",
-      "url": "https://klimareporter.de/strom/energiepaket-ohne-impulse-sachsen-anhalt-ohne-windinvestoren-und-mieterstrom-ohne-sichere-verguetung",
-      "source": "Klimareporter°",
-      "lang": "de",
-      "category": "news",
-      "summary": "Im Wochenkommentar bilanziert Carolin Dähling von Green Planet Energy, dass das Energiepaket der Bundesregierung kaum Impulse setzt. Außer beim Solarausbau werden fast alle Ziele verfehlt. In Sachsen-Anhalt halten Windprojektierer seit dem Regierungswechsel ihre Investitionen zurück. Beim Mieterstrom bremsen Bürokratie und unsichere Vergütung, und für die Wärmewende fordert sie einen klaren Abschied von Öl und Gas, der sozial gerecht gestaltet wird.",
-      "why": "Die Bilanz zeigt, dass die Energiewende in Deutschland politisch an Schwung verliert und die Kosten vor allem Mieterinnen und Mieter treffen. (Meinungsbeitrag)"
-    },
-    {
-      "title": "Ireland ‘could have done more’ for environment during EU presidency",
-      "url": "https://www.irishtimes.com/environment/2026/12/21/ireland-could-have-done-more-for-environment-during-eu-presidency/",
-      "source": "The Irish Times",
+      "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
+      "url": "https://grist.org/language/antonio-guterres-un-shakespeare-climate-global-boiling/",
+      "source": "Grist",
       "lang": "en",
       "category": "news",
-      "summary": "Das Europäische Umweltbüro (EEB), ein Netzwerk von 190 Umweltorganisationen, beurteilt Irlands EU-Ratspräsidentschaft kritisch: Die Bemühungen seien gemischt, die Ergebnisse negativ. Dublin habe die Abschwächung der Vogelschutz- und Habitatrichtlinie vorangetrieben und Kürzungen im nächsten EU-Haushalt mitgetragen, die Geld für Umwelt und nachhaltige Landwirtschaft streichen. Lob gibt es für die Gesprächsbereitschaft gegenüber Umweltverbänden.",
-      "why": "Die Bilanz passt zum allgemeinen Rückbau des Green Deal in der EU, bei dem der Naturschutz zunehmend unter Druck gerät."
+      "summary": "Zum Ende seiner Amtszeit blickt Grist auf die Klimasprache von UN-Generalsekretär António Guterres zurück – von „globalem Sieden“ bis zum „Highway zur Klimahölle“. Der Text rekonstruiert, wie solche Formulierungen entstanden und warum sie weltweit Schlagzeilen machten. Offen bleibt, wer die Klima-Stimme der UN künftig sein wird.",
+      "why": "Mit Guterres’ Abgang verliert die internationale Klimapolitik ihren lautesten Mahner – während die Nachfolge noch blockiert ist."
+    },
+    {
+      "title": "Solar for trucks?",
+      "url": "https://www.youtube.com/shorts/eY-deeJkCT8",
+      "source": "DW Planet A (YouTube)",
+      "lang": "en",
+      "category": "video",
+      "summary": "Das Kurzvideo von DW Planet A stellt Solarmodule auf Lkw und Anhängern vor. Sie können Kühlaggregate und Bordelektronik versorgen und so Diesel einsparen. Ein kleiner, aber konkreter Baustein für einen der schmutzigsten Verkehrssektoren.",
+      "why": "Kompakte Einordnung einer praktischen Klimaschutz-Technik im Güterverkehr."
     }
   ]
 }
