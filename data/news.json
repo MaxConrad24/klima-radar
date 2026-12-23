@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-23T17:53:49.351047+00:00",
- "count": 227,
+ "updated": "2026-12-23T21:55:59.247394+00:00",
+ "count": 231,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
+   "title": "Administration Sends Money Meant For Blue-State Water Projects to Florida",
+   "url": "https://www.nytimes.com/2026/12/23/climate/water-blue-states-everglades-trump-army.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Democratic lawmakers blasted the shift of hundreds of millions to an Everglades restoration project just after Congress adjourned for the year.",
+   "image": "https://static01.nyt.com/images/2026/12/23/climate/23cli-water/23cli-water-mediumSquareAt3X.jpg",
+   "published": "2026-12-23T20:58:55+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=_GT4cXYOum8",
+   "title": "Imagining a world without America",
+   "url": "https://www.youtube.com/watch?v=_GT4cXYOum8",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Take back your personal data with Incogni! Use code SIMONCLARK at the link below and get 60% off annual plans: https://incogni.com/simonclark Finally time to put that PhD to good use. A new era for my work! Check out @Planet_Factory! With thanks (and apologies) to @SebastianLague Check out the code yourself here: …",
+   "image": "https://i4.ytimg.com/vi/_GT4cXYOum8/hqdefault.jpg",
+   "published": "2026-12-23T20:41:13+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
+  },
+  {
+   "id": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088",
+   "title": "Klima: Wohin mit dem CO₂?",
+   "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088/",
+   "source": "Süddeutsche – Wissen",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Manche Treibhausgas-Emissionen werden sich nie vermeiden lassen – das Kohlendioxid muss gespeichert werden. Was das für Deutschland heißt.",
+   "image": null,
+   "published": "2026-12-23T19:04:00+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support",
+   "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
+   "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal land-swap bill designed to benefit the company. Board members of the Signal Peak Community …",
+   "image": null,
+   "published": "2026-12-23T19:00:00+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
+  },
   {
    "id": "https://klimareporter.de/strom/quaschning-erklaert-solare-wirkungsgrad-erfolge",
    "title": "Quaschning erklärt: Solare Wirkungsgrad-Erfolge",
@@ -562,6 +622,36 @@
    "image": null,
    "published": "2026-12-23T00:00:00+00:00",
    "first_seen": "2026-12-23T17:53:49.351047+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-80946-2",
+   "title": "Indo-Pacific ocean heat transport lessens Atlantic Meridional overturning circulation effect on tropical rainfall",
+   "url": "https://www.nature.com/articles/s41467-026-80946-2",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41586-026-11573-6",
+   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "url": "https://www.nature.com/articles/s41586-026-11573-6",
+   "source": "Nature",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+   "image": null,
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T21:55:59.247394+00:00"
   },
   {
    "id": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains",
@@ -2262,22 +2352,6 @@
    "first_seen": "2026-12-19T20:15:32.315270+00:00"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o",
-   "title": "Wales' longest drought in 20 years comes to an end",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Parts of the country were under drought status for a total of 148 days.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f35f/live/140d04c0-fd29-11f1-857b-116d6e26972c.png",
-   "published": "2026-12-19T19:17:14+00:00",
-   "first_seen": "2026-12-19T20:15:32.315270+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
    "title": "Is AI Killing YouTube?",
    "url": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
@@ -3425,21 +3499,6 @@
    "image": null,
    "published": "2026-12-10T03:00:00+00:00",
    "first_seen": "2026-12-10T06:53:35.593102+00:00"
-  },
-  {
-   "id": "https://truthout.org/video/climate-scholar-speaks-out-after-being-deported-by-france-and-barred-from-the-uk",
-   "title": "Climate Scholar Speaks Out After Being Deported by France and Barred From the UK",
-   "url": "https://truthout.org/video/climate-scholar-speaks-out-after-being-deported-by-france-and-barred-from-the-uk/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "“This is part of a slide into ever more authoritarian politics in Europe and beyond,” says Andreas Malm.",
-   "image": "https://truthout.org/app/uploads/2026/12/SEG3-guest-split3-1200x900.jpg",
-   "published": "2026-12-09T19:53:19+00:00",
-   "first_seen": "2026-12-10T01:29:41.547957+00:00"
   }
  ]
 }

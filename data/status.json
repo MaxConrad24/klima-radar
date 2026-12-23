@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:53:49.351047+00:00",
+ "updated": "2026-12-23T21:55:59.247394+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -10,14 +10,6 @@
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
-   "name": "Le Monde diplomatique (EN)",
-   "url": "https://mondediplo.com/backend",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "URLError: <urlopen error timed out>"
-  },
-  {
    "name": "NASA Earth Observatory – Natural Hazards",
    "url": "https://earthobservatory.nasa.gov/feeds/natural-hazards.rss",
    "ok": false,
@@ -26,27 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 41,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -133,6 +109,13 @@
    "kept": 7
   },
   {
+   "name": "Le Monde diplomatique (EN)",
+   "url": "https://mondediplo.com/backend",
+   "ok": true,
+   "items": 10,
+   "kept": 0
+  },
+  {
    "name": "Mongabay",
    "url": "https://news.mongabay.com/feed/",
    "ok": true,
@@ -151,7 +134,14 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 7
+   "kept": 8
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 4
   },
   {
    "name": "Nature – Climate change",
@@ -164,8 +154,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 44,
-   "kept": 13
+   "items": 45,
+   "kept": 14
   },
   {
    "name": "RealClimate",
@@ -214,7 +204,14 @@
    "url": "https://rss.sueddeutsche.de/rss/Wissen",
    "ok": true,
    "items": 15,
-   "kept": 0
+   "kept": 1
+  },
+  {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 10
   },
   {
    "name": "The Guardian – Climate crisis",
@@ -228,7 +225,7 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Yale Climate Connections",
@@ -298,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
