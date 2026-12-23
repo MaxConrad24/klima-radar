@@ -1,10 +1,146 @@
 {
- "updated": "2026-12-22T21:57:17.045871+00:00",
- "count": 224,
+ "updated": "2026-12-23T09:51:40.757118+00:00",
+ "count": 218,
  "items": [
   {
+   "id": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy",
+   "title": "California Governor Gavin Newsom’s complicated climate legacy",
+   "url": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Over the last eight years, California deployed record amounts of clean energy and millions of EVs, even as high gas prices and political headwinds challenged its climate ambitions.",
+   "image": null,
+   "published": "2026-12-23T09:45:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood",
+   "title": "Congress sped up permitting. Fishing communities fear for their livelihood.",
+   "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "From Alaska to New England, fishers worry BAAJA will limit their ability to protect the waters they depend on.",
+   "image": null,
+   "published": "2026-12-23T09:30:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807",
+   "title": "Wetterphänomen El Niño in Bolivien: 35 Bergleute nach schweren Überschwemmungen eingeschlossen",
+   "url": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Der Klimawandel verschärft die Folgen extremer Wetterereignisse: In Bolivien sind 35 Goldgräber nach Überschwemmungen eingeschlossen. mehr...",
+   "image": "https://taz.de/picture/8944593/948/42814312.jpeg",
+   "published": "2026-12-23T09:19:00+01:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom",
+   "title": "How this monster El Niño is scrambling the animal kingdom",
+   "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Record ocean temperatures are redrawing the boundaries of where wildlife can live. It’s a preview of the changes that climate change will bring.",
+   "image": null,
+   "published": "2026-12-23T09:15:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change",
+   "title": "How climate change is helping trees fight climate change",
+   "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
+   "source": "Grist",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "New research finds that photosynthesis rates jumped by roughly 25 percent last century as CO2 pollution skyrocketed.",
+   "image": null,
+   "published": "2026-12-23T09:00:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed",
+   "title": "EU antideforestation law goes into effect — finally",
+   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22175644/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal_resized-768x512.jpg",
+   "published": "2026-12-23T08:59:07+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://www.severe-weather.eu/long-range-2/january-2027-forecast-stratospheric-warming-polar-vortex-disruption-cold-signals-united-states-canada-europe-fa",
+   "title": "January 2027 Forecast: A Mild Start Before Stratospheric Warming Disrupts the Polar Vortex",
+   "url": "https://www.severe-weather.eu/long-range-2/january-2027-forecast-stratospheric-warming-polar-vortex-disruption-cold-signals-united-states-canada-europe-fa/",
+   "source": "Severe Weather Europe",
+   "lang": "en",
+   "category": "extremwetter",
+   "tags": [
+    "extremwetter"
+   ],
+   "summary": "The Super El Niño shows strong control of the weather pattern as January 2027 begins, with a mild start across much of the United States ... Read more The post January 2027 Forecast: A Mild Start Before Stratospheric Warming Disrupts the Polar Vortex by author Andrej Flis appeared first on Severe Weather Europe .",
+   "image": null,
+   "published": "2026-12-23T08:47:39+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://theecologist.org/2026/dec/23/were-pumped",
+   "title": "'We're pumped!'",
+   "url": "https://theecologist.org/2026/dec/23/were-pumped",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "'We're pumped!' Channel News brendan 23rd December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-23T08:20:19+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+   "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+   "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. The chiffchaff is a small, migratory, …",
+   "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=140&quality=85&auto=format&fit=max&s=892c5adf1148b36f31c88ad6b8b15953",
+   "published": "2026-12-23T08:00:28+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
    "id": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
    "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
    "source": "The Guardian – Climate crisis",
    "lang": "en",
@@ -13,10 +149,132 @@
     "news",
     "extremwetter"
    ],
-   "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous …",
-   "image": "https://i.guim.co.uk/img/media/436f73db81401d53ad4e959171eea4c380a946fe/63_0_1890_1512/master/1890.jpg?width=140&quality=85&auto=format&fit=max&s=00040a1ed0d904add488057600daeec7",
-   "published": "2026-12-22T21:41:13+00:00",
+   "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern …",
+   "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&quality=85&auto=format&fit=max&s=fbf89a6a6d776353ea3ea33af0664248",
+   "published": "2026-12-23T06:42:29+00:00",
    "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
+   "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The year is done! Thank goodness! So what were the most guano-adjacent bits? Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
+   "image": "https://i.guim.co.uk/img/media/2a7216fe49f1c3cd72bfc73050186165ec471390/0_97_632_506/master/632.jpg?width=140&quality=85&auto=format&fit=max&s=0dd8a8ec379daf8075bf00c9d08bbfb6",
+   "published": "2026-12-23T05:44:35+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi",
+   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-768x512.jpg",
+   "published": "2026-12-23T03:00:21+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue",
+   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
+   "published": "2026-12-23T02:41:29+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season",
+   "title": "The hazy supply chain behind Chiang Mai’s smoke season",
+   "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years, Thailand’s northern capital Chiang Mai has …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o-768x512.jpg",
+   "published": "2026-12-23T02:25:35+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge",
+   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
+   "url": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive areas. Satellite image analysis found that …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22094500/peatland-deforestation-in-west-kalimantan-768x512.jpg",
+   "published": "2026-12-23T01:50:33+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04272-7",
+   "title": "Divergent hydroclimate responses to natural and anthropogenic warming in the continental United States",
+   "url": "https://www.nature.com/articles/s43247-026-04272-7",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04352-8",
+   "title": "Assessing the climate drivers of global electricity demand",
+   "url": "https://www.nature.com/articles/s43247-026-04352-8",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-23T00:00:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains",
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often narrow road linking Peru’s coast to cities in …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22221317/AP23038644332181-768x512.jpg",
+   "published": "2026-12-22T22:56:18+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns",
@@ -93,6 +351,21 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
    "published": "2026-12-22T19:30:55+00:00",
    "first_seen": "2026-12-22T21:57:17.045871+00:00"
+  },
+  {
+   "id": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
+   "title": "Bargaining for Our Common Planet",
+   "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
+   "source": "Jacobin",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Climate activists and fossil fuel workers have often been at odds. But in the utility sector, we can jointly win contracts that are good for workers and the planet.",
+   "image": "https://media.jacobin.com/images/2026/12/905466181336.jpg",
+   "published": "2026-12-22T18:57:58.956758+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
   },
   {
    "id": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
@@ -502,6 +775,21 @@
    "first_seen": "2026-12-22T17:57:45.867212+00:00"
   },
   {
+   "id": "https://theecologist.org/2026/dec/22/rosebank-marine-pollution-fears",
+   "title": "Rosebank marine pollution fears",
+   "url": "https://theecologist.org/2026/dec/22/rosebank-marine-pollution-fears",
+   "source": "The Ecologist",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Rosebank marine pollution fears Channel News brendan 22nd December 2026 Teaser Media",
+   "image": null,
+   "published": "2026-12-22T07:00:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
    "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
    "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
@@ -607,6 +895,21 @@
    "first_seen": "2026-12-22T17:57:45.867212+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s43247-026-04308-y",
+   "title": "Soil signals alone do not reliably indicate carbon removal from enhanced rock weathering",
+   "url": "https://www.nature.com/articles/s43247-026-04308-y",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-22T00:00:00+00:00",
+   "first_seen": "2026-12-23T09:51:40.757118+00:00"
+  },
+  {
    "id": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
    "title": "One Way to Get a Climate Grant Back: Call It Something Else",
    "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
@@ -692,7 +995,7 @@
    "tags": [
     "news"
    ],
-   "summary": "Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really excited,” said Cade Kistler of Mobile Baykeeper. “That’s a big victory for our oyster …",
+   "summary": "This story was updated on Dec. 22, 2026 to include comments from U.S. Sen. Katie Britt. Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really …",
    "image": null,
    "published": "2026-12-21T20:08:48+00:00",
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
@@ -1360,7 +1663,7 @@
     "news"
    ],
    "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
    "published": "2026-12-20T20:59:44+00:00",
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
   },
@@ -1807,52 +2110,6 @@
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/nukleare-luftschloesser",
-   "title": "Nukleare Luftschlösser",
-   "url": "https://klimareporter.de/strom/nukleare-luftschloesser",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Frankreich will bis zu 20 neue AKW bauen – tatsächlich? Der Energieweg im Nachbarland bleibt teuer und riskant.",
-   "image": null,
-   "published": "2026-12-19T08:03:45+01:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The …",
-   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
-   "published": "2026-12-19T06:49:56+00:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "title": "Iran War Could Usher in a New Energy World Order",
-   "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-   "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-19T05:13:49+00:00",
-   "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
    "title": "A 35‐year Satellite‐Constrained Estimate of Stratospheric Water Vapor Radiative Forcing From Methane Oxidation",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
@@ -1913,36 +2170,6 @@
    "image": null,
    "published": "2026-12-19T04:13:31-08:00",
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-   "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-   "url": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
-   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
-   "published": "2026-12-19T02:17:18+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk",
-   "title": "Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays",
-   "url": "https://www.severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/",
-   "source": "Severe Weather Europe",
-   "lang": "en",
-   "category": "extremwetter",
-   "tags": [
-    "extremwetter"
-   ],
-   "summary": "The primary driver behind this sharp holiday week pattern flip is an intense high-latitude dipole pattern. An exceptionally strong warm anomaly is building across northern ... Read more The post Christmas Winter Storm Arabella Targets the United States: Major Arctic Cold Outbreak Plunges South For Holidays by author …",
-   "image": null,
-   "published": "2026-12-19T01:03:47+00:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
   },
   {
    "id": "https://www.nature.com/articles/s43247-026-04265-6",
@@ -2019,21 +2246,6 @@
    "image": null,
    "published": "2026-12-18T22:41:41-08:00",
    "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase",
-   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
-   "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public. Starting in the new year, APS will be able to raise its rates for …",
-   "image": null,
-   "published": "2026-12-18T22:11:38+00:00",
-   "first_seen": "2026-12-19T09:04:29.973783+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
@@ -2250,13 +2462,13 @@
    "id": "https://www.nature.com/articles/s41558-026-02812-9",
    "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
    "url": "https://www.nature.com/articles/s41558-026-02812-9",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02812-9 Data centres’ race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins. We call for demand-oriented management of artificial intelligence infrastructure that enables policymakers to …",
    "image": null,
    "published": "2026-12-18T00:00:00+00:00",
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
@@ -2610,66 +2822,6 @@
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
   },
   {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
-   "title": "Climate shifts on the Chinese Loess Plateau modulate Yellow River sediment load",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-16T08:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
-   "title": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-16T08:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei7816?af=R",
-   "title": "Atmospheric nanochar: A distinct form of brown and black carbon",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei7816?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-16T08:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej1957?af=R",
-   "title": "Biogeographic constraints structure ecological interaction outcomes across island ecosystems",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej1957?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-16T08:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
    "title": "Oil recruitment pipelines shut off",
    "url": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
@@ -2713,232 +2865,6 @@
    "image": null,
    "published": "2026-12-16T02:27:42-08:00",
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02793-9",
-   "title": "Artificial intelligence drives divergent emission futures",
-   "url": "https://www.nature.com/articles/s41558-026-02793-9",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02793-9 Artificial intelligence could reshape emissions in many ways yet estimates of this are absent in most climate futures. Using expert elicitation and an integrated assessment model, researchers estimate the range of such impacts by …",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02818-3",
-   "title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
-   "url": "https://www.nature.com/articles/s41558-026-02818-3",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Nature Climate Change, Published online: 16 December 2026; doi:10.1038/s41558-026-02818-3 Marine heatwaves (MHWs) are typically considered in terms of duration and intensity, yet their spatial structure influences the impacts of these events. This work shows improved representation of mesoscale dynamics in …",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-79964-x",
-   "title": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot",
-   "url": "https://www.nature.com/articles/s41467-026-79964-x",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04035-6",
-   "title": "The UN is in turmoil — here’s how that could harm science",
-   "url": "https://www.nature.com/articles/d41586-026-04035-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-79916-5",
-   "title": "Large volcanic eruption at the onset of the Younger Dryas constrained by Greenland ice cores",
-   "url": "https://www.nature.com/articles/s41467-026-79916-5",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03982-4",
-   "title": "The UN loses a science-focused leader at a time of peril",
-   "url": "https://www.nature.com/articles/d41586-026-03982-4",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s principles.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-80562-0",
-   "title": "Rising heat under climate change undermines progress in reducing child mortality",
-   "url": "https://www.nature.com/articles/s41467-026-80562-0",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04076-x",
-   "title": "Tyres on the road going round and round darken distant ice and snow",
-   "url": "https://www.nature.com/articles/d41586-026-04076-x",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11446-y",
-   "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
-   "url": "https://www.nature.com/articles/s41586-026-11446-y",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04075-y",
-   "title": "Light from a lonely planet hints at a trio of exomoons",
-   "url": "https://www.nature.com/articles/d41586-026-04075-y",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03701-z",
-   "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-   "url": "https://www.nature.com/articles/d41586-026-03701-z",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdysozoans, such as arthropods and …",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03856-9",
-   "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
-   "url": "https://www.nature.com/articles/d41586-026-03856-9",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03856-9 The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11430-6",
-   "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
-   "url": "https://www.nature.com/articles/s41586-026-11430-6",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11426-2",
-   "title": "A shortcut in Atlantic overturning",
-   "url": "https://www.nature.com/articles/s41586-026-11426-2",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11371-0",
-   "title": "Neglected carbon leakage across global metal recycling supply chains",
-   "url": "https://www.nature.com/articles/s41586-026-11371-0",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11371-0 Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.",
-   "image": null,
-   "published": "2026-12-16T00:00:00+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
   },
   {
    "id": "https://truthout.org/articles/los-angeles-wildfires-unleashed-toxic-forever-chemicals-harvard-study-finds",
@@ -3375,21 +3301,6 @@
    "summary": "The case for regenerative smallholder farming Channel Comment brendan 9th December 2026 Teaser Media",
    "image": null,
    "published": "2026-12-09T12:15:26+00:00",
-   "first_seen": "2026-12-09T16:28:21.711347+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
-   "title": "Temprate rainforests and intemperate climates",
-   "url": "https://theecologist.org/2026/dec/09/temprate-rainforests-and-intemperate-climates",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Temprate rainforests and intemperate climates Channel News brendan 9th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-09T07:00:00+00:00",
    "first_seen": "2026-12-09T16:28:21.711347+00:00"
   }
  ]
