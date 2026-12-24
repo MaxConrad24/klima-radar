@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:55:59.247394+00:00",
+ "updated": "2026-12-24T10:10:49.406155+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,11 +18,19 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
-   "items": 41,
-   "kept": 5
+   "items": 42,
+   "kept": 6
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -36,7 +44,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Common Dreams",
@@ -71,7 +79,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 57,
-   "kept": 15
+   "kept": 12
   },
   {
    "name": "Grist",
@@ -134,14 +142,7 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 8
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": true,
-   "items": 8,
-   "kept": 4
+   "kept": 7
   },
   {
    "name": "Nature – Climate change",
@@ -154,8 +155,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 45,
-   "kept": 14
+   "items": 43,
+   "kept": 13
   },
   {
    "name": "RealClimate",
@@ -169,7 +170,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
    "ok": true,
    "items": 42,
-   "kept": 3
+   "kept": 0
   },
   {
    "name": "Science Advances",
@@ -211,7 +212,7 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "The Guardian – Climate crisis",
