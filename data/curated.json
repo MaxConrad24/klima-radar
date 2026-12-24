@@ -1,115 +1,106 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:35:00+01:00",
-  "lede": "Der Super-El-Niño zeigt in Südamerika seine tödliche Seite: In Peru begrub ein Erdrutsch an der Interozeanischen Fernstraße mindestens 23 Menschen, in Bolivien sind nach Überschwemmungen 35 Bergleute eingeschlossen. Gleichzeitig meldet die Karibik einen dramatischen Verlust am Mesoamerikanischen Barriereriff – fast die Hälfte der Korallen ist binnen zwei Jahren verschwunden.\n\nAus der Forschung kommen zwei Befunde, die für die Klimapolitik praktisch wichtig sind: Intakte Kronendächer bremsen die Erwärmung am europäischen Waldboden um mehr als ein Drittel – ein Argument für den Schutz alter Wälder. Und eine neue Studie warnt, dass Bodenmessungen allein nicht verlässlich belegen, wie viel CO₂ die beschleunigte Gesteinsverwitterung tatsächlich bindet – relevant für den boomenden Markt mit CO₂-Entnahmezertifikaten.\n\nPolitisch rückt der 30. Dezember näher: Dann gilt die EU-Entwaldungsverordnung nach zwei Verschiebungen endlich für große und mittlere Unternehmen. Analysen des Tages fragen außerdem, wie Klimagerechtigkeit in einer extrem ungleichen Welt aussehen kann und wie Gewerkschaften und Klimabewegung gemeinsam Tarifverträge für die Energiewende erkämpfen können.",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:25:00+01:00",
+  "lede": "Am Heiligabend zeigt sich, wie weit die Folgen des Rekord-El-Niño reichen: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, in Peru sind Tausende Seelöwen und Seevögel verendet, in Botswana starben Elefanten an Wassermangel. In den USA trifft ein gewaltiges Sturmsystem mit Blizzards, Tornadogefahr und Starkregen ausgerechnet auf den verkehrsreichsten Reisetag vor Weihnachten.\n\nAus der Forschung kommt ein neuer, beunruhigender Rückkopplungseffekt: Hamburger Forschende zeigen in Nature Geoscience, dass sich mächtige Gewitterwolken in den Tropen mit der Erwärmung vom Tag in die Nacht verlagern – tagsüber fehlt dann ihr kühlender Schatten. Eine zweite Studie findet, dass Bäume im 20. Jahrhundert rund ein Viertel mehr Photosynthese betrieben – was aber nicht automatisch mehr dauerhaft gespeicherten Kohlenstoff bedeutet.\n\nPolitisch fällt die Jahresbilanz ernüchternd aus: 1,5 Grad überschritten, die COP31 ohne Abschlussdokument, dafür Wählerinnen und Wähler, die in den USA gegen die Klimapolitik der Regierung stimmten. Dänemark hält dagegen, dass ehrgeizige Klimaziele der Wirtschaft nicht schaden, während in Deutschland die Debatte um CO₂-Speicherung und eine krisenfeste Gasversorgung weitergeht. Eine Recherche aus Guatemala zeigt zudem, wie der Plastikmüll reicher Länder im Globalen Süden verbrannt wird.",
   "items": [
     {
-      "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
-      "url": "https://www.nature.com/articles/s41558-026-02824-5",
-      "source": "Nature Climate Change",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Die Studie untersucht, wie stark geschlossene Baumkronen den Waldboden in Europa vor der Erwärmung abschirmen. Laut den Autorinnen und Autoren erwärmt sich das Mikroklima unter ungestörten Kronendächern um mehr als ein Drittel langsamer als das Freiland. Störungen wie Kahlschlag oder Kronenverlust heben diesen Puffer auf.",
-      "why": "Zeigt, dass intakte Wälder für die Artenvielfalt am Boden ein Klimarefugium sind – ein starkes Argument gegen Auflichtung und Kahlschlag."
-    },
-    {
-      "title": "Soil signals alone do not reliably indicate carbon removal from enhanced rock weathering",
-      "url": "https://www.nature.com/articles/s43247-026-04308-y",
-      "source": "Communications Earth & Environment",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Bei der beschleunigten Gesteinsverwitterung wird Gesteinsmehl auf Äcker gestreut, um CO₂ zu binden. Die Studie kommt zu dem Schluss, dass Messsignale im Boden allein kein verlässlicher Nachweis für die tatsächlich entzogene CO₂-Menge sind. Für eine glaubwürdige Bilanz brauche es zusätzliche Messungen entlang des weiteren Wasser- und Kohlenstoffwegs.",
-      "why": "Betrifft direkt die Glaubwürdigkeit von CO₂-Entnahmezertifikaten, die Unternehmen bereits in großem Stil kaufen."
-    },
-    {
-      "title": "Microplastics are changing clouds — and possibly the climate",
-      "url": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate/",
-      "source": "Grist",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Mikroplastik in der Atmosphäre kann als Keim für Wolkenbildung dienen und zugleich Sonnenlicht absorbieren. Grist erklärt den jungen Forschungsstand und warum die Netto-Wirkung auf das Klima noch unklar ist. Fest steht: Plastikverschmutzung reicht weit über Meere und Böden hinaus.",
-      "why": "Ein bislang kaum beachteter Faktor im Klimasystem, der Plastik- und Klimakrise miteinander verknüpft."
-    },
-    {
-      "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-      "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-      "source": "Mongabay / AP",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "In der Gemeinde San Gabán im Süden Perus verschüttete ein Erdrutsch Autos und Busse auf der Interozeanischen Fernstraße; mindestens 23 Menschen starben, darunter fünf Kinder. Die Behörden führen die Starkregen auf den außergewöhnlich kräftigen El Niño zurück. Peru hatte bereits zuvor wegen Überflutungen und einer Dengue-Welle den Notstand ausgerufen.",
-      "why": "Der Super-El-Niño 2026/27 fordert in Südamerika immer mehr Todesopfer – und der Höhepunkt wird erst für Dezember bis Februar erwartet."
-    },
-    {
-      "title": "Wetterphänomen El Niño in Bolivien: 35 Bergleute nach schweren Überschwemmungen eingeschlossen",
-      "url": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807/",
-      "source": "taz",
-      "lang": "de",
-      "category": "extremwetter",
-      "summary": "Nach heftigen Überschwemmungen sitzen in Bolivien 35 Goldgräber in einer Mine fest. Die taz ordnet das Unglück in die Serie von El-Niño-Extremen in den Anden ein, die durch die Erderwärmung verschärft werden. Besonders gefährdet sind Menschen in informellen, schlecht gesicherten Arbeitsverhältnissen.",
-      "why": "Zeigt, wie Klimaextreme zuerst die Ärmsten und prekär Beschäftigten treffen."
-    },
-    {
-      "title": "‘Truly shocking’: Warming seas bring devastating blow to the world’s second-largest barrier reef",
-      "url": "https://yaleclimateconnections.org/2026/12/truly-shocking-warming-seas-bring-devastating-blow-to-the-worlds-second-largest-barrier-reef/",
-      "source": "Yale Climate Connections",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Das Mesoamerikanische Barriereriff in der Karibik hat in nur zwei Jahren fast die Hälfte seiner Korallenbedeckung verloren. Ursache sind wiederholte marine Hitzewellen, die Massenbleichen auslösten. Für Fischerei, Tourismus und Küstenschutz in Mexiko, Belize, Guatemala und Honduras ist das ein schwerer Schlag.",
-      "why": "Ein weiteres Großökosystem nähert sich unter der Erwärmung einem Kipppunkt."
-    },
-    {
-      "title": "Der Klimawandel trifft auf eine sehr ungleiche Welt",
-      "url": "https://klimareporter.de/gesellschaft/der-klimawandel-trifft-auf-eine-sehr-ungleiche-welt",
+      "title": "Wolken wandern in die Nacht",
+      "url": "https://klimareporter.de/erdsystem/wolken-wandern-in-die-nacht",
       "source": "Klimareporter°",
       "lang": "de",
-      "category": "analyse",
-      "summary": "Der Beitrag argumentiert, dass Klimagerechtigkeit zweierlei verlangt: deutlich schnellere Emissionsminderung in den reichen Ländern und echte Unterstützung des Globalen Südens bei Anpassung sowie bei Verlusten und Schäden. Dabei gehe es nicht um Großzügigkeit, sondern um einen fairen Ausgleich für ungleich verteilte Verantwortung.",
-      "why": "Verbindet Klimakrise, globale Ungleichheit und die Finanzierungsfragen nach der gescheiterten COP31. (Meinungsbeitrag)"
+      "category": "wissenschaft",
+      "summary": "Ein Team um Jakob Deutloff und Stefan Bühler aus Hamburg zeigt in Nature Geoscience, dass sich hohe Gewitterwolken in den Tropen bei steigenden Temperaturen zunehmend in die Nachtstunden verlagern. Weil sie tagsüber seltener Schatten spenden, erreicht mehr Sonnenlicht die Oberfläche – die Forschenden beziffern den Effekt auf etwa 0,11 Watt pro Quadratmeter und Grad Erwärmung. Grundlage sind hochauflösende Simulationen, Satellitendaten seit 2000 und rekonstruierte Wetterdaten.",
+      "why": "Wolken gelten als größte Unsicherheit der Klimamodelle – hier wird eine bislang übersehene, die Erwärmung verstärkende Rückkopplung greifbar."
     },
     {
-      "title": "Bargaining for Our Common Planet",
-      "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
-      "source": "Jacobin",
-      "lang": "en",
-      "category": "analyse",
-      "summary": "Klimabewegung und Beschäftigte der fossilen Industrie stehen oft auf gegensätzlichen Seiten. Der Text zeigt am Beispiel des Versorgungssektors, wie beide gemeinsam Tarifverträge durchsetzen können, die gute Arbeit und Emissionsminderung verbinden. Die Energiewende wird so als Verteilungs- und Machtfrage verstanden.",
-      "why": "Ein Ansatz, der Klimapolitik und Klassenpolitik zusammendenkt statt gegeneinander auszuspielen. (Meinungsbeitrag)"
-    },
-    {
-      "title": "EU Deforestation Regulation (EUDR)",
-      "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
-      "source": "Europäische Kommission",
-      "lang": "en",
-      "category": "news",
-      "summary": "Ab dem 30. Dezember 2026 müssen große und mittlere Unternehmen nachweisen, dass Rinder, Kakao, Kaffee, Palmöl, Kautschuk, Soja und Holz, die sie in der EU verkaufen, nicht von entwaldeten Flächen stammen. Kleinst- und Kleinunternehmen folgen Mitte 2027. Die Verordnung war zuvor zweimal verschoben und abgeschwächt worden.",
-      "why": "Nach jahrelangem Ringen tritt eines der wichtigsten Instrumente gegen importierte Entwaldung in einer Woche in Kraft."
-    },
-    {
-      "title": "Grüner Zement aus Schleswig-Holstein: Saubere Öfen, schrumpfende Moore",
-      "url": "https://taz.de/Gruener-Zement-aus-Schleswig-Holstein/!6240528/",
-      "source": "taz",
-      "lang": "de",
-      "category": "news",
-      "summary": "Der Bund fördert ein Zementwerk in Lägerdorf mit bis zu zwei Milliarden Euro, damit dort klimaneutraler Zement entsteht. Der BUND kritisiert, dass der dafür ausgeweitete Kreideabbau Moorwiesen und Lebensräume von Schwänen bedroht. Der Fall zeigt den Zielkonflikt zwischen Industrie-Dekarbonisierung und Naturschutz.",
-      "why": "Ein Schlüsselprojekt der deutschen Industrietransformation – mit ungelösten Folgen für Moore als Kohlenstoffspeicher."
-    },
-    {
-      "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
-      "url": "https://grist.org/language/antonio-guterres-un-shakespeare-climate-global-boiling/",
+      "title": "How climate change is helping trees fight climate change",
+      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
       "source": "Grist",
       "lang": "en",
-      "category": "news",
-      "summary": "Zum Ende seiner Amtszeit blickt Grist auf die Klimasprache von UN-Generalsekretär António Guterres zurück – von „globalem Sieden“ bis zum „Highway zur Klimahölle“. Der Text rekonstruiert, wie solche Formulierungen entstanden und warum sie weltweit Schlagzeilen machten. Offen bleibt, wer die Klima-Stimme der UN künftig sein wird.",
-      "why": "Mit Guterres’ Abgang verliert die internationale Klimapolitik ihren lautesten Mahner – während die Nachfolge noch blockiert ist."
+      "category": "wissenschaft",
+      "summary": "Anhand von Kohlenstoff-Isotopen in Baumringen schätzt ein Team der Oregon State University, dass die globale Photosyntheserate zwischen 1901 und 2014 um etwa 25 Prozent gestiegen ist. Bäume nutzen Wasser effizienter, weil sie bei mehr CO₂ in der Luft ihre Spaltöffnungen weniger weit öffnen müssen. Die Forschenden betonen aber, dass mehr Photosynthese nicht automatisch mehr langfristig gespeicherten Kohlenstoff bedeutet.",
+      "why": "Zeigt, wie Wälder auf steigendes CO₂ reagieren – und warum man sich auf diesen Puffer angesichts von Dürren und Abholzung nicht verlassen darf."
     },
     {
-      "title": "Solar for trucks?",
-      "url": "https://www.youtube.com/shorts/eY-deeJkCT8",
+      "title": "How this monster El Niño is scrambling the animal kingdom",
+      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Rekordwarme Meere verschieben die Lebensräume vieler Arten: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, und eine dort nie dokumentierte Rochenart taucht auf. Gleichzeitig zählen Behörden in Peru über 10.000 tote Seelöwen und 7.000 tote Seevögel, in Botswana verendeten mehr als 40 Elefanten an Wassermangel. Fachleute sehen darin einen Vorgeschmack auf die Normalität einer wärmeren Welt.",
+      "why": "Macht sichtbar, wie der stärkste El Niño seit Messbeginn Ökosysteme auf mehreren Kontinenten gleichzeitig erschüttert."
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "source": "BBC",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Ein ausgedehntes Sturmsystem zieht über die USA: Im Zentrum des Landes gelten Blizzard-Warnungen, im Süden drohen Sturzfluten und Tornados. Hinter der Kaltfront stürzen die Temperaturen für Millionen Menschen ab, nachdem zuvor vielerorts Wärmerekorde möglich waren. Der Sturm fällt auf die Hauptreisezeit vor Weihnachten.",
+      "why": "Ein Beispiel für extreme Temperatursprünge und Wetterwechsel in einem Winter, der stark vom Super-El-Niño geprägt ist."
+    },
+    {
+      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Die Hurrikane Lala und Lowell haben in Hawaiʻi erstmals Auszahlungen aus einer parametrischen Riffversicherung ausgelöst – insgesamt 500.000 US-Dollar. Die Police der Nature Conservancy zahlt automatisch, sobald vereinbarte Windgeschwindigkeiten erreicht werden, ohne langwierige Schadensprüfung. Mit dem Geld befestigten Einsatzteams unter anderem rund 7.000 losgerissene Korallen wieder.",
+      "why": "Ein Praxistest dafür, ob Versicherungsmodelle Ökosysteme nach Klimaextremen schnell genug schützen können."
+    },
+    {
+      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Jahresrückblick bilanziert: Die UN bestätigte das Überschreiten der 1,5-Grad-Marke, der November lag erstmals über 2 Grad, und die COP31 in der Türkei endete ohne Einigung auf einen fossilen Ausstieg und ohne Abschlussdokument. Zugleich deutet der Text die US-Zwischenwahlen als Absage an die Politik der Regierung, getrieben auch von hohen Preisen und dem Ausbau von Rechenzentren.",
+      "why": "Ordnet ein Jahr ein, in dem physikalische Grenzen überschritten wurden und die internationale Klimadiplomatie ins Stocken geriet."
+    },
+    {
+      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Im dritten Teil der Serie „Prisoners of Plastic“ geht es um Guatemala, wo Plastikmüll mangels Infrastruktur offen verbrannt wird. Die Recherche zeigt, wie das Versprechen des Recyclings die Verantwortung von Herstellern verschleiert und die Gesundheits- und Umweltlasten auf ärmere Länder abwälzt. Betroffen sind vor allem Gemeinden ohne funktionierende Müllentsorgung.",
+      "why": "Verbindet Konsum- und Produktionsmodell des Nordens mit Umweltungerechtigkeit und Gesundheitskrisen im Globalen Süden."
+    },
+    {
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Dänemarks Klima- und Energieminister Lars Aagaard sagt, die Befürchtungen, ehrgeizige Klimaziele würden der Wirtschaft schaden, hätten sich nicht bestätigt. Er verweist auf nahezu rekordhohe Beschäftigung, Wachstum und eine niedrige Staatsverschuldung. Dänemark verfolgt nach eigener Darstellung eines der schärfsten nationalen Klimaziele weltweit.",
+      "why": "Ein Gegenargument zur verbreiteten Erzählung, Klimaschutz sei ein Wohlstandsrisiko – gerade jetzt, da Europa Klimaregeln lockert."
+    },
+    {
+      "title": "Klima: Wohin mit dem CO₂?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088/",
+      "source": "Süddeutsche Zeitung",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die SZ erklärt in einem multimedialen Projekt, warum sich manche Emissionen etwa aus Zement- oder Müllverbrennung kaum vermeiden lassen und das CO₂ deshalb abgeschieden und gespeichert werden soll. Im Mittelpunkt steht, welche Infrastruktur aus Leitungen und Speicherstätten Deutschland dafür bräuchte. Damit rückt das umstrittene CCS-Gesetz in den Fokus.",
+      "why": "CCS ist in Deutschland politisch umkämpft – bis hin zu einer Verfassungsbeschwerde gegen das CCS-Gesetz."
+    },
+    {
+      "title": "Wenn der Erdgas-Speicher nur noch leise säuselt",
+      "url": "https://klimareporter.de/gebaeude/wenn-der-erdgas-speicher-nur-noch-leise-saeuselt",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der milde Dezember entspannt den Gasmarkt, weil weniger geheizt wird. Der Beitrag mahnt aber, Deutschland müsse sich künftig besser auf Extremlagen vorbereiten, etwa wenn strenger Frost und geopolitische Krisen zusammenfallen. Es geht um die Frage, wie Versorgungssicherheit und Ausstieg aus dem Erdgas zusammenpassen.",
+      "why": "Zeigt die Abhängigkeit der Wärmeversorgung vom Wetter – und warum der Umstieg auf Wärmepumpen auch eine Sicherheitsfrage ist."
+    },
+    {
+      "title": "These Christmas wreaths save trees",
+      "url": "https://www.youtube.com/shorts/o4M9Xvcyuao",
       "source": "DW Planet A (YouTube)",
       "lang": "en",
       "category": "video",
-      "summary": "Das Kurzvideo von DW Planet A stellt Solarmodule auf Lkw und Anhängern vor. Sie können Kühlaggregate und Bordelektronik versorgen und so Diesel einsparen. Ein kleiner, aber konkreter Baustein für einen der schmutzigsten Verkehrssektoren.",
-      "why": "Kompakte Einordnung einer praktischen Klimaschutz-Technik im Güterverkehr."
+      "summary": "Für Weihnachtsschmuck werden jedes Jahr Millionen Bäume gefällt. Das Kurzvideo zeigt, wie im US-Bundesstaat Maine seit Langem Kränze aus geschnittenen Zweigen gebunden werden, ohne ganze Bäume zu opfern. Ein kleiner, saisonaler Hinweis auf ressourcenschonende Traditionen.",
+      "why": "Passend zum Heiligabend: ein konkretes Beispiel für Festtagsbräuche mit kleinerem ökologischem Fußabdruck."
     }
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T16:25:00+01:00",
+  "lede": "Am Heiligabend zeigt sich, wie weit die Folgen des Rekord-El-Niño reichen: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, in Peru sind Tausende Seelöwen und Seevögel verendet, in Botswana starben Elefanten an Wassermangel. In den USA trifft ein gewaltiges Sturmsystem mit Blizzards, Tornadogefahr und Starkregen ausgerechnet auf den verkehrsreichsten Reisetag vor Weihnachten.\n\nAus der Forschung kommt ein neuer, beunruhigender Rückkopplungseffekt: Hamburger Forschende zeigen in Nature Geoscience, dass sich mächtige Gewitterwolken in den Tropen mit der Erwärmung vom Tag in die Nacht verlagern – tagsüber fehlt dann ihr kühlender Schatten. Eine zweite Studie findet, dass Bäume im 20. Jahrhundert rund ein Viertel mehr Photosynthese betrieben – was aber nicht automatisch mehr dauerhaft gespeicherten Kohlenstoff bedeutet.\n\nPolitisch fällt die Jahresbilanz ernüchternd aus: 1,5 Grad überschritten, die COP31 ohne Abschlussdokument, dafür Wählerinnen und Wähler, die in den USA gegen die Klimapolitik der Regierung stimmten. Dänemark hält dagegen, dass ehrgeizige Klimaziele der Wirtschaft nicht schaden, während in Deutschland die Debatte um CO₂-Speicherung und eine krisenfeste Gasversorgung weitergeht. Eine Recherche aus Guatemala zeigt zudem, wie der Plastikmüll reicher Länder im Globalen Süden verbrannt wird.",
+  "items": [
+    {
+      "title": "Wolken wandern in die Nacht",
+      "url": "https://klimareporter.de/erdsystem/wolken-wandern-in-die-nacht",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Ein Team um Jakob Deutloff und Stefan Bühler aus Hamburg zeigt in Nature Geoscience, dass sich hohe Gewitterwolken in den Tropen bei steigenden Temperaturen zunehmend in die Nachtstunden verlagern. Weil sie tagsüber seltener Schatten spenden, erreicht mehr Sonnenlicht die Oberfläche – die Forschenden beziffern den Effekt auf etwa 0,11 Watt pro Quadratmeter und Grad Erwärmung. Grundlage sind hochauflösende Simulationen, Satellitendaten seit 2000 und rekonstruierte Wetterdaten.",
+      "why": "Wolken gelten als größte Unsicherheit der Klimamodelle – hier wird eine bislang übersehene, die Erwärmung verstärkende Rückkopplung greifbar."
+    },
+    {
+      "title": "How climate change is helping trees fight climate change",
+      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Anhand von Kohlenstoff-Isotopen in Baumringen schätzt ein Team der Oregon State University, dass die globale Photosyntheserate zwischen 1901 und 2014 um etwa 25 Prozent gestiegen ist. Bäume nutzen Wasser effizienter, weil sie bei mehr CO₂ in der Luft ihre Spaltöffnungen weniger weit öffnen müssen. Die Forschenden betonen aber, dass mehr Photosynthese nicht automatisch mehr langfristig gespeicherten Kohlenstoff bedeutet.",
+      "why": "Zeigt, wie Wälder auf steigendes CO₂ reagieren – und warum man sich auf diesen Puffer angesichts von Dürren und Abholzung nicht verlassen darf."
+    },
+    {
+      "title": "How this monster El Niño is scrambling the animal kingdom",
+      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+      "source": "Grist",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Rekordwarme Meere verschieben die Lebensräume vieler Arten: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, und eine dort nie dokumentierte Rochenart taucht auf. Gleichzeitig zählen Behörden in Peru über 10.000 tote Seelöwen und 7.000 tote Seevögel, in Botswana verendeten mehr als 40 Elefanten an Wassermangel. Fachleute sehen darin einen Vorgeschmack auf die Normalität einer wärmeren Welt.",
+      "why": "Macht sichtbar, wie der stärkste El Niño seit Messbeginn Ökosysteme auf mehreren Kontinenten gleichzeitig erschüttert."
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "source": "BBC",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Ein ausgedehntes Sturmsystem zieht über die USA: Im Zentrum des Landes gelten Blizzard-Warnungen, im Süden drohen Sturzfluten und Tornados. Hinter der Kaltfront stürzen die Temperaturen für Millionen Menschen ab, nachdem zuvor vielerorts Wärmerekorde möglich waren. Der Sturm fällt auf die Hauptreisezeit vor Weihnachten.",
+      "why": "Ein Beispiel für extreme Temperatursprünge und Wetterwechsel in einem Winter, der stark vom Super-El-Niño geprägt ist."
+    },
+    {
+      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Die Hurrikane Lala und Lowell haben in Hawaiʻi erstmals Auszahlungen aus einer parametrischen Riffversicherung ausgelöst – insgesamt 500.000 US-Dollar. Die Police der Nature Conservancy zahlt automatisch, sobald vereinbarte Windgeschwindigkeiten erreicht werden, ohne langwierige Schadensprüfung. Mit dem Geld befestigten Einsatzteams unter anderem rund 7.000 losgerissene Korallen wieder.",
+      "why": "Ein Praxistest dafür, ob Versicherungsmodelle Ökosysteme nach Klimaextremen schnell genug schützen können."
+    },
+    {
+      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Jahresrückblick bilanziert: Die UN bestätigte das Überschreiten der 1,5-Grad-Marke, der November lag erstmals über 2 Grad, und die COP31 in der Türkei endete ohne Einigung auf einen fossilen Ausstieg und ohne Abschlussdokument. Zugleich deutet der Text die US-Zwischenwahlen als Absage an die Politik der Regierung, getrieben auch von hohen Preisen und dem Ausbau von Rechenzentren.",
+      "why": "Ordnet ein Jahr ein, in dem physikalische Grenzen überschritten wurden und die internationale Klimadiplomatie ins Stocken geriet."
+    },
+    {
+      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Im dritten Teil der Serie „Prisoners of Plastic“ geht es um Guatemala, wo Plastikmüll mangels Infrastruktur offen verbrannt wird. Die Recherche zeigt, wie das Versprechen des Recyclings die Verantwortung von Herstellern verschleiert und die Gesundheits- und Umweltlasten auf ärmere Länder abwälzt. Betroffen sind vor allem Gemeinden ohne funktionierende Müllentsorgung.",
+      "why": "Verbindet Konsum- und Produktionsmodell des Nordens mit Umweltungerechtigkeit und Gesundheitskrisen im Globalen Süden."
+    },
+    {
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Dänemarks Klima- und Energieminister Lars Aagaard sagt, die Befürchtungen, ehrgeizige Klimaziele würden der Wirtschaft schaden, hätten sich nicht bestätigt. Er verweist auf nahezu rekordhohe Beschäftigung, Wachstum und eine niedrige Staatsverschuldung. Dänemark verfolgt nach eigener Darstellung eines der schärfsten nationalen Klimaziele weltweit.",
+      "why": "Ein Gegenargument zur verbreiteten Erzählung, Klimaschutz sei ein Wohlstandsrisiko – gerade jetzt, da Europa Klimaregeln lockert."
+    },
+    {
+      "title": "Klima: Wohin mit dem CO₂?",
+      "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088/",
+      "source": "Süddeutsche Zeitung",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die SZ erklärt in einem multimedialen Projekt, warum sich manche Emissionen etwa aus Zement- oder Müllverbrennung kaum vermeiden lassen und das CO₂ deshalb abgeschieden und gespeichert werden soll. Im Mittelpunkt steht, welche Infrastruktur aus Leitungen und Speicherstätten Deutschland dafür bräuchte. Damit rückt das umstrittene CCS-Gesetz in den Fokus.",
+      "why": "CCS ist in Deutschland politisch umkämpft – bis hin zu einer Verfassungsbeschwerde gegen das CCS-Gesetz."
+    },
+    {
+      "title": "Wenn der Erdgas-Speicher nur noch leise säuselt",
+      "url": "https://klimareporter.de/gebaeude/wenn-der-erdgas-speicher-nur-noch-leise-saeuselt",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der milde Dezember entspannt den Gasmarkt, weil weniger geheizt wird. Der Beitrag mahnt aber, Deutschland müsse sich künftig besser auf Extremlagen vorbereiten, etwa wenn strenger Frost und geopolitische Krisen zusammenfallen. Es geht um die Frage, wie Versorgungssicherheit und Ausstieg aus dem Erdgas zusammenpassen.",
+      "why": "Zeigt die Abhängigkeit der Wärmeversorgung vom Wetter – und warum der Umstieg auf Wärmepumpen auch eine Sicherheitsfrage ist."
+    },
+    {
+      "title": "These Christmas wreaths save trees",
+      "url": "https://www.youtube.com/shorts/o4M9Xvcyuao",
+      "source": "DW Planet A (YouTube)",
+      "lang": "en",
+      "category": "video",
+      "summary": "Für Weihnachtsschmuck werden jedes Jahr Millionen Bäume gefällt. Das Kurzvideo zeigt, wie im US-Bundesstaat Maine seit Langem Kränze aus geschnittenen Zweigen gebunden werden, ohne ganze Bäume zu opfern. Ein kleiner, saisonaler Hinweis auf ressourcenschonende Traditionen.",
+      "why": "Passend zum Heiligabend: ein konkretes Beispiel für Festtagsbräuche mit kleinerem ökologischem Fußabdruck."
+    }
+  ]
+}
