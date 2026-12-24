@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:10:49.406155+00:00",
+ "updated": "2026-12-24T17:42:03.673140+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -23,14 +23,14 @@
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -86,7 +86,7 @@
    "url": "https://grist.org/feed/",
    "ok": true,
    "items": 20,
-   "kept": 14
+   "kept": 13
   },
   {
    "name": "Inside Climate News",
@@ -155,8 +155,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 43,
-   "kept": 13
+   "items": 44,
+   "kept": 14
   },
   {
    "name": "RealClimate",
@@ -184,7 +184,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 9
+   "kept": 7
   },
   {
    "name": "Severe Weather Europe",
@@ -219,21 +219,21 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 9
+   "kept": 11
   },
   {
    "name": "Truthout",
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "Yale Climate Connections",
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 8
   },
   {
    "name": "YouTube – Andrewism",
@@ -296,7 +296,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -310,14 +310,14 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 6
+   "kept": 4
   }
  ]
 }

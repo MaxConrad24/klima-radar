@@ -1,7 +1,234 @@
 {
- "updated": "2026-12-24T10:10:49.406155+00:00",
- "count": 225,
+ "updated": "2026-12-24T17:42:03.673140+00:00",
+ "count": 230,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+   "title": "The Big Climate Stories You May Have Missed",
+   "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24cli-newsletter-overlooked-01-jgqb/24cli-newsletter-overlooked-01-jgqb-mediumSquareAt3X.jpg",
+   "published": "2026-12-24T17:27:06+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy",
+   "title": "Inaction on Carbon Emissions Is Tantamount to Accepting Mass Death as Policy",
+   "url": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Climate change is already killing people en masse. We must shut down the fossil fuel economy if we want to save lives.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2228625349-1200x900.jpg",
+   "published": "2026-12-24T16:30:41+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+   "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
+   "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+   "source": "tagesschau – Wissen",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
+   "image": null,
+   "published": "2026-12-24T15:46:07+01:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role",
+   "title": "Five extreme weather events in 2026 where climate change played a central role",
+   "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Throughout 2026, scientists at the World Weather Attribution collective found that human-induced climate change helped amplify extreme weather events across the globe. Here’s a look back at five major extreme weather events that Mongabay reported on this year, in which climate change played a defining role, and one …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24050509/Indonesia_Wildfires_2026-08-29_optimized_4000-768x512.png",
+   "published": "2026-12-24T15:14:29+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates",
+   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+   "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the U.S.-based Center for Biological Diversity. wildlife officers from …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071308/A_lizard_in_Sinharaja_Forest_Reserve-768x512.jpg",
+   "published": "2026-12-24T15:10:09+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+   "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+   "url": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "From first aid lessons to food sharing, people across the UK are joining forces to build resilience in face of climate breakdown When Polly Kemp heard that a local charity wanted people in her area to revive the street WhatsApp groups and community spirit of the Covid lockdowns, it was exactly what she had been …",
+   "image": "https://i.guim.co.uk/img/media/965fb731d4ba1f7a7329d0700a8d511560cadfc4/207_0_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=e2c358e61c0bfa85a334fc4b5b5509ff",
+   "published": "2026-12-24T15:10:04+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+   "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of snow. Nestled in the eastern foothills of Washington’s Cascade Mountains, …",
+   "image": "https://i.guim.co.uk/img/media/793959cb7742bea8591f6b601eb4190aca29cd7e/9_7_1482_1186/master/1482.jpg?width=140&quality=85&auto=format&fit=max&s=50fde03cc78626176bc40d2f4ac307ba",
+   "published": "2026-12-24T15:00:27+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil",
+   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at different instars [life stage between …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24071826/Low-Res_67c22f7c-f534-4722-973c-0c1eb9da1729-700x512.jpg",
+   "published": "2026-12-24T14:59:44+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
+   "published": "2026-12-24T14:53:43+00:00",
+   "first_seen": "2026-12-24T10:10:49.406155+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china",
+   "title": "Botanists discover a new tree species and reclassify another in China",
+   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct flowers, according to the study authors. …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24052101/O.wuana_-768x512.jpg",
+   "published": "2026-12-24T14:47:29+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms",
+   "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+   "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22230528/BANNER-PanoHoodoos_Pat-Morrow-768x512.jpg",
+   "published": "2026-12-24T14:13:48+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil are largely powered by …",
+   "image": "https://i.guim.co.uk/img/media/4399f4864cf1133feb4d76427142d322d1d2428a/275_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=014e1615e481af99f01b5f90353ff27f",
+   "published": "2026-12-24T12:00:22+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/your-electric-bill-could-benefit-from-this-grid-fix",
+   "title": "Your electric bill could benefit from this grid fix",
+   "url": "https://yaleclimateconnections.org/2026/12/your-electric-bill-could-benefit-from-this-grid-fix/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Instead of building expensive new power plants to meet a handful of peak events a year, utilities could make better use of the electricity infrastructure they've already built.",
+   "image": null,
+   "published": "2026-12-24T12:00:00+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/a-maryland-teenager-helped-schools-tackle-food-waste",
+   "title": "A Maryland teenager helped schools tackle food waste",
+   "url": "https://yaleclimateconnections.org/2026/12/a-maryland-teenager-helped-schools-tackle-food-waste/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Kareena Gupta started a composting program at her middle school. Now she works with a nonprofit that has helped 18 other schools do the same.",
+   "image": null,
+   "published": "2026-12-24T11:59:00+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds",
+   "title": "Human-made noise changes 80% of species studied, analysis finds",
+   "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22224121/a.-Chris-St-Lawrence-Im-Swimmin-Here-768x512.jpg",
+   "published": "2026-12-24T11:41:40+00:00",
+   "first_seen": "2026-12-24T17:42:03.673140+00:00"
+  },
   {
    "id": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts",
    "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
@@ -76,22 +303,6 @@
    "summary": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. …",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22130525/7-Sand-goanna-768x512.jpg",
    "published": "2026-12-24T05:44:08+00:00",
-   "first_seen": "2026-12-24T10:10:49.406155+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
-   "published": "2026-12-24T01:46:12+00:00",
    "first_seen": "2026-12-24T10:10:49.406155+00:00"
   },
   {
@@ -2261,21 +2472,6 @@
    "first_seen": "2026-12-20T20:34:49.128364+00:00"
   },
   {
-   "id": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974",
-   "title": "Nach dem Scheitern von Antalya: Die nächste Weltklimakonferenz kommt nach Afrika",
-   "url": "https://taz.de/Nach-dem-Scheitern-von-Antalya/!6239974/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In Addis Abeba wollen Ak­ti­vis­t*in­nen aus afrikanischen Staaten stärker auftreten. Sie setzen auch auf Verhandlungen außerhalb der Klimakonferenz. mehr...",
-   "image": "https://taz.de/picture/8937766/948/42818301.jpeg",
-   "published": "2026-12-20T15:55:00+01:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/ioPA4UKqyJU",
    "title": "Germany's first \"electricity highway\"",
    "url": "https://www.youtube.com/shorts/ioPA4UKqyJU",
@@ -2288,36 +2484,6 @@
    "summary": "Germany produces a lot of wind power in the north, but much of it is needed in the south. High-voltage \"electricity highways\" are supposed to solve the issue but they're not without controversy. #DWEnvironment #Electricity #Renewables #EnergyTransition",
    "image": "https://i2.ytimg.com/vi/ioPA4UKqyJU/hqdefault.jpg",
    "published": "2026-12-20T14:00:28+00:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county",
-   "title": "Could wind and solar reinvigorate this rural Indiana county?",
-   "url": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way.",
-   "image": null,
-   "published": "2026-12-20T14:00:00+00:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604",
-   "title": "Natürliche CO₂-Speicherung: Gegen Klimawandel ist ein Moos gewachsen",
-   "url": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Zur Klimaschutzstrategie Schleswig-Holsteins gehört die Wiedervernässung von Mooren. Es ist eine günstige Methode zur CO₂-Bindung und schützt die Natur. mehr...",
-   "image": "https://taz.de/picture/8918126/948/Bagger-bauen-einen-Torf-Wall.jpeg",
-   "published": "2026-12-20T13:07:00+01:00",
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
   },
   {
@@ -2928,82 +3094,6 @@
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
   },
   {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
-   "title": "Can the Size Distribution and Optical Depth of Aerosol Can Be Seen From the Ground‐Based Hyperspectral Infrared Observation in Arctic?",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127607?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-17T09:21:39-08:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
-   "title": "A Winter Recurving Cyclone Pathway in the Southern Ocean Linked to East Antarctic Blocking‐Like Ridge",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-17T08:33:47-08:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122292?af=R",
-   "title": "Recent Satellite Observations of Persistent and Large Oil and Gas Methane Emission Activity From Venezuela",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122292?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-17T08:26:40-08:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination may help it thrive …",
-   "image": null,
-   "published": "2026-12-17T07:15:25-05:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-   "title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Offshore wind farms are quietly reshaping the North Sea, redistributing up to 1.5 million tons of mud and its associated carbon every year. Scientists warn that these changes could have increasingly significant consequences for marine ecosystems, coastal stability, and the ocean’s ability to store carbon as wind …",
-   "image": null,
-   "published": "2026-12-17T06:24:06-05:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
    "title": "Are We Living In A New Feudal Age?",
    "url": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
@@ -3395,21 +3485,6 @@
    "image": "https://www.commondreams.org/media-library/ahmad-dahman-five-days-old-died-from-the-cold-in-gaza.jpg?id=68887705&width=980",
    "published": "2026-12-10T23:19:45+00:00",
    "first_seen": "2026-12-11T04:23:15.929739+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/2X2JlfvXKVk",
-   "title": "Disaster live on quiz stream...",
-   "url": "https://www.youtube.com/shorts/2X2JlfvXKVk",
-   "source": "YouTube – Simon Clark",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Donate to the Jingle Jam: https://tiltify.com/@drsimonclark/drsimonclark-jingle-jam-2026",
-   "image": "https://i3.ytimg.com/vi/2X2JlfvXKVk/hqdefault.jpg",
-   "published": "2026-12-10T12:30:03+00:00",
-   "first_seen": "2026-12-10T17:59:29.184487+00:00"
   }
  ]
 }
