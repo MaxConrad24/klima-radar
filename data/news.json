@@ -1,7 +1,129 @@
 {
- "updated": "2026-12-24T21:58:59.302238+00:00",
- "count": 236,
+ "updated": "2026-12-25T10:20:06.906062+00:00",
+ "count": 212,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "As climate change brings balmier winters with dwindling snow, some resorts are pinning their fortunes on access to higher slopes. It may not be enough.",
+   "image": null,
+   "published": "2026-12-25T10:00:09+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer",
+   "title": "Rare Earths Versus Reindeer",
+   "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it …",
+   "image": null,
+   "published": "2026-12-25T10:00:00+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent",
+   "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+   "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17075005/image005-scaled-1-768x512.jpg",
+   "published": "2026-12-25T07:04:29+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation",
+   "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+   "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
+   "published": "2026-12-25T07:00:39+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+   "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+   "url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of …",
+   "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bcbca4c842f73c5900bd39351b548888",
+   "published": "2026-12-25T06:00:46+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
+   "published": "2026-12-25T05:40:21+00:00",
+   "first_seen": "2026-12-22T17:57:45.867212+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
+   "published": "2026-12-25T05:01:18+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change",
+   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
+   "published": "2026-12-25T04:37:44+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -15,8 +137,39 @@
    ],
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "published": "2026-12-24T21:22:33+00:00",
+   "published": "2026-12-25T01:21:15+00:00",
    "first_seen": "2026-12-24T21:58:59.302238+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-24T23:14:26+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka",
+   "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+   "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23231901/IMG_4_-3872-768x512.jpg",
+   "published": "2026-12-24T22:55:12+00:00",
+   "first_seen": "2026-12-25T10:20:06.906062+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains",
@@ -1263,22 +1416,6 @@
    "first_seen": "2026-12-22T21:57:17.045871+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-   "published": "2026-12-22T18:31:08+00:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
    "id": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit",
    "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
    "url": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
@@ -2185,22 +2322,6 @@
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
-   "id": "https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258",
-   "title": "Weihnachtsbaum: Der Nordmanntanne stehen dürre Jahre bevor",
-   "url": "https://www.spiegel.de/wissenschaft/weihnachtsbaum-der-nordmanntanne-stehen-duerre-jahre-bevor-a-9107b19f-db60-4d88-8acc-1178a9f76258#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Die Nordmanntanne macht etwa 80 Prozent der Weihnachtsbäume in Deutschland aus. Doch die Klimakrise setzt dem Baum zu. Ein Experte erklärt, was jetzt nötig wäre und nennt attraktive Alternativen.",
-   "image": "https://cdn.prod.www.spiegel.de/images/0c87479a-2dab-4b4b-9082-7bcf0d9745cb_w520_r2.08_fpx44.65_fpy50.jpg",
-   "published": "2026-12-21T11:17:00+01:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
    "id": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap",
    "title": "The Big Stories of 2026",
    "url": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap/",
@@ -2216,189 +2337,6 @@
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
-   "id": "https://taz.de/Ueberschwemmungen-in-Ecuador/!6240204",
-   "title": "Überschwemmungen in Ecuador: 19 Tote in Küstenstadt",
-   "url": "https://taz.de/Ueberschwemmungen-in-Ecuador/!6240204/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Heftige Regenfälle im Zusammenhang mit El Niño haben in Ecuador Überschwemmungen ausgelöst. In San Vicente kamen mindestens 19 Menschen ums Leben. mehr...",
-   "image": "https://taz.de/picture/8939464/948/ecuador-uberschwemmung-el-nino.jpeg",
-   "published": "2026-12-21T10:18:00+01:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-   "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
-   "published": "2026-12-21T10:00:38+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean",
-   "title": "Corals Are Struggling To Reproduce on Their Own. Scientists Are Stepping in To Help.",
-   "url": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "BAYAHIBE, Dominican Republic—A storm was brewing. And the Navy’s orders were clear. No boats were to venture out from the port of Bayahibe, leaving marine biologist Rita Sellares no choice but to swim from shore to her destination. Standing on the edge of a pier jutting out into the Caribbean Sea, she slipped into her …",
-   "image": null,
-   "published": "2026-12-21T10:00:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues",
-   "title": "‘Sleep With One Eye Open’: The Hidden Dangers of Alabama Dams",
-   "url": "https://insideclimatenews.org/news/21122026/alabama-dam-safety-issues/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Dam Next Door: Fourth in a partnership with WBHM and BirminghamWatch about structural stability and safety issues at the Lake Purdy Dam near Birmingham. Read the first three installments here. Steve Newton knows a dam thing or two. For decades, he’s been the go-to expert when it comes to dam safety in Alabama, and …",
-   "image": null,
-   "published": "2026-12-21T09:55:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://grist.org/culture/at-disasterville-the-national-guard-uses-vr-to-take-teenagers-to-the-climate-front-lines",
-   "title": "At ‘Disasterville,’ the National Guard uses VR to take teenagers to the climate front lines",
-   "url": "https://grist.org/culture/at-disasterville-the-national-guard-uses-vr-to-take-teenagers-to-the-climate-front-lines/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The guard’s latest recruitment campaign transforms high school gyms into virtual disaster zones. Can role-playing as first responders help students trust the real ones?",
-   "image": null,
-   "published": "2026-12-21T09:45:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/who-will-pay-to-fix-nebraskas-dam-problem",
-   "title": "Who will pay to fix Nebraska’s dam problem?",
-   "url": "https://grist.org/extreme-weather/who-will-pay-to-fix-nebraskas-dam-problem/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The state’s flood protection system is old — and the rains are getting worse.",
-   "image": null,
-   "published": "2026-12-21T09:30:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://grist.org/energy/baaja-reader-questions-oil-gas-data-centers",
-   "title": "You had BAAJA questions. Experts didn’t agree on the answers.",
-   "url": "https://grist.org/energy/baaja-reader-questions-oil-gas-data-centers/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "We asked sources across the climate world about the new permitting law — and heard vastly different predictions.",
-   "image": null,
-   "published": "2026-12-21T09:15:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://grist.org/culture/christmas-thriftmas-gift-giving-cool-presents",
-   "title": "The thrill of ‘Thriftmas’ is making secondhand gift-giving cool",
-   "url": "https://grist.org/culture/christmas-thriftmas-gift-giving-cool-presents/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "With prices climbing ever higher, Americans are finding holiday joy in pre-loved presents.",
-   "image": null,
-   "published": "2026-12-21T09:00:00+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/el-nino-erzeugt-keine-hitze",
-   "title": "El Niño erzeugt keine Hitze",
-   "url": "https://klimareporter.de/erdsystem/el-nino-erzeugt-keine-hitze",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Klima-Rekordjahr 2026? Das \"Pferderennen\" um die Jahrestemperaturen lenkt ab, sagt Klimaforscher James Hansen. Entscheidend sei die Energie, die sich im Ozean staut. Und die wächst schneller, als Klimamodelle vorhersagen.",
-   "image": null,
-   "published": "2026-12-21T08:21:46+01:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed",
-   "title": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
-   "url": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17151138/San-Miguel-Bay-14-of-18-1-768x512.jpg",
-   "published": "2026-12-21T07:00:44+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints",
-   "title": "Thailand’s million-rooftop solar push runs up against cost and other constraints",
-   "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "BANGKOK — When Esther Chit installed solar panels at her family’s home in Mae Sot, a Thai city near the border with Myanmar, in 2022, it was nearly beyond their means. The up-front cost was hefty, she recounted. Without a subsidy, purchasing and installing them were expensive, preventing most of their neighbors from …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18113154/AP26337659966188-768x512.jpg",
-   "published": "2026-12-21T05:43:08+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland",
-   "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
-   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21054105/IMG_2930-scaled-1-768x512.jpeg",
-   "published": "2026-12-21T05:41:16+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
    "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
@@ -2412,66 +2350,6 @@
    "image": null,
    "published": "2026-12-21T05:18:40-05:00",
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
-   "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
-   "url": "https://www.nytimes.com/video/opinion/100000011344058/if-scaring-people-on-climate-change-didnt-work-what-will.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "We stopped talking about climate change. Politics can — and should — fix that.",
-   "image": "https://static01.nyt.com/images/2026/12/17/opinion/17opinions-climate/17opinions-climate-mediumSquareAt3X-v2.png",
-   "published": "2026-12-21T03:02:40+00:00",
-   "first_seen": "2026-12-17T21:12:45.891913+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "title": "America’s Loss Is the World’s Climate Gain",
-   "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Ten years ago, the United States saw clean energy as a huge profit-making opportunity. But that enthusiasm faded once China won the race, argues David Wallace-Wells on “The Opinions.” Even if we didn’t win, he says, we should be celebrating China’s E.V. and solar achievements — because they’re a huge gain for the …",
-   "image": null,
-   "published": "2026-12-21T03:02:24+00:00",
-   "first_seen": "2026-12-18T09:27:38.147425+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-   "published": "2026-12-21T02:46:13+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature",
-   "title": "In memoriam: 94 lives devoted to nature",
-   "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
-   "published": "2026-12-21T01:36:55+00:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125855?af=R",
@@ -2917,96 +2795,6 @@
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R",
-   "title": "Photochemistry of singly levitated benzene ice crystals and implications to Titan’s atmospheric hydrocarbon cycle",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aec6421?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-18T08:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R",
-   "title": "Ultrafast single-photon emission through mid-infrared gating",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0188?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-18T08:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aek0601?af=R",
-   "title": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek0601?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-18T08:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
-   "title": "Counterintuitive cation modulation for dilute CO2 electroreduction in acid: Lowering cation concentration promotes CO2 adsorption",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem0918?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-18T08:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aem9401?af=R",
-   "title": "Tree rings show global CO2-driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901",
-   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aem9401?af=R",
-   "source": "Science Advances",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Science Advances, Volume 12, Issue 51, December 2026.",
-   "image": null,
-   "published": "2026-12-18T08:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-   "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-   "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-   "source": "Carbon Brief",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data… The post Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’ appeared first on Carbon Brief .",
-   "image": null,
-   "published": "2026-12-18T07:00:00+00:00",
-   "first_seen": "2026-12-18T09:27:38.147425+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/18/andy-tight-lipped-foie-gras",
    "title": "Andy tight lipped on foie gras",
    "url": "https://theecologist.org/2026/dec/18/andy-tight-lipped-foie-gras",
@@ -3034,126 +2822,6 @@
    "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.",
    "image": null,
    "published": "2026-12-18T06:32:48-05:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
-   "title": "Soil Amendments Provide a Potential Solution to Reduce Wetland Methane Emissions",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-18T00:00:00-08:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
-   "title": "Topside Ionosphere Response to the Extreme Ultraviolet Late Phase of the Solar Flare",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-18T00:00:00-08:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-80370-6",
-   "title": "Anthropogenic emissions amplify global soil moisture seasonality",
-   "url": "https://www.nature.com/articles/s41467-026-80370-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-18T00:00:00+00:00",
-   "first_seen": "2026-12-18T09:27:38.147425+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02812-9",
-   "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-   "url": "https://www.nature.com/articles/s41558-026-02812-9",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02812-9 Data centres’ race for critical minerals threatens the energy transition, risking new mineral and energy lock-ins. We call for demand-oriented management of artificial intelligence infrastructure that enables policymakers to …",
-   "image": null,
-   "published": "2026-12-18T00:00:00+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41558-026-02841-4",
-   "title": "William Nordhaus (1941–2026)",
-   "url": "https://www.nature.com/articles/s41558-026-02841-4",
-   "source": "Nature Climate Change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature Climate Change, Published online: 18 December 2026; doi:10.1038/s41558-026-02841-4 William Nordhaus (1941–2026)",
-   "image": null,
-   "published": "2026-12-18T00:00:00+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04094-9",
-   "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
-   "url": "https://www.nature.com/articles/d41586-026-04094-9",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.",
-   "image": null,
-   "published": "2026-12-18T00:00:00+00:00",
-   "first_seen": "2026-12-18T16:45:42.006643+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-80621-6",
-   "title": "Climate change reshapes landfill methane dynamics",
-   "url": "https://www.nature.com/articles/s41467-026-80621-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-18T00:00:00+00:00",
-   "first_seen": "2026-12-18T21:08:43.063306+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-   "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-   "image": null,
-   "published": "2026-12-17T21:54:17-05:00",
    "first_seen": "2026-12-18T16:45:42.006643+00:00"
   },
   {
@@ -3547,37 +3215,6 @@
    "image": "https://i2.ytimg.com/vi/AEaIMxTEfrg/hqdefault.jpg",
    "published": "2026-12-11T13:00:23+00:00",
    "first_seen": "2026-12-11T19:23:07.019217+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/11/i-long-have-hoped-and-still-shall-hope-best",
-   "title": "'I long have hoped, and still shall hope the best'",
-   "url": "https://theecologist.org/2026/dec/11/i-long-have-hoped-and-still-shall-hope-best",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "'I long have hoped, and still shall hope the best' Channel News brendan 11th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-11T07:00:00+00:00",
-   "first_seen": "2026-12-11T08:32:31.877823+00:00"
-  },
-  {
-   "id": "https://www.commondreams.org/further/a-baby-is-one-naza-the-true-face-of-evil",
-   "title": "A Baby Is One NAZA: The True Face Of Evil",
-   "url": "https://www.commondreams.org/further/a-baby-is-one-naza-the-true-face-of-evil",
-   "source": "Common Dreams",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse",
-    "extremwetter"
-   ],
-   "summary": "The humanitarian cataclysm in Gaza drags on, a \"compounded genocide\" wherein, amidst mass displacement, obdurate blockades and merciless weather, babies die of cold, toddlers drown in puddles, tents flood, bombs fall, and there's not enough of anything to sustain a suffering people. Into this abyss comes the film …",
-   "image": "https://www.commondreams.org/media-library/ahmad-dahman-five-days-old-died-from-the-cold-in-gaza.jpg?id=68887705&width=980",
-   "published": "2026-12-10T23:19:45+00:00",
-   "first_seen": "2026-12-11T04:23:15.929739+00:00"
   }
  ]
 }
