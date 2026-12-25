@@ -1,106 +1,115 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T16:25:00+01:00",
-  "lede": "Am Heiligabend zeigt sich, wie weit die Folgen des Rekord-El-Niño reichen: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, in Peru sind Tausende Seelöwen und Seevögel verendet, in Botswana starben Elefanten an Wassermangel. In den USA trifft ein gewaltiges Sturmsystem mit Blizzards, Tornadogefahr und Starkregen ausgerechnet auf den verkehrsreichsten Reisetag vor Weihnachten.\n\nAus der Forschung kommt ein neuer, beunruhigender Rückkopplungseffekt: Hamburger Forschende zeigen in Nature Geoscience, dass sich mächtige Gewitterwolken in den Tropen mit der Erwärmung vom Tag in die Nacht verlagern – tagsüber fehlt dann ihr kühlender Schatten. Eine zweite Studie findet, dass Bäume im 20. Jahrhundert rund ein Viertel mehr Photosynthese betrieben – was aber nicht automatisch mehr dauerhaft gespeicherten Kohlenstoff bedeutet.\n\nPolitisch fällt die Jahresbilanz ernüchternd aus: 1,5 Grad überschritten, die COP31 ohne Abschlussdokument, dafür Wählerinnen und Wähler, die in den USA gegen die Klimapolitik der Regierung stimmten. Dänemark hält dagegen, dass ehrgeizige Klimaziele der Wirtschaft nicht schaden, während in Deutschland die Debatte um CO₂-Speicherung und eine krisenfeste Gasversorgung weitergeht. Eine Recherche aus Guatemala zeigt zudem, wie der Plastikmüll reicher Länder im Globalen Süden verbrannt wird.",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T19:55:00+01:00",
+  "lede": "Am ersten Weihnachtstag dominieren die Folgen extremer Niederschläge im Globalen Süden: In Kinshasa sind nach tagelangen Regenfällen mindestens 115 Menschen ums Leben gekommen – ertrunken, durch Stromschläge getötet oder unter eingestürzten Häusern begraben. In Nepal versuchen Menschen, die schon nach den Erdbeben vor über zehn Jahren alles neu aufbauen mussten, nach der Flutkatastrophe vom August erneut einen Neuanfang. Eine Rückschau auf fünf Attributionsstudien der World Weather Attribution zeigt, wie deutlich der Klimawandel 2026 Hitze und Feuerwetter verschärft hat.\n\nAus der Forschung kommen zwei Befunde über Tiere in einer veränderten Welt: Vor Ostgrönland finden inzwischen rund 16.000 Bartenwale reichlich Nahrung, weil das Meer wärmer und eisärmer geworden ist – mit unklaren Folgen für Narwale. Eine große Auswertung in Science zeigt zudem, dass menschengemachter Lärm bei vier von fünf untersuchten Arten Verhalten, Stoffwechsel oder Entwicklung verändert.\n\nEin roter Faden des Tages ist der Preis der Rohstoffe für die Energiewende: In Nordschweden bedroht eine von der EU beschleunigte Mine die letzte Wanderroute samischer Rentierherden, in Sambias Kupfergürtel ist erneut ein Absetzbecken gebrochen. Gute Nachrichten kommen aus Australien, wo New South Wales den Holzeinschlag in heimischen Wäldern bis 2030 beendet. In Deutschland fordert der Umweltpolitiker Michael Müller eine Effizienzrevolution, der Biologe Matthias Glaubrecht warnt vor der stillen Entleerung der Tierwelt.",
   "items": [
     {
-      "title": "Wolken wandern in die Nacht",
-      "url": "https://klimareporter.de/erdsystem/wolken-wandern-in-die-nacht",
-      "source": "Klimareporter°",
-      "lang": "de",
-      "category": "wissenschaft",
-      "summary": "Ein Team um Jakob Deutloff und Stefan Bühler aus Hamburg zeigt in Nature Geoscience, dass sich hohe Gewitterwolken in den Tropen bei steigenden Temperaturen zunehmend in die Nachtstunden verlagern. Weil sie tagsüber seltener Schatten spenden, erreicht mehr Sonnenlicht die Oberfläche – die Forschenden beziffern den Effekt auf etwa 0,11 Watt pro Quadratmeter und Grad Erwärmung. Grundlage sind hochauflösende Simulationen, Satellitendaten seit 2000 und rekonstruierte Wetterdaten.",
-      "why": "Wolken gelten als größte Unsicherheit der Klimamodelle – hier wird eine bislang übersehene, die Erwärmung verstärkende Rückkopplung greifbar."
-    },
-    {
-      "title": "How climate change is helping trees fight climate change",
-      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
-      "source": "Grist",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "source": "ScienceDaily / Frontiers in Marine Science",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Anhand von Kohlenstoff-Isotopen in Baumringen schätzt ein Team der Oregon State University, dass die globale Photosyntheserate zwischen 1901 und 2014 um etwa 25 Prozent gestiegen ist. Bäume nutzen Wasser effizienter, weil sie bei mehr CO₂ in der Luft ihre Spaltöffnungen weniger weit öffnen müssen. Die Forschenden betonen aber, dass mehr Photosynthese nicht automatisch mehr langfristig gespeicherten Kohlenstoff bedeutet.",
-      "why": "Zeigt, wie Wälder auf steigendes CO₂ reagieren – und warum man sich auf diesen Puffer angesichts von Dürren und Abholzung nicht verlassen darf."
+      "summary": "Ein Team um Mads Peter Heide-Jørgensen vom Grönländischen Institut für Naturressourcen schätzt, dass im Sommer 2024 rund 16.000 Buckel-, Finn- und Zwergwale vor Ostgrönland unterwegs waren – Buckelwale wurden dort vor 2006 praktisch nie gesichtet. Treiber sind offenbar um etwa 2 Grad wärmeres Wasser und schwindendes Meereis, wodurch die Lodde, ein wichtiger Futterfisch, nach Norden gewandert ist. Die Forschenden warnen, dass eisabhängige Narwale verdrängt werden könnten.",
+      "why": "Zeigt, wie schnell die Erwärmung arktische Nahrungsnetze umbaut – mit Gewinnern und Verlierern."
     },
     {
-      "title": "How this monster El Niño is scrambling the animal kingdom",
-      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
-      "source": "Grist",
+      "title": "Human-made noise changes 80% of species studied, analysis finds",
+      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+      "source": "Mongabay",
       "lang": "en",
-      "category": "extremwetter",
-      "summary": "Rekordwarme Meere verschieben die Lebensräume vieler Arten: Vor Kalifornien nisten erstmals Oliv-Bastardschildkröten, und eine dort nie dokumentierte Rochenart taucht auf. Gleichzeitig zählen Behörden in Peru über 10.000 tote Seelöwen und 7.000 tote Seevögel, in Botswana verendeten mehr als 40 Elefanten an Wassermangel. Fachleute sehen darin einen Vorgeschmack auf die Normalität einer wärmeren Welt.",
-      "why": "Macht sichtbar, wie der stärkste El Niño seit Messbeginn Ökosysteme auf mehreren Kontinenten gleichzeitig erschüttert."
+      "category": "wissenschaft",
+      "summary": "Eine in Science veröffentlichte Auswertung unter Leitung der Queen's University Belfast fasst 214 Experimente an 177 Arten zusammen. Bei 80 Prozent der Arten veränderte Lärm von Verkehr, Flugzeugen, Schiffen oder Baustellen mindestens ein Merkmal; im Mittel stiegen Stresshormone, das Immunsystem wurde geschwächt. Raubtiere jagten bei Lärm deutlich mehr, erbeuteten aber weniger; die Autoren fordern lärmarme Schutzzonen.",
+      "why": "Lärm ist ein unterschätzter Faktor der Biodiversitätskrise, der neben Klima und Lebensraumverlust wirkt."
     },
     {
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
       "source": "BBC",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Ein ausgedehntes Sturmsystem zieht über die USA: Im Zentrum des Landes gelten Blizzard-Warnungen, im Süden drohen Sturzfluten und Tornados. Hinter der Kaltfront stürzen die Temperaturen für Millionen Menschen ab, nachdem zuvor vielerorts Wärmerekorde möglich waren. Der Sturm fällt auf die Hauptreisezeit vor Weihnachten.",
-      "why": "Ein Beispiel für extreme Temperatursprünge und Wetterwechsel in einem Winter, der stark vom Super-El-Niño geprägt ist."
+      "summary": "Nach heftigen Regenfällen sind in der kongolesischen Hauptstadt Kinshasa mindestens 115 Menschen gestorben. Einige ertranken, andere starben durch Stromschläge oder beim Einsturz von Gebäuden; bereits am 21. Dezember hatten Erdrutsche im Stadtteil Mont-Ngafula mindestens 20 Menschen getötet. Der Wetterdienst hatte für Dezember bis Februar überdurchschnittliche Niederschläge vorhergesagt.",
+      "why": "Eine Millionenstadt mit vielen informellen Siedlungen an Hängen ist Starkregen nahezu schutzlos ausgeliefert – ein Beispiel für Klimarisiko und Ungleichheit."
     },
     {
-      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
-      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
-      "source": "Inside Climate News",
+      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+      "source": "New York Times",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Die Hurrikane Lala und Lowell haben in Hawaiʻi erstmals Auszahlungen aus einer parametrischen Riffversicherung ausgelöst – insgesamt 500.000 US-Dollar. Die Police der Nature Conservancy zahlt automatisch, sobald vereinbarte Windgeschwindigkeiten erreicht werden, ohne langwierige Schadensprüfung. Mit dem Geld befestigten Einsatzteams unter anderem rund 7.000 losgerissene Korallen wieder.",
-      "why": "Ein Praxistest dafür, ob Versicherungsmodelle Ökosysteme nach Klimaextremen schnell genug schützen können."
+      "summary": "Die Reportage begleitet Menschen in Nepal, die von der Flutkatastrophe im August getroffen wurden. Viele von ihnen hatten nach den Erdbeben vor mehr als einem Jahrzehnt ihre Häuser und ihr Leben bereits einmal wieder aufgebaut. Nun stehen sie erneut vor dem Neuanfang und sind auf Hilfe angewiesen.",
+      "why": "Zeigt, wie sich Katastrophen in armen Bergregionen überlagern und Anpassungsfähigkeit aufzehren."
     },
     {
-      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+      "title": "Five extreme weather events in 2026 where climate change played a central role",
+      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Mongabay fasst fünf Studien der World Weather Attribution zusammen: Die Vormonsun-Hitzewelle in Indien und Pakistan wurde durch den Klimawandel etwa dreimal wahrscheinlicher und rund 1 Grad heißer, das Feuerwetter in Zentralspanien mindestens 20-mal wahrscheinlicher. Auch die Brände in Indonesien, die Hitze während der Hadsch in Mekka und gefährlich heiße Bedingungen bei der Fußball-WM in Nordamerika werden eingeordnet.",
+      "why": "Ein kompakter Jahresüberblick, der zeigt, wie messbar der menschliche Fingerabdruck an Extremwetter inzwischen ist."
+    },
+    {
+      "title": "Rare Earths Versus Reindeer",
+      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
       "source": "Inside Climate News",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Der Jahresrückblick bilanziert: Die UN bestätigte das Überschreiten der 1,5-Grad-Marke, der November lag erstmals über 2 Grad, und die COP31 in der Türkei endete ohne Einigung auf einen fossilen Ausstieg und ohne Abschlussdokument. Zugleich deutet der Text die US-Zwischenwahlen als Absage an die Politik der Regierung, getrieben auch von hohen Preisen und dem Ausbau von Rechenzentren.",
-      "why": "Ordnet ein Jahr ein, in dem physikalische Grenzen überschritten wurden und die internationale Klimadiplomatie ins Stocken geriet."
+      "category": "news",
+      "summary": "Bei Kiruna in Nordschweden will der Staatskonzern LKAB die Lagerstätte Per Geijer erschließen – vor allem Eisenerz, mit Seltenen Erden als Nebenprodukt. Die Mine würde die letzte, nur rund 50 Meter breite Wanderroute der samischen Rentiergemeinschaften Gabna und Laevas blockieren. Die EU hat das Projekt unter dem Critical Raw Materials Act als strategisch eingestuft, was Genehmigungen stark beschleunigen soll.",
+      "why": "Zeigt den Konflikt zwischen Rohstoffhunger der Energiewende und den Rechten indigener Gemeinschaften mitten in Europa."
     },
     {
-      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-      "source": "Inside Climate News",
-      "lang": "en",
-      "category": "analyse",
-      "summary": "Im dritten Teil der Serie „Prisoners of Plastic“ geht es um Guatemala, wo Plastikmüll mangels Infrastruktur offen verbrannt wird. Die Recherche zeigt, wie das Versprechen des Recyclings die Verantwortung von Herstellern verschleiert und die Gesundheits- und Umweltlasten auf ärmere Länder abwälzt. Betroffen sind vor allem Gemeinden ohne funktionierende Müllentsorgung.",
-      "why": "Verbindet Konsum- und Produktionsmodell des Nordens mit Umweltungerechtigkeit und Gesundheitskrisen im Globalen Süden."
-    },
-    {
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "source": "The Guardian",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "source": "Mongabay",
       "lang": "en",
       "category": "news",
-      "summary": "Dänemarks Klima- und Energieminister Lars Aagaard sagt, die Befürchtungen, ehrgeizige Klimaziele würden der Wirtschaft schaden, hätten sich nicht bestätigt. Er verweist auf nahezu rekordhohe Beschäftigung, Wachstum und eine niedrige Staatsverschuldung. Dänemark verfolgt nach eigener Darstellung eines der schärfsten nationalen Klimaziele weltweit.",
-      "why": "Ein Gegenargument zur verbreiteten Erzählung, Klimaschutz sei ein Wohlstandsrisiko – gerade jetzt, da Europa Klimaregeln lockert."
+      "summary": "Im sambischen Kupfergürtel ist bei Kitwe erneut der Damm eines Absetzbeckens für Bergbauabfälle gebrochen; trübes Wasser floss in einen Bach und den Kafue-Fluss. Die Regierung riet Anwohnern, das Wasser weder zu trinken noch zum Kochen oder für Vieh zu nutzen, Messwerte zu Schwermetallen standen noch aus. Es ist mindestens der vierte giftige Austritt in der Region seit Anfang 2025 – während Sambia seine Kupferförderung bis 2031 mehr als verdreifachen will.",
+      "why": "Kupfer ist zentral für Elektrifizierung – die Umweltkosten tragen oft Gemeinden im Globalen Süden."
     },
     {
-      "title": "Klima: Wohin mit dem CO₂?",
-      "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088/",
-      "source": "Süddeutsche Zeitung",
-      "lang": "de",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+      "source": "Mongabay",
+      "lang": "en",
       "category": "news",
-      "summary": "Die SZ erklärt in einem multimedialen Projekt, warum sich manche Emissionen etwa aus Zement- oder Müllverbrennung kaum vermeiden lassen und das CO₂ deshalb abgeschieden und gespeichert werden soll. Im Mittelpunkt steht, welche Infrastruktur aus Leitungen und Speicherstätten Deutschland dafür bräuchte. Damit rückt das umstrittene CCS-Gesetz in den Fokus.",
-      "why": "CCS ist in Deutschland politisch umkämpft – bis hin zu einer Verfassungsbeschwerde gegen das CCS-Gesetz."
+      "summary": "New South Wales beendet den Holzeinschlag in staatlichen Naturwäldern schrittweise ab 2027 bis Juli 2030 und setzt stattdessen auf Plantagen. Die Regierung begründet den Schritt auch mit jahrelangen Verlusten der Hartholzsparte; über 1,5 Millionen Hektar sollen geschützt werden. Für Beschäftigte und Sägewerke gibt es ein Übergangspaket, die Holzindustrie kritisiert die Entscheidung.",
+      "why": "Ein seltener Fall, in dem ökonomische und ökologische Argumente gemeinsam zum Schutz alter Wälder führen – wichtig für Kohlenstoffspeicher und bedrohte Arten wie den Großen Gleitbeutler."
     },
     {
-      "title": "Wenn der Erdgas-Speicher nur noch leise säuselt",
-      "url": "https://klimareporter.de/gebaeude/wenn-der-erdgas-speicher-nur-noch-leise-saeuselt",
+      "title": "„Gegen die Dunkelflaute im Hirn“",
+      "url": "https://klimareporter.de/strom/gegen-die-dunkelflaute-im-hirn",
       "source": "Klimareporter°",
       "lang": "de",
       "category": "news",
-      "summary": "Der milde Dezember entspannt den Gasmarkt, weil weniger geheizt wird. Der Beitrag mahnt aber, Deutschland müsse sich künftig besser auf Extremlagen vorbereiten, etwa wenn strenger Frost und geopolitische Krisen zusammenfallen. Es geht um die Frage, wie Versorgungssicherheit und Ausstieg aus dem Erdgas zusammenpassen.",
-      "why": "Zeigt die Abhängigkeit der Wärmeversorgung vom Wetter – und warum der Umstieg auf Wärmepumpen auch eine Sicherheitsfrage ist."
+      "summary": "Michael Müller, SPD-Umweltpolitiker und Vorsitzender der Naturfreunde, fordert im Interview eine Effizienzrevolution als Voraussetzung für ein vollständig erneuerbares Stromsystem. Bisherige Bundesregierungen hätten auf Angebotspolitik gesetzt und die Nachfrageseite vernachlässigt; die Pläne für neue Gaskraftwerke hält er für überdimensioniert. Er plädiert für Flexibilität, Speicher, einen stärkeren europäischen Netzverbund und eine Debatte über Suffizienz.",
+      "why": "Eine Stimme aus der SPD, die die Energiewende-Politik der eigenen Koalition grundsätzlich kritisiert (Meinungsbeitrag)."
     },
     {
-      "title": "These Christmas wreaths save trees",
-      "url": "https://www.youtube.com/shorts/o4M9Xvcyuao",
-      "source": "DW Planet A (YouTube)",
+      "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
+      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+      "source": "tagesschau.de",
+      "lang": "de",
+      "category": "news",
+      "summary": "Hopfen reagiert empfindlich auf Hitze und Trockenheit, weshalb die Branche zunehmend auf hitzeresistente Neuzüchtungen setzt. Für Brauereien bedeutet das eine Umstellung bei Rohstoffen und Rezepturen. Der Beitrag geht der Frage nach, ob sich dadurch auch der Geschmack des Biers verändert.",
+      "why": "Ein alltagsnahes Beispiel dafür, wie die Erwärmung schon heute Landwirtschaft und regionale Produkte in Deutschland verändert."
+    },
+    {
+      "title": "Biologe über Entleerung der Tierwelt: „Wir Menschen denken, wir seien etwas ganz Besonderes“",
+      "url": "https://taz.de/Biologe-ueber-Entleerung-der-Tierwelt/!6235394/",
+      "source": "taz",
+      "lang": "de",
+      "category": "analyse",
+      "summary": "Der Hamburger Evolutionsbiologe Matthias Glaubrecht beschreibt im Gespräch eine schleichende Entleerung der Tierwelt, die kaum jemand bemerkt, etwa bei Rebhuhn und Kiebitz. Das Artensterben sei so gravierend wie die Klimakrise, beide wurzelten im menschlichen Ressourcenverbrauch. Er warnt vor dem Verlust zivilisatorischer Grundlagen, hält Lernen aber für möglich und nennt die Wiedervernässung von Mooren als positives Beispiel.",
+      "why": "Verbindet Biodiversitäts- und Klimakrise und kritisiert die Verengung der Debatte auf CO₂."
+    },
+    {
+      "title": "Inaction on Carbon Emissions Is Tantamount to Accepting Mass Death as Policy",
+      "url": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy/",
+      "source": "Truthout",
       "lang": "en",
-      "category": "video",
-      "summary": "Für Weihnachtsschmuck werden jedes Jahr Millionen Bäume gefällt. Das Kurzvideo zeigt, wie im US-Bundesstaat Maine seit Langem Kränze aus geschnittenen Zweigen gebunden werden, ohne ganze Bäume zu opfern. Ein kleiner, saisonaler Hinweis auf ressourcenschonende Traditionen.",
-      "why": "Passend zum Heiligabend: ein konkretes Beispiel für Festtagsbräuche mit kleinerem ökologischem Fußabdruck."
+      "category": "analyse",
+      "summary": "Der Autor Max Wilbert argumentiert, dass der Klimawandel bereits massenhaft Menschenleben kostet, während die Emissionen weiter steigen. Individuelle Verhaltensänderungen und grüner Konsum reichten nicht; er fordert den Ausstieg aus der fossilen Wirtschaft, Degrowth und direkte Aktion. Als Beispiel verweist er auf die Gletscherflut in Nepal und die enorme Ungleichheit der Pro-Kopf-Emissionen zwischen USA und Nepal.",
+      "why": "Eine radikale Position, die Klimakrise, Wachstumszwang und globale Ungerechtigkeit zusammendenkt (Meinungsbeitrag)."
     }
   ]
 }
