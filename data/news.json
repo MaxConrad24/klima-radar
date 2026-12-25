@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25T17:42:07.108648+00:00",
- "count": 209,
+ "updated": "2026-12-25T21:57:02.937897+00:00",
+ "count": 196,
  "items": [
+  {
+   "id": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d",
+   "title": "Lawinen-Gefahr in den Alpen: Dauerregen und Neuschnee lassen Risiko steigen",
+   "url": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Nach kräftigen Schneefällen nimmt die Lawinengefahr vor allem in den Alpenregionen sprunghaft zu. Bayern und Österreich sind besonders betroffen. Experten mahnen Wintersportler eindringlich.",
+   "image": "https://cdn.prod.www.spiegel.de/images/ad3aade8-66b1-4b0b-97f2-40eed63a3450_w520_r2.08_fpx47.33_fpy45.jpg",
+   "published": "2026-12-25T19:02:00+01:00",
+   "first_seen": "2026-12-25T21:57:02.937897+00:00"
+  },
   {
    "id": "https://taz.de/Biologe-ueber-Entleerung-der-Tierwelt/!6235394",
    "title": "Biologe über Entleerung der Tierwelt: „Wir Menschen denken, wir seien etwas ganz Besonderes“",
@@ -2108,52 +2123,6 @@
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary",
-   "title": "Caribbean fish conservation must look beyond reefs (commentary)",
-   "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21145237/1280px-Sergeant_Major_fish_or_pintano_Abudefduf_saxatilis_a_species_of_damselfish_in_Curacao-768x512.jpg",
-   "published": "2026-12-21T21:54:50+00:00",
-   "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need",
-   "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
-   "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "This story was supported by the Pulitzer Center. CALDWELL COUNTY — It’s hard for Claudia Hollern to understand how four data centers could all be coming to her county. Data centers need water. And water is often in short supply in Caldwell County, where drought is a common occurrence. She moved here a little over […]",
-   "image": null,
-   "published": "2026-12-21T21:43:57+00:00",
-   "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo",
-   "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
-   "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21191232/BobbyCharlton6900-1-768x512.jpg",
-   "published": "2026-12-21T21:03:42+00:00",
-   "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
    "id": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
    "title": "Lawsuit Demands Permian Oil Company Clean Up Inactive Wells",
    "url": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
@@ -2167,173 +2136,6 @@
    "image": null,
    "published": "2026-12-21T20:23:23+00:00",
    "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/21122026/environmental-advocates-cheer-as-congress-bans-mobile-bay-mud-dumping",
-   "title": "Environmental Advocates Cheer as Congress Bans Mobile Bay ‘Mud Dumping’",
-   "url": "https://insideclimatenews.org/news/21122026/environmental-advocates-cheer-as-congress-bans-mobile-bay-mud-dumping/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "This story was updated on Dec. 22, 2026 to include comments from U.S. Sen. Katie Britt. Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really …",
-   "image": null,
-   "published": "2026-12-21T20:08:48+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://grist.org/accountability/the-epa-is-shutting-down-a-key-tool-to-fight-climate-change-and-pollution",
-   "title": "The EPA is shutting down a key tool to fight climate change and pollution",
-   "url": "https://grist.org/accountability/the-epa-is-shutting-down-a-key-tool-to-fight-climate-change-and-pollution/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Researchers, historians, and activists are calling on the EPA to reverse its decision to “retire” huge public archive of records",
-   "image": null,
-   "published": "2026-12-21T20:06:17+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
-   "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Field trial in Pyrenees to test whether feldspar boosts snow cannon output and helps delay collapse of winter tourism As winter starts to bite, the ski resort of Vall de Núria in the eastern Pyrenees draws families who ride the rack railway to the car-free mountain valley for its nearly a dozen mostly gentle, …",
-   "image": "https://i.guim.co.uk/img/media/8acf346384bc03223414026dc0c8e7f3829edabc/937_0_4691_3753/master/4691.jpg?width=140&quality=85&auto=format&fit=max&s=2465cf94f4dec051a5e6157338dd14d0",
-   "published": "2026-12-21T20:00:43+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts",
-   "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
-   "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock. It was a moment that spurred her to focus a women’s finance support group she founded on grassland restoration near the famed Serengeti–Mara ecosystem. The loss happened mainly during prolonged dry seasons, when pasture and …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18184716/Restoration-involved-clearing-of-bushes-and-Invasive-plants-which-was-physical-done-by-women.-Image-by-Mathias-Tooko-768x512.jpg",
-   "published": "2026-12-21T19:27:20+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://www.desmog.com/2026/12/21/first-u-s-county-data-center-referendum-begins-in-georgia",
-   "title": "First U.S. County Data Center Referendum Begins in Georgia",
-   "url": "https://www.desmog.com/2026/12/21/first-u-s-county-data-center-referendum-begins-in-georgia/",
-   "source": "DeSmog",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Early voting began today in Coweta County, Georgia, on a measure to overturn the approval of an 829-acre data center, following an almost two-year local campaign to stop the project. If approved, the measure will also ban new data center projects in Coweta County, which has a population of roughly 160,000 people and …",
-   "image": null,
-   "published": "2026-12-21T19:27:16+00:00",
-   "first_seen": "2026-12-21T23:34:32.783380+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years",
-   "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
-   "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/20204546/Sorex_iNaturalist_130860386b-768x512.jpg",
-   "published": "2026-12-21T18:59:31+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss",
-   "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
-   "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18181232/01-brujo-galapagos-MaraSpeece-01605-768x512.jpg",
-   "published": "2026-12-21T18:53:54+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
-   "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Charities know how to get support to the people and places that are worst affected by global heating The climate crisis is far from the only injustice in the world. Nor is it the sole threat that humanity faces. But the fact that the countries most exposed to climate risks are those that have done least to cause them, …",
-   "image": "https://i.guim.co.uk/img/media/b0b51757629f412d998c70e0891fc17c02a45b4e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=01ad6e22967ec471054eb2e696317138",
-   "published": "2026-12-21T18:30:41+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/the-holidays-are-on-track-to-finalize-an-unsettling-u-s-record",
-   "title": "The holidays are on track to finalize an unsettling U.S. record",
-   "url": "https://yaleclimateconnections.org/2026/12/the-holidays-are-on-track-to-finalize-an-unsettling-u-s-record/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Despite Seattle getting clobbered by a pre-holiday snowstorm, widespread mildness is set to seal the deal on 2026 becoming the nation’s warmest year in history.",
-   "image": null,
-   "published": "2026-12-21T18:29:21+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body",
-   "title": "Kenyan communities take nuclear power plant concerns to UK-based accountability body",
-   "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In November 2026, communities affected by Kenya’s proposed first nuclear power plant project filed a complaint with the United Kingdom’s National Contact Point (NCP), a government body which handles complaints related to corporate conduct under the Organisation for Economic Co-operation and Development (OECD) …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21180448/FishingLakeVictoria_1-768x512.jpg",
-   "published": "2026-12-21T18:25:45+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says",
-   "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-   "url": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "MONTEVIDEO, Uruguay (AP) — The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21174904/AP26354681865279-768x512.jpg",
-   "published": "2026-12-21T17:53:19+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/WkSw3BbuH2I",
