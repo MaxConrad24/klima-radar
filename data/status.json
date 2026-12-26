@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:50:51.628584+00:00",
+ "updated": "2026-12-26T20:53:40.049298+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -158,7 +158,7 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
    "items": 39,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "RealClimate",
@@ -186,7 +186,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Severe Weather Europe",
@@ -228,7 +228,7 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Yale Climate Connections",

@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26T16:50:51.628584+00:00",
- "count": 170,
+ "updated": "2026-12-26T20:53:40.049298+00:00",
+ "count": 167,
  "items": [
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas …",
+   "image": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef",
+   "published": "2026-12-26T16:50:08+00:00",
+   "first_seen": "2026-12-26T16:50:51.628584+00:00"
+  },
   {
    "id": "https://www.severe-weather.eu/global-weather/powerful-noreaster-bomb-cyclone-northeast-mid-atlantic-snow-storm-brooke-december-2026-mk",
    "title": "Post-Christmas Nor’easter Storm Targets US East Coast With Snow and Flooding",
@@ -77,22 +93,6 @@
    "summary": "Hohe Gaspreise, ziemlich leere Gasspeicher? Markus Söder will in Deutschland Erdgas fracken. Die Potenziale sind begrenzt, die Förderung würde Jahre dauern, die Wirtschaftlichkeit ist fraglich, die Zustimmung vor Ort auch. Gut für den Ministerpräsidenten, dass es in Bayern kaum Vorkommen gibt.",
    "image": null,
    "published": "2026-12-26T11:00:00+01:00",
-   "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-   "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain on Saturday for …",
-   "image": "https://i.guim.co.uk/img/media/63faca6fed47153b457647be6eacf1cbd6199e25/357_21_2276_1823/master/2276.jpg?width=140&quality=85&auto=format&fit=max&s=cf9d96f9f4cf7ea14573ca5f21f64a05",
-   "published": "2026-12-26T10:23:41+00:00",
    "first_seen": "2026-12-26T16:50:51.628584+00:00"
   },
   {
@@ -186,6 +186,21 @@
    "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=4a9867b3f14db44de5d7ec174f3ad61e",
    "published": "2026-12-26T06:00:15+00:00",
    "first_seen": "2026-12-26T09:47:30.590231+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "title": "Arctic sea ice is hiding far more life than scientists expected",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+   "image": null,
+   "published": "2026-12-26T01:29:17-05:00",
+   "first_seen": "2026-12-26T20:53:40.049298+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
@@ -1705,22 +1720,6 @@
    "first_seen": "2026-12-22T21:57:17.045871+00:00"
   },
   {
-   "id": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo",
-   "title": "Severe storm to cause major holiday disruption in the US",
-   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-22T19:30:55+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
-  },
-  {
    "id": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
    "title": "Bargaining for Our Common Planet",
    "url": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
@@ -1734,36 +1733,6 @@
    "image": "https://media.jacobin.com/images/2026/12/905466181336.jpg",
    "published": "2026-12-22T18:57:58.956758+00:00",
    "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-   "title": "Small Solar Hits a Big Roadblock",
-   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
-   "published": "2026-12-22T18:46:37+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess",
-   "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
-   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22182801/Maasai-Jump-768x512.png",
-   "published": "2026-12-22T18:34:59+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
   },
   {
    "id": "https://truthout.org/articles/new-yorkers-resist-carceral-crackdown-after-jacky-liang-murder",
@@ -2567,21 +2536,6 @@
    "image": "https://i2.ytimg.com/vi/YAO7x2pGYPY/hqdefault.jpg",
    "published": "2026-12-13T14:00:34+00:00",
    "first_seen": "2026-12-13T17:29:29.783751+00:00"
-  },
-  {
-   "id": "https://truthout.org/articles/as-canada-and-us-fast-track-major-development-indigenous-youth-push-back",
-   "title": "As Canada and US Fast-Track Major Development, Indigenous Youth Push Back",
-   "url": "https://truthout.org/articles/as-canada-and-us-fast-track-major-development-indigenous-youth-push-back/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Indigenous groups say their rights must not be trampled for the sake of building mines and pipelines more quickly.",
-   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2308209267-1200x900.jpg",
-   "published": "2026-12-12T19:20:57+00:00",
-   "first_seen": "2026-12-13T02:51:28.259915+00:00"
   }
  ]
 }
