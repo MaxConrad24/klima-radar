@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-25T21:57:02.937897+00:00",
- "count": 196,
+ "updated": "2026-12-26T09:47:30.590231+00:00",
+ "count": 179,
  "items": [
+  {
+   "id": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove …",
+   "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
+   "published": "2026-12-26T08:00:17+00:00",
+   "first_seen": "2026-12-26T09:47:30.590231+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+   "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+   "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal? At 1.27pm on the hottest day of the hottest summer ever recorded in Britain , a call came in to West …",
+   "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=4a9867b3f14db44de5d7ec174f3ad61e",
+   "published": "2026-12-26T06:00:15+00:00",
+   "first_seen": "2026-12-26T09:47:30.590231+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
+   "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+   "image": null,
+   "published": "2026-12-25T23:46:00-08:00",
+   "first_seen": "2026-12-26T09:47:30.590231+00:00"
+  },
   {
    "id": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d",
    "title": "Lawinen-Gefahr in den Alpen: Dauerregen und Neuschnee lassen Risiko steigen",
@@ -1807,126 +1854,6 @@
    "first_seen": "2026-12-22T10:03:17.153463+00:00"
   },
   {
-   "id": "https://grist.org/language/antonio-guterres-un-shakespeare-climate-global-boiling",
-   "title": "António Guterres, the Shakespeare of climate language, is exiting the stage",
-   "url": "https://grist.org/language/antonio-guterres-un-shakespeare-climate-global-boiling/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The U.N. secretary-general’s vivid phrases (think \"global boiling\") captured headlines for years. Here’s how they were made.",
-   "image": null,
-   "published": "2026-12-22T09:45:00+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://grist.org/solutions/kyrgyzstan-glaciers-melting-water-climate-asia",
-   "title": "Kyrgyzstan’s glaciers are melting. This village is making new ones.",
-   "url": "https://grist.org/solutions/kyrgyzstan-glaciers-melting-water-climate-asia/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Turning winter runoff into giant ice towers could help the arid, landlocked country get more water when it’s most needed.",
-   "image": null,
-   "published": "2026-12-22T09:30:00+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate",
-   "title": "Microplastics are changing clouds — and possibly the climate",
-   "url": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Plastic particles can seed clouds and absorb sunlight. Scientists are just beginning to understand what that means for a warming planet.",
-   "image": null,
-   "published": "2026-12-22T09:15:00+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed",
-   "title": "10 notable books on conservation and the environment published in 2026",
-   "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across deserts and in the oceans, the effects of …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly-768x512.jpg",
-   "published": "2026-12-22T09:00:20+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://grist.org/energy/in-utah-developers-are-fracking-for-heat-how-much-clean-power-could-it-unlock",
-   "title": "In Utah, developers are fracking for heat. How much clean power could it unlock?",
-   "url": "https://grist.org/energy/in-utah-developers-are-fracking-for-heat-how-much-clean-power-could-it-unlock/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Geothermal is having a moment, thanks to innovation happening in the Beehive State.",
-   "image": null,
-   "published": "2026-12-22T09:00:00+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-   "title": "Guardian readers raise more than £400,000 for charity appeal",
-   "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Donations from thousands of people will help emergency responses to climate-related disasters around the world Donate to the 2026 Guardian charity appeal here More than £400,000 has been raised so far by generous readers for this year’s Guardian charity appeal , which is in support of some of the world’s poorest …",
-   "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
-   "published": "2026-12-22T08:14:35+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure",
-   "title": "Cashew boom puts sacred forests under pressure",
-   "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22072237/Mongabay_Thumbnail_Featured-338x512.jpg",
-   "published": "2026-12-22T07:24:19+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/deutschland/praktischer-umwelt-und-naturschutz-ist-auch-echte-demokratiearbeit",
-   "title": "\"Praktischer Umwelt- und Naturschutz ist auch echte Demokratiearbeit\"",
-   "url": "https://klimareporter.de/deutschland/praktischer-umwelt-und-naturschutz-ist-auch-echte-demokratiearbeit",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Mit ihrem fossilen Kurs gefährdet die AfD Umwelt und Klima, Jobs und damit die Zukunft des Landes, erklärt die neue BUND-Vorsitzende Anja Siegesmund . Im Interview spricht sie auch über den Streit um die Energiewende, eine Renaissance der Atomkraft, das Grüne Band und die politische Rolle der Umweltverbände.",
-   "image": null,
-   "published": "2026-12-22T07:00:27+01:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/22/rosebank-marine-pollution-fears",
    "title": "Rosebank marine pollution fears",
    "url": "https://theecologist.org/2026/dec/22/rosebank-marine-pollution-fears",
@@ -1955,51 +1882,6 @@
    "image": null,
    "published": "2026-12-22T06:51:55-05:00",
    "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds",
-   "title": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
-   "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22064152/03_Juv_Anson_Tse_4000-768x512.jpg",
-   "published": "2026-12-22T06:42:36+00:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit",
-   "title": "Trump Administration Cites BAAJA to Dismiss Washington Tribe’s Burial Grounds Lawsuit",
-   "url": "https://insideclimatenews.org/news/21122026/administration-cites-baaja-to-dismiss-washington-tribes-lawsuit/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The Department of Justice last week invoked the recently passed Bipartisan American Affordability and Jobs Act and its changes to the permitting process to defend the federal government in a lawsuit from the Lummi Nation over the desecration of ancestral burial grounds at Point Roberts, Washington. It’s the first …",
-   "image": null,
-   "published": "2026-12-22T00:11:47+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains",
-   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21093047/Rachophorus-kurniatiae-a-newly-described-species-of-flying-frog-c-Wahyu-Trilaksono-Museum-Zoologicum-Bogorie-768x512.avif",
-   "published": "2026-12-22T00:11:12+00:00",
-   "first_seen": "2026-12-22T10:03:17.153463+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127193?af=R",
@@ -2106,21 +1988,6 @@
    "image": null,
    "published": "2026-12-22T00:00:00+00:00",
    "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-   "title": "One Way to Get a Climate Grant Back: Call It Something Else",
-   "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Billions of dollars in green funding is still frozen. But for some companies, winning back a grant from the Trump administration is a matter of labeling.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21cli-grants-01-wbkz/21cli-grants-01-wbkz-mediumSquareAt3X.jpg",
-   "published": "2026-12-21T23:20:43+00:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
   },
   {
    "id": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
@@ -2425,129 +2292,6 @@
    "image": null,
    "published": "2026-12-19T08:30:03-05:00",
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
-   "title": "A 35‐year Satellite‐Constrained Estimate of Stratospheric Water Vapor Radiative Forcing From Methane Oxidation",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-19T00:00:00-08:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125568?af=R",
-   "title": "Contrasting Shifts in Tropical Cyclone Seasonality Across Global Basins",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125568?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-19T00:00:00-08:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125359?af=R",
-   "title": "Stronger Southern Ocean Cooling and Weaker North Atlantic Wind Stress Required for a Shallow Glacial AMOC in Coupled Climate Models",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125359?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-19T00:00:00-08:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125951?af=R",
-   "title": "A New Favorable Wind–Temperature Configuration for Dust Emission and Targeted Meteorological Observation: Insights From the 2026 Spring Festival Transboundary Dust Storm Event Forecasting",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125951?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-19T00:00:00-08:00",
-   "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04265-6",
-   "title": "The effects of global climate change on forest carbon sequestration potential in vegetation",
-   "url": "https://www.nature.com/articles/s43247-026-04265-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-19T00:00:00+00:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04323-z",
-   "title": "Reduced global increase of water storage need to buffer runoff variability than originally projected under climate change",
-   "url": "https://www.nature.com/articles/s43247-026-04323-z",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-19T00:00:00+00:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04338-6",
-   "title": "Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
-   "url": "https://www.nature.com/articles/s43247-026-04338-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-19T00:00:00+00:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s44458-026-00189-6",
-   "title": "Inventory differences create uncertainty in carbon emissions from Canada’s 2023 wildfires",
-   "url": "https://www.nature.com/articles/s44458-026-00189-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-19T00:00:00+00:00",
-   "first_seen": "2026-12-19T20:15:32.315270+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/i5qH2FnQBTs",
