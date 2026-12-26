@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:47:30.590231+00:00",
+ "updated": "2026-12-26T16:50:51.628584+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -46,7 +46,7 @@
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -109,7 +109,7 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Jacobin",
@@ -158,7 +158,7 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
    "items": 39,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "RealClimate",
@@ -186,14 +186,14 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Severe Weather Europe",
    "url": "https://www.severe-weather.eu/feed/",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 2
   },
   {
    "name": "Spiegel – Klimawandel",
@@ -221,7 +221,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Truthout",
@@ -235,7 +235,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 4
   },
   {
    "name": "YouTube – Andrewism",
@@ -298,7 +298,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -319,7 +319,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 3
+   "kept": 2
   }
  ]
 }
