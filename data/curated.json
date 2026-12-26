@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T19:55:00+01:00",
-  "lede": "Am ersten Weihnachtstag dominieren die Folgen extremer Niederschläge im Globalen Süden: In Kinshasa sind nach tagelangen Regenfällen mindestens 115 Menschen ums Leben gekommen – ertrunken, durch Stromschläge getötet oder unter eingestürzten Häusern begraben. In Nepal versuchen Menschen, die schon nach den Erdbeben vor über zehn Jahren alles neu aufbauen mussten, nach der Flutkatastrophe vom August erneut einen Neuanfang. Eine Rückschau auf fünf Attributionsstudien der World Weather Attribution zeigt, wie deutlich der Klimawandel 2026 Hitze und Feuerwetter verschärft hat.\n\nAus der Forschung kommen zwei Befunde über Tiere in einer veränderten Welt: Vor Ostgrönland finden inzwischen rund 16.000 Bartenwale reichlich Nahrung, weil das Meer wärmer und eisärmer geworden ist – mit unklaren Folgen für Narwale. Eine große Auswertung in Science zeigt zudem, dass menschengemachter Lärm bei vier von fünf untersuchten Arten Verhalten, Stoffwechsel oder Entwicklung verändert.\n\nEin roter Faden des Tages ist der Preis der Rohstoffe für die Energiewende: In Nordschweden bedroht eine von der EU beschleunigte Mine die letzte Wanderroute samischer Rentierherden, in Sambias Kupfergürtel ist erneut ein Absetzbecken gebrochen. Gute Nachrichten kommen aus Australien, wo New South Wales den Holzeinschlag in heimischen Wäldern bis 2030 beendet. In Deutschland fordert der Umweltpolitiker Michael Müller eine Effizienzrevolution, der Biologe Matthias Glaubrecht warnt vor der stillen Entleerung der Tierwelt.",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:45:00+01:00",
+  "lede": "Am zweiten Weihnachtstag steht das sich aufbauende Super-El-Niño im Mittelpunkt der Wissenschaft: Argo-Messbojen zeigen im Pazifik Rekordwärme unter der Meeresoberfläche, und eine neue Attributionsstudie kommt zu dem Schluss, dass der Klimawandel ein El Niño dieser Stärke rund 6,5-mal wahrscheinlicher gemacht hat. Eine Arbeit der TU Hamburg mahnt zugleich, Klimafolgen wie Hochwasser als Bandbreite statt als Einzelzahl zu kommunizieren – der Zufall im Klimasystem werde systematisch unterschätzt.\n\nDas Wetter selbst liefert die Begleitmusik: Deutschland erlebte statt weißer Weihnachten Dauerregen mit roten Unwetterwarnungen im bayerischen Alpenvorland, in den Alpen steigt die Lawinengefahr, und die Skiorte weichen mit neuen Liften in immer größere Höhen aus. Auf der Südhalbkugel steuert Rio de Janeiro auf 41 Grad zu, während der Süden Brasiliens mit Unwettern kämpft. Rückblicke auf Großbritanniens Waldbrandsommer und auf den Wiederaufbau nach Hurrikan Melissa in der Karibik zeigen, wie lange Extremereignisse nachwirken.\n\nIn der Analyse fragt ein Essay auf Resilience.org, ob der bloße Tausch von Fossilen gegen Erneuerbare ohne Wandel der Wirtschaftsordnung mehr ist als „grüner Kapitalismus“. Zum Jahresende blickt außerdem Inside Climate News in Video und Podcast auf die prägenden Klimageschichten von 2026 zurück.",
   "items": [
     {
-      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-      "source": "ScienceDaily / Frontiers in Marine Science",
+      "title": "Scientists uncover record heat below Pacific Ocean’s surface as historic El Niño develops",
+      "url": "https://kfor.com/news/scientists-uncover-record-heat-below-pacific-oceans-surface-as-historic-el-nino-develops",
+      "source": "KFOR / KTLA",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Ein Team um Mads Peter Heide-Jørgensen vom Grönländischen Institut für Naturressourcen schätzt, dass im Sommer 2024 rund 16.000 Buckel-, Finn- und Zwergwale vor Ostgrönland unterwegs waren – Buckelwale wurden dort vor 2006 praktisch nie gesichtet. Treiber sind offenbar um etwa 2 Grad wärmeres Wasser und schwindendes Meereis, wodurch die Lodde, ein wichtiger Futterfisch, nach Norden gewandert ist. Die Forschenden warnen, dass eisabhängige Narwale verdrängt werden könnten.",
-      "why": "Zeigt, wie schnell die Erwärmung arktische Nahrungsnetze umbaut – mit Gewinnern und Verlierern."
+      "summary": "Daten des Argo-Netzwerks robotischer Messbojen zeigen, dass die Wassertemperaturen in der Tiefe des äquatorialen Pazifiks im November mehr als 12 °C über dem Normalwert lagen. Forschende von Scripps und EuroArgo veröffentlichten Visualisierungen, die den Wärmeaufbau im Laufe des Jahres 2026 nachzeichnen.",
+      "why": "Die Wärme unter der Oberfläche ist der Treibstoff des sich verstärkenden El Niño, der 2027 zum neuen Rekordjahr machen könnte."
     },
     {
-      "title": "Human-made noise changes 80% of species studied, analysis finds",
-      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-      "source": "Mongabay",
+      "title": "Climate change has intensified exceptional El Niño events like the 2026/27 forecast",
+      "url": "https://climateattribution.org/resources/climate-change-has-intensified-exceptional-el-nino-events-like-the-2026-27-forecast/",
+      "source": "Environmental Research Letters (via Climate Attribution)",
       "lang": "en",
       "category": "wissenschaft",
-      "summary": "Eine in Science veröffentlichte Auswertung unter Leitung der Queen's University Belfast fasst 214 Experimente an 177 Arten zusammen. Bei 80 Prozent der Arten veränderte Lärm von Verkehr, Flugzeugen, Schiffen oder Baustellen mindestens ein Merkmal; im Mittel stiegen Stresshormone, das Immunsystem wurde geschwächt. Raubtiere jagten bei Lärm deutlich mehr, erbeuteten aber weniger; die Autoren fordern lärmarme Schutzzonen.",
-      "why": "Lärm ist ein unterschätzter Faktor der Biodiversitätskrise, der neben Klima und Lebensraumverlust wirkt."
+      "summary": "Sengupta, Freund und King wenden die Methoden der Extremereignis-Attribution erstmals auf eine El-Niño-Prognose an. Ihr Ergebnis: Ein Ereignis in der vorhergesagten Größenordnung ist durch den menschengemachten Klimawandel etwa 6,5-mal wahrscheinlicher und rund 0,6 °C wärmer als in einem vorindustriellen Klima.",
+      "why": "Die Studie verknüpft das natürliche Klimaphänomen El Niño direkt mit der menschengemachten Erwärmung."
     },
     {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-      "source": "BBC",
+      "title": "Der blinde Fleck der Klimafolgenforschung",
+      "url": "https://doi.org/10.1038/s41467-026-80535-3",
+      "source": "TU Hamburg / Nature Communications",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Benjamin Poschlod und Simon Michael Papalexiou zeigen am Beispiel der Ammer in Oberbayern, wie stark natürliche Schwankungen Klimafolgen-Abschätzungen prägen: In 33 von 50 gleich plausiblen Modellläufen wird die höchste Hochwasser-Meldestufe in 20 Jahren nie erreicht, in anderen bis zu dreimal. Die Autoren fordern, Folgen wie Hochwasser oder Dürren als Bandbreite anzugeben.",
+      "why": "Für Anpassungsplanung in Deutschland ist entscheidend, ob Risiken als Einzelwert oder als realistische Spanne kommuniziert werden."
+    },
+    {
+      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+      "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea",
+      "source": "Penn State / Journal of Geophysical Research: Oceans",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Team der Penn State hat per Satellit untersucht, wie große arktische Flüsse im Frühjahr das Küsteneis aufbrechen und Sedimentfahnen ins Meer tragen. An der Lena setzen diese Fahnen inzwischen rund zwei Wochen früher ein, an Kolyma und Mackenzie etwa eine Woche früher.",
+      "why": "Die Flussmündungen sind ein bislang kaum beobachteter Teil des arktischen Wandels mit Folgen für Küsten und Ökosysteme."
+    },
+    {
+      "title": "Wetter zu Weihnachten 2026: DWD-Wetterdienst warnt amtlich in Stufe rot",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101591020/wetter-zu-weihnachten-2026-in-deutschland-wetterdienst-warnt-amtlich.html",
+      "source": "t-online",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Der Deutsche Wetterdienst gab über die Feiertage für weite Teile Deutschlands Warnungen vor ergiebigem Dauerregen heraus, im Süden Bayerns an der Grenze zu Österreich auf der dritten Warnstufe. Auch Erdrutsche wurden nicht ausgeschlossen; Warnungen galten zudem für Sachsen, Thüringen und Nordrhein-Westfalen.",
+      "why": "Milde, nasse Weihnachten statt Schnee passen ins Bild sich verschiebender Winter in Mitteleuropa."
+    },
+    {
+      "title": "Lawinen-Gefahr in den Alpen: Dauerregen und Neuschnee lassen Risiko steigen",
+      "url": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d",
+      "source": "Spiegel",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Nach kräftigen Schneefällen in den Hochlagen und Regen weiter unten ist die Lawinengefahr in Bayern und Österreich sprunghaft gestiegen. Fachleute warnen Wintersportlerinnen und -sportler eindringlich davor, gesicherte Pisten zu verlassen.",
+      "why": "Die Kombination aus Regen bis in mittlere Höhen und viel Neuschnee oben macht die Schneedecke besonders instabil."
+    },
+    {
+      "title": "Rio Faces 41C Heat as Southern Brazil Floods",
+      "url": "https://www.riotimesonline.com/brazil-heat-warning-rio-sao-paulo-south-floods-dec-2026/",
+      "source": "The Rio Times",
       "lang": "en",
       "category": "extremwetter",
-      "summary": "Nach heftigen Regenfällen sind in der kongolesischen Hauptstadt Kinshasa mindestens 115 Menschen gestorben. Einige ertranken, andere starben durch Stromschläge oder beim Einsturz von Gebäuden; bereits am 21. Dezember hatten Erdrutsche im Stadtteil Mont-Ngafula mindestens 20 Menschen getötet. Der Wetterdienst hatte für Dezember bis Februar überdurchschnittliche Niederschläge vorhergesagt.",
-      "why": "Eine Millionenstadt mit vielen informellen Siedlungen an Hängen ist Starkregen nahezu schutzlos ausgeliefert – ein Beispiel für Klimarisiko und Ungleichheit."
+      "summary": "Für Rio de Janeiro und São Paulo gilt bis Montag die höchste Hitzewarnstufe, für Rio werden bis zu 41 °C erwartet; schon an Heiligabend wurde dort der Höchstwert des Jahres gemessen. Gleichzeitig treffen Unwetter und Überschwemmungen den Süden Brasiliens.",
+      "why": "Hitze im Norden und Fluten im Süden Brasiliens zeigen das typische Doppelgesicht eines starken El-Niño-Sommers."
     },
     {
-      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Die Reportage rekonstruiert einen einzigen Augusttag im Rekordsommer 2026, an dem in Großbritannien zahlreiche Wald- und Flächenbrände gleichzeitig loderten – bei einem Großfeuer in Stourbridge stand zunächst nur ein Löschfahrzeug bereit. Sie fragt, wie sich Feuerwehren und Gemeinden auf diese neue Normalität einstellen können.",
+      "why": "Waldbrände werden auch in gemäßigten Breiten zum strukturellen Problem, auf das Einsatzkräfte nicht vorbereitet sind."
+    },
+    {
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Der Guardian besucht Menschen in der Karibik, die beim tödlichsten Sturm der Region ihr Zuhause verloren haben, und zeigt, wie lokale Initiativen beim Wiederaufbau helfen. Die Geschichten machen deutlich, wie lange die Folgen eines Hurrikans nach dem Verschwinden aus den Schlagzeilen andauern.",
+      "why": "Der humanitäre Langzeitschaden von Klimakatastrophen bleibt oft unsichtbar und unterfinanziert."
+    },
+    {
+      "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+      "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
       "source": "New York Times",
       "lang": "en",
-      "category": "extremwetter",
-      "summary": "Die Reportage begleitet Menschen in Nepal, die von der Flutkatastrophe im August getroffen wurden. Viele von ihnen hatten nach den Erdbeben vor mehr als einem Jahrzehnt ihre Häuser und ihr Leben bereits einmal wieder aufgebaut. Nun stehen sie erneut vor dem Neuanfang und sind auf Hilfe angewiesen.",
-      "why": "Zeigt, wie sich Katastrophen in armen Bergregionen überlagern und Anpassungsfähigkeit aufzehren."
+      "category": "news",
+      "summary": "Weil die Winter in den Alpen milder und schneeärmer werden, investieren Skigebiete in neue Lifte, die höher gelegene Hänge erschließen. Die Recherche zeigt, dass dieser Ausweg teuer ist und auf Dauer womöglich nicht ausreicht.",
+      "why": "Das Beispiel zeigt die Grenzen kapitalintensiver Anpassung in einer Branche, deren Grundlage wegschmilzt."
     },
     {
-      "title": "Five extreme weather events in 2026 where climate change played a central role",
-      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
-      "source": "Mongabay",
+      "title": "Swapping fossil fuels for renewables creates ‘green capitalism’ in a system that treats nature as a resource",
+      "url": "https://www.resilience.org/stories/2026-12-23/swapping-fossil-fuels-for-renewables-creates-green-capitalism-in-a-system-that-treats-nature-as-a-resource/",
+      "source": "Resilience.org",
       "lang": "en",
-      "category": "extremwetter",
-      "summary": "Mongabay fasst fünf Studien der World Weather Attribution zusammen: Die Vormonsun-Hitzewelle in Indien und Pakistan wurde durch den Klimawandel etwa dreimal wahrscheinlicher und rund 1 Grad heißer, das Feuerwetter in Zentralspanien mindestens 20-mal wahrscheinlicher. Auch die Brände in Indonesien, die Hitze während der Hadsch in Mekka und gefährlich heiße Bedingungen bei der Fußball-WM in Nordamerika werden eingeordnet.",
-      "why": "Ein kompakter Jahresüberblick, der zeigt, wie messbar der menschliche Fingerabdruck an Extremwetter inzwischen ist."
+      "category": "analyse",
+      "summary": "Der Umweltingenieur Lubio Lenin Cardozo argumentiert, dass ein reiner Wechsel der Energiequelle ohne Änderung des wachstumsabhängigen Wirtschaftsmodells nur „grünen Kapitalismus“ hervorbringe. Dezentrale Solarenergie könne zwar Energiesouveränität für Gemeinschaften ermöglichen, drohe aber ebenfalls von Konzernen vereinnahmt zu werden; ohne Antworten auf Ungleichheit und die Ausbeutung des Globalen Südens gebe es keine Klimagerechtigkeit.",
+      "why": "Der Essay verbindet Energiewende, politische Ökonomie und Nord-Süd-Gerechtigkeit (Meinungsbeitrag)."
     },
     {
-      "title": "Rare Earths Versus Reindeer",
-      "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+      "title": "The Big Stories of 2026",
+      "url": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap/",
       "source": "Inside Climate News",
       "lang": "en",
-      "category": "news",
-      "summary": "Bei Kiruna in Nordschweden will der Staatskonzern LKAB die Lagerstätte Per Geijer erschließen – vor allem Eisenerz, mit Seltenen Erden als Nebenprodukt. Die Mine würde die letzte, nur rund 50 Meter breite Wanderroute der samischen Rentiergemeinschaften Gabna und Laevas blockieren. Die EU hat das Projekt unter dem Critical Raw Materials Act als strategisch eingestuft, was Genehmigungen stark beschleunigen soll.",
-      "why": "Zeigt den Konflikt zwischen Rohstoffhunger der Energiewende und den Rechten indigener Gemeinschaften mitten in Europa."
-    },
-    {
-      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-      "source": "Mongabay",
-      "lang": "en",
-      "category": "news",
-      "summary": "Im sambischen Kupfergürtel ist bei Kitwe erneut der Damm eines Absetzbeckens für Bergbauabfälle gebrochen; trübes Wasser floss in einen Bach und den Kafue-Fluss. Die Regierung riet Anwohnern, das Wasser weder zu trinken noch zum Kochen oder für Vieh zu nutzen, Messwerte zu Schwermetallen standen noch aus. Es ist mindestens der vierte giftige Austritt in der Region seit Anfang 2025 – während Sambia seine Kupferförderung bis 2031 mehr als verdreifachen will.",
-      "why": "Kupfer ist zentral für Elektrifizierung – die Umweltkosten tragen oft Gemeinden im Globalen Süden."
-    },
-    {
-      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-      "source": "Mongabay",
-      "lang": "en",
-      "category": "news",
-      "summary": "New South Wales beendet den Holzeinschlag in staatlichen Naturwäldern schrittweise ab 2027 bis Juli 2030 und setzt stattdessen auf Plantagen. Die Regierung begründet den Schritt auch mit jahrelangen Verlusten der Hartholzsparte; über 1,5 Millionen Hektar sollen geschützt werden. Für Beschäftigte und Sägewerke gibt es ein Übergangspaket, die Holzindustrie kritisiert die Entscheidung.",
-      "why": "Ein seltener Fall, in dem ökonomische und ökologische Argumente gemeinsam zum Schutz alter Wälder führen – wichtig für Kohlenstoffspeicher und bedrohte Arten wie den Großen Gleitbeutler."
-    },
-    {
-      "title": "„Gegen die Dunkelflaute im Hirn“",
-      "url": "https://klimareporter.de/strom/gegen-die-dunkelflaute-im-hirn",
-      "source": "Klimareporter°",
-      "lang": "de",
-      "category": "news",
-      "summary": "Michael Müller, SPD-Umweltpolitiker und Vorsitzender der Naturfreunde, fordert im Interview eine Effizienzrevolution als Voraussetzung für ein vollständig erneuerbares Stromsystem. Bisherige Bundesregierungen hätten auf Angebotspolitik gesetzt und die Nachfrageseite vernachlässigt; die Pläne für neue Gaskraftwerke hält er für überdimensioniert. Er plädiert für Flexibilität, Speicher, einen stärkeren europäischen Netzverbund und eine Debatte über Suffizienz.",
-      "why": "Eine Stimme aus der SPD, die die Energiewende-Politik der eigenen Koalition grundsätzlich kritisiert (Meinungsbeitrag)."
-    },
-    {
-      "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
-      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
-      "source": "tagesschau.de",
-      "lang": "de",
-      "category": "news",
-      "summary": "Hopfen reagiert empfindlich auf Hitze und Trockenheit, weshalb die Branche zunehmend auf hitzeresistente Neuzüchtungen setzt. Für Brauereien bedeutet das eine Umstellung bei Rohstoffen und Rezepturen. Der Beitrag geht der Frage nach, ob sich dadurch auch der Geschmack des Biers verändert.",
-      "why": "Ein alltagsnahes Beispiel dafür, wie die Erwärmung schon heute Landwirtschaft und regionale Produkte in Deutschland verändert."
-    },
-    {
-      "title": "Biologe über Entleerung der Tierwelt: „Wir Menschen denken, wir seien etwas ganz Besonderes“",
-      "url": "https://taz.de/Biologe-ueber-Entleerung-der-Tierwelt/!6235394/",
-      "source": "taz",
-      "lang": "de",
-      "category": "analyse",
-      "summary": "Der Hamburger Evolutionsbiologe Matthias Glaubrecht beschreibt im Gespräch eine schleichende Entleerung der Tierwelt, die kaum jemand bemerkt, etwa bei Rebhuhn und Kiebitz. Das Artensterben sei so gravierend wie die Klimakrise, beide wurzelten im menschlichen Ressourcenverbrauch. Er warnt vor dem Verlust zivilisatorischer Grundlagen, hält Lernen aber für möglich und nennt die Wiedervernässung von Mooren als positives Beispiel.",
-      "why": "Verbindet Biodiversitäts- und Klimakrise und kritisiert die Verengung der Debatte auf CO₂."
-    },
-    {
-      "title": "Inaction on Carbon Emissions Is Tantamount to Accepting Mass Death as Policy",
-      "url": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy/",
-      "source": "Truthout",
-      "lang": "en",
-      "category": "analyse",
-      "summary": "Der Autor Max Wilbert argumentiert, dass der Klimawandel bereits massenhaft Menschenleben kostet, während die Emissionen weiter steigen. Individuelle Verhaltensänderungen und grüner Konsum reichten nicht; er fordert den Ausstieg aus der fossilen Wirtschaft, Degrowth und direkte Aktion. Als Beispiel verweist er auf die Gletscherflut in Nepal und die enorme Ungleichheit der Pro-Kopf-Emissionen zwischen USA und Nepal.",
-      "why": "Eine radikale Position, die Klimakrise, Wachstumszwang und globale Ungerechtigkeit zusammendenkt (Meinungsbeitrag)."
+      "category": "video",
+      "summary": "Das Team von Inside Climate News blickt in Video und Podcast auf vier der folgenreichsten Themen des Jahres zurück – vom Super-El-Niño und Extremwetter bis zu den Rückbauten der US-Klima- und Umweltpolitik. Dazu gibt es einen Ausblick, wie sich diese Geschichten 2027 weiterentwickeln könnten.",
+      "why": "Ein kompakter Jahresrückblick, der Wetterextreme und politische Rückschritte zusammenführt."
     }
   ]
 }

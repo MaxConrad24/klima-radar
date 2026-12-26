@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:45:00+01:00",
+  "lede": "Am zweiten Weihnachtstag steht das sich aufbauende Super-El-Niño im Mittelpunkt der Wissenschaft: Argo-Messbojen zeigen im Pazifik Rekordwärme unter der Meeresoberfläche, und eine neue Attributionsstudie kommt zu dem Schluss, dass der Klimawandel ein El Niño dieser Stärke rund 6,5-mal wahrscheinlicher gemacht hat. Eine Arbeit der TU Hamburg mahnt zugleich, Klimafolgen wie Hochwasser als Bandbreite statt als Einzelzahl zu kommunizieren – der Zufall im Klimasystem werde systematisch unterschätzt.\n\nDas Wetter selbst liefert die Begleitmusik: Deutschland erlebte statt weißer Weihnachten Dauerregen mit roten Unwetterwarnungen im bayerischen Alpenvorland, in den Alpen steigt die Lawinengefahr, und die Skiorte weichen mit neuen Liften in immer größere Höhen aus. Auf der Südhalbkugel steuert Rio de Janeiro auf 41 Grad zu, während der Süden Brasiliens mit Unwettern kämpft. Rückblicke auf Großbritanniens Waldbrandsommer und auf den Wiederaufbau nach Hurrikan Melissa in der Karibik zeigen, wie lange Extremereignisse nachwirken.\n\nIn der Analyse fragt ein Essay auf Resilience.org, ob der bloße Tausch von Fossilen gegen Erneuerbare ohne Wandel der Wirtschaftsordnung mehr ist als „grüner Kapitalismus“. Zum Jahresende blickt außerdem Inside Climate News in Video und Podcast auf die prägenden Klimageschichten von 2026 zurück.",
+  "items": [
+    {
+      "title": "Scientists uncover record heat below Pacific Ocean’s surface as historic El Niño develops",
+      "url": "https://kfor.com/news/scientists-uncover-record-heat-below-pacific-oceans-surface-as-historic-el-nino-develops",
+      "source": "KFOR / KTLA",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Daten des Argo-Netzwerks robotischer Messbojen zeigen, dass die Wassertemperaturen in der Tiefe des äquatorialen Pazifiks im November mehr als 12 °C über dem Normalwert lagen. Forschende von Scripps und EuroArgo veröffentlichten Visualisierungen, die den Wärmeaufbau im Laufe des Jahres 2026 nachzeichnen.",
+      "why": "Die Wärme unter der Oberfläche ist der Treibstoff des sich verstärkenden El Niño, der 2027 zum neuen Rekordjahr machen könnte."
+    },
+    {
+      "title": "Climate change has intensified exceptional El Niño events like the 2026/27 forecast",
+      "url": "https://climateattribution.org/resources/climate-change-has-intensified-exceptional-el-nino-events-like-the-2026-27-forecast/",
+      "source": "Environmental Research Letters (via Climate Attribution)",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Sengupta, Freund und King wenden die Methoden der Extremereignis-Attribution erstmals auf eine El-Niño-Prognose an. Ihr Ergebnis: Ein Ereignis in der vorhergesagten Größenordnung ist durch den menschengemachten Klimawandel etwa 6,5-mal wahrscheinlicher und rund 0,6 °C wärmer als in einem vorindustriellen Klima.",
+      "why": "Die Studie verknüpft das natürliche Klimaphänomen El Niño direkt mit der menschengemachten Erwärmung."
+    },
+    {
+      "title": "Der blinde Fleck der Klimafolgenforschung",
+      "url": "https://doi.org/10.1038/s41467-026-80535-3",
+      "source": "TU Hamburg / Nature Communications",
+      "lang": "de",
+      "category": "wissenschaft",
+      "summary": "Benjamin Poschlod und Simon Michael Papalexiou zeigen am Beispiel der Ammer in Oberbayern, wie stark natürliche Schwankungen Klimafolgen-Abschätzungen prägen: In 33 von 50 gleich plausiblen Modellläufen wird die höchste Hochwasser-Meldestufe in 20 Jahren nie erreicht, in anderen bis zu dreimal. Die Autoren fordern, Folgen wie Hochwasser oder Dürren als Bandbreite anzugeben.",
+      "why": "Für Anpassungsplanung in Deutschland ist entscheidend, ob Risiken als Einzelwert oder als realistische Spanne kommuniziert werden."
+    },
+    {
+      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
+      "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/satellite-images-illustrate-arctic-river-patterns-amid-melting-sea",
+      "source": "Penn State / Journal of Geophysical Research: Oceans",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Team der Penn State hat per Satellit untersucht, wie große arktische Flüsse im Frühjahr das Küsteneis aufbrechen und Sedimentfahnen ins Meer tragen. An der Lena setzen diese Fahnen inzwischen rund zwei Wochen früher ein, an Kolyma und Mackenzie etwa eine Woche früher.",
+      "why": "Die Flussmündungen sind ein bislang kaum beobachteter Teil des arktischen Wandels mit Folgen für Küsten und Ökosysteme."
+    },
+    {
+      "title": "Wetter zu Weihnachten 2026: DWD-Wetterdienst warnt amtlich in Stufe rot",
+      "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101591020/wetter-zu-weihnachten-2026-in-deutschland-wetterdienst-warnt-amtlich.html",
+      "source": "t-online",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Der Deutsche Wetterdienst gab über die Feiertage für weite Teile Deutschlands Warnungen vor ergiebigem Dauerregen heraus, im Süden Bayerns an der Grenze zu Österreich auf der dritten Warnstufe. Auch Erdrutsche wurden nicht ausgeschlossen; Warnungen galten zudem für Sachsen, Thüringen und Nordrhein-Westfalen.",
+      "why": "Milde, nasse Weihnachten statt Schnee passen ins Bild sich verschiebender Winter in Mitteleuropa."
+    },
+    {
+      "title": "Lawinen-Gefahr in den Alpen: Dauerregen und Neuschnee lassen Risiko steigen",
+      "url": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d",
+      "source": "Spiegel",
+      "lang": "de",
+      "category": "extremwetter",
+      "summary": "Nach kräftigen Schneefällen in den Hochlagen und Regen weiter unten ist die Lawinengefahr in Bayern und Österreich sprunghaft gestiegen. Fachleute warnen Wintersportlerinnen und -sportler eindringlich davor, gesicherte Pisten zu verlassen.",
+      "why": "Die Kombination aus Regen bis in mittlere Höhen und viel Neuschnee oben macht die Schneedecke besonders instabil."
+    },
+    {
+      "title": "Rio Faces 41C Heat as Southern Brazil Floods",
+      "url": "https://www.riotimesonline.com/brazil-heat-warning-rio-sao-paulo-south-floods-dec-2026/",
+      "source": "The Rio Times",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Für Rio de Janeiro und São Paulo gilt bis Montag die höchste Hitzewarnstufe, für Rio werden bis zu 41 °C erwartet; schon an Heiligabend wurde dort der Höchstwert des Jahres gemessen. Gleichzeitig treffen Unwetter und Überschwemmungen den Süden Brasiliens.",
+      "why": "Hitze im Norden und Fluten im Süden Brasiliens zeigen das typische Doppelgesicht eines starken El-Niño-Sommers."
+    },
+    {
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Die Reportage rekonstruiert einen einzigen Augusttag im Rekordsommer 2026, an dem in Großbritannien zahlreiche Wald- und Flächenbrände gleichzeitig loderten – bei einem Großfeuer in Stourbridge stand zunächst nur ein Löschfahrzeug bereit. Sie fragt, wie sich Feuerwehren und Gemeinden auf diese neue Normalität einstellen können.",
+      "why": "Waldbrände werden auch in gemäßigten Breiten zum strukturellen Problem, auf das Einsatzkräfte nicht vorbereitet sind."
+    },
+    {
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Der Guardian besucht Menschen in der Karibik, die beim tödlichsten Sturm der Region ihr Zuhause verloren haben, und zeigt, wie lokale Initiativen beim Wiederaufbau helfen. Die Geschichten machen deutlich, wie lange die Folgen eines Hurrikans nach dem Verschwinden aus den Schlagzeilen andauern.",
+      "why": "Der humanitäre Langzeitschaden von Klimakatastrophen bleibt oft unsichtbar und unterfinanziert."
+    },
+    {
+      "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+      "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+      "source": "New York Times",
+      "lang": "en",
+      "category": "news",
+      "summary": "Weil die Winter in den Alpen milder und schneeärmer werden, investieren Skigebiete in neue Lifte, die höher gelegene Hänge erschließen. Die Recherche zeigt, dass dieser Ausweg teuer ist und auf Dauer womöglich nicht ausreicht.",
+      "why": "Das Beispiel zeigt die Grenzen kapitalintensiver Anpassung in einer Branche, deren Grundlage wegschmilzt."
+    },
+    {
+      "title": "Swapping fossil fuels for renewables creates ‘green capitalism’ in a system that treats nature as a resource",
+      "url": "https://www.resilience.org/stories/2026-12-23/swapping-fossil-fuels-for-renewables-creates-green-capitalism-in-a-system-that-treats-nature-as-a-resource/",
+      "source": "Resilience.org",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Umweltingenieur Lubio Lenin Cardozo argumentiert, dass ein reiner Wechsel der Energiequelle ohne Änderung des wachstumsabhängigen Wirtschaftsmodells nur „grünen Kapitalismus“ hervorbringe. Dezentrale Solarenergie könne zwar Energiesouveränität für Gemeinschaften ermöglichen, drohe aber ebenfalls von Konzernen vereinnahmt zu werden; ohne Antworten auf Ungleichheit und die Ausbeutung des Globalen Südens gebe es keine Klimagerechtigkeit.",
+      "why": "Der Essay verbindet Energiewende, politische Ökonomie und Nord-Süd-Gerechtigkeit (Meinungsbeitrag)."
+    },
+    {
+      "title": "The Big Stories of 2026",
+      "url": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap/",
+      "source": "Inside Climate News",
+      "lang": "en",
+      "category": "video",
+      "summary": "Das Team von Inside Climate News blickt in Video und Podcast auf vier der folgenreichsten Themen des Jahres zurück – vom Super-El-Niño und Extremwetter bis zu den Rückbauten der US-Klima- und Umweltpolitik. Dazu gibt es einen Ausblick, wie sich diese Geschichten 2027 weiterentwickeln könnten.",
+      "why": "Ein kompakter Jahresrückblick, der Wetterextreme und politische Rückschritte zusammenführt."
+    }
+  ]
+}
