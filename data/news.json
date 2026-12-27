@@ -1,7 +1,158 @@
 {
- "updated": "2026-12-26T20:53:40.049298+00:00",
- "count": 167,
+ "updated": "2026-12-27T10:07:31.360839+00:00",
+ "count": 153,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+   "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+   "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+   "image": null,
+   "published": "2026-12-27T10:01:57+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary-general after António Guterres leaves in a few days.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00CLI-UN-CLIMATE-01-tmbh/00CLI-UN-CLIMATE-01-tmbh-mediumSquareAt3X.jpg",
+   "published": "2026-12-27T10:01:40+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration",
+   "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+   "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake Missoula by the massive receding glaciers at the end of the last …",
+   "image": null,
+   "published": "2026-12-27T10:00:00+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production",
+   "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+   "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Read this article in Chinese 阅读本文中文版. Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that could alter Earth’s atmospheric chemistry for the next 1,000 years. Located in an industrial park on the outskirts of Hohhot, the plant started producing sulfur …",
+   "image": null,
+   "published": "2026-12-27T09:55:00+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93",
+   "title": "中国大幅扩产全球最强效温室气体",
+   "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 …",
+   "image": null,
+   "published": "2026-12-27T09:50:00+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/energiewende/die-transformation-laeuft-und-kaum-einer-merkts",
+   "title": "Die Transformation läuft – und kaum einer merkt’s",
+   "url": "https://klimareporter.de/energiewende/die-transformation-laeuft-und-kaum-einer-merkts",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Die Aufregung über Spritpreise und Gesetzespakete hat überdeckt, dass die Energiewende trotzdem voranschreitet – und zwar viel besser, als es bei den meisten angekommen sein dürfte. Erneuerbare Energien lassen sich auch von rückwärtsgewandten Politikern kaum noch aufhalten.",
+   "image": null,
+   "published": "2026-12-27T09:00:00+01:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
+   "title": "New Manx scheme could pay landowners to help nature",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png",
+   "published": "2026-12-27T07:17:44+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+   "title": "Beavers and their baby create new wetland habitat",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg",
+   "published": "2026-12-27T07:14:48+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
+   "title": "Rise in rare bird sightings part of climate change",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg",
+   "published": "2026-12-27T07:08:19+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+   "title": "What happened in Türkiye? Picking through the wreckage of Cop31",
+   "url": "https://www.theguardian.com/environment/2026/nov/26/cop31-ends-in-disarray-what-went-wrong-and-what-happens-next",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The fallout from a fractious summit and the fight over climate action • Don’t get Down to Earth delivered to your inbox? Sign up here By the time the gavel finally came down on Cop31 at 7.33pm on Sunday in Türkiye, the blame game for its failure had already begun. What happened in the final session of the two-week …",
+   "image": "https://i.guim.co.uk/img/media/ae9ed9a8ec666bcfb5d1242b8e3492dea325639c/909_0_5949_4760/master/5949.jpg?width=140&quality=85&auto=format&fit=max&s=fa52d566e2df8bf58cb9b71775705abd",
+   "published": "2026-12-27T07:00:43+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
   {
    "id": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
    "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
@@ -186,6 +337,21 @@
    "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=4a9867b3f14db44de5d7ec174f3ad61e",
    "published": "2026-12-26T06:00:15+00:00",
    "first_seen": "2026-12-26T09:47:30.590231+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
+   "title": "Distribution of the Basal Conditions at Lake Vostok, Antarctica, From Radar Statistical Reflectometry",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+   "image": null,
+   "published": "2026-12-26T04:26:38-08:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
   },
   {
    "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
@@ -1206,187 +1372,6 @@
    "first_seen": "2026-12-23T17:53:49.351047+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-   "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-   "url": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg",
-   "published": "2026-12-23T10:02:34+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/23122026/2026-year-in-climate",
-   "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
-   "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned would trigger a cascade of worsening climate impacts. But the Trump administration kept digging, …",
-   "image": null,
-   "published": "2026-12-23T10:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise",
-   "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-   "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Néstor Rodriguez has big plans for managing the steady stream of plastic trash that inundates the …",
-   "image": null,
-   "published": "2026-12-23T09:55:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy",
-   "title": "California Governor Gavin Newsom’s complicated climate legacy",
-   "url": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Over the last eight years, California deployed record amounts of clean energy and millions of EVs, even as high gas prices and political headwinds challenged its climate ambitions.",
-   "image": null,
-   "published": "2026-12-23T09:45:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all",
-   "title": "Making New York City’s Clean Energy Transition Affordable for All",
-   "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures. This summer, Mayor Zohran Mamdani appointed Annel Hernandez …",
-   "image": null,
-   "published": "2026-12-23T09:45:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood",
-   "title": "Congress sped up permitting. Fishing communities fear for their livelihood.",
-   "url": "https://grist.org/regulation/congress-sped-up-permitting-fishing-communities-fear-for-their-livelihood/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "From Alaska to New England, fishers worry BAAJA will limit their ability to protect the waters they depend on.",
-   "image": null,
-   "published": "2026-12-23T09:30:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807",
-   "title": "Wetterphänomen El Niño in Bolivien: 35 Bergleute nach schweren Überschwemmungen eingeschlossen",
-   "url": "https://taz.de/Wetterphaenomen-El-Nino-in-Bolivien/!6240807/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Der Klimawandel verschärft die Folgen extremer Wetterereignisse: In Bolivien sind 35 Goldgräber nach Überschwemmungen eingeschlossen. mehr...",
-   "image": "https://taz.de/picture/8944593/948/42814312.jpeg",
-   "published": "2026-12-23T09:19:00+01:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom",
-   "title": "How this monster El Niño is scrambling the animal kingdom",
-   "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Record ocean temperatures are redrawing the boundaries of where wildlife can live. It’s a preview of the changes that climate change will bring.",
-   "image": null,
-   "published": "2026-12-23T09:15:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/wolken-wandern-in-die-nacht",
-   "title": "Wolken wandern in die Nacht",
-   "url": "https://klimareporter.de/erdsystem/wolken-wandern-in-die-nacht",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Wird es wärmer, wandern die mächtigen Gewitterwolken der Tropen immer häufiger vom Tag in die Nacht. Hamburger Forschende zeigen: Das heizt die Erde zusätzlich auf.",
-   "image": null,
-   "published": "2026-12-23T09:03:05+01:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change",
-   "title": "How climate change is helping trees fight climate change",
-   "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
-   "source": "Grist",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "New research finds that photosynthesis rates jumped by roughly 25 percent last century as CO2 pollution skyrocketed.",
-   "image": null,
-   "published": "2026-12-23T09:00:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed",
-   "title": "EU antideforestation law goes into effect — finally",
-   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally__trashed/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22175644/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal_resized-768x512.jpg",
-   "published": "2026-12-23T08:59:07+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.severe-weather.eu/long-range-2/january-2027-forecast-stratospheric-warming-polar-vortex-disruption-cold-signals-united-states-canada-europe-fa",
-   "title": "January 2027 Forecast: A Mild Start Before Stratospheric Warming Disrupts the Polar Vortex",
-   "url": "https://www.severe-weather.eu/long-range-2/january-2027-forecast-stratospheric-warming-polar-vortex-disruption-cold-signals-united-states-canada-europe-fa/",
-   "source": "Severe Weather Europe",
-   "lang": "en",
-   "category": "extremwetter",
-   "tags": [
-    "extremwetter"
-   ],
-   "summary": "The Super El Niño shows strong control of the weather pattern as January 2027 begins, with a mild start across much of the United States ... Read more The post January 2027 Forecast: A Mild Start Before Stratospheric Warming Disrupts the Polar Vortex by author Andrej Flis appeared first on Severe Weather Europe .",
-   "image": null,
-   "published": "2026-12-23T08:47:39+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
    "id": "https://theecologist.org/2026/dec/23/were-pumped",
    "title": "'We're pumped!'",
    "url": "https://theecologist.org/2026/dec/23/were-pumped",
@@ -1399,113 +1384,6 @@
    "summary": "'We're pumped!' Channel News brendan 23rd December 2026 Teaser Media",
    "image": null,
    "published": "2026-12-23T08:20:19+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-   "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-   "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trend Chiffchaff populations have increased by more than 1,400% in Scotland over the past 30 years, in a boom that experts say is changing the sound of the country’s spring. The chiffchaff is a small, migratory, …",
-   "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=140&quality=85&auto=format&fit=max&s=892c5adf1148b36f31c88ad6b8b15953",
-   "published": "2026-12-23T08:00:28+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures were recorded across south-eastern …",
-   "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&quality=85&auto=format&fit=max&s=fbf89a6a6d776353ea3ea33af0664248",
-   "published": "2026-12-23T06:42:29+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-   "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
-   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The year is done! Thank goodness! So what were the most guano-adjacent bits? Sign up here to get an email whenever First Dog cartoons are published Get all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
-   "image": "https://i.guim.co.uk/img/media/2a7216fe49f1c3cd72bfc73050186165ec471390/0_97_632_506/master/632.jpg?width=140&quality=85&auto=format&fit=max&s=0dd8a8ec379daf8075bf00c9d08bbfb6",
-   "published": "2026-12-23T05:44:35+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi",
-   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
-   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22061041/Banner-DSC09373-768x512.jpg",
-   "published": "2026-12-23T03:00:21+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue",
-   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22185203/3-768x512.jpeg",
-   "published": "2026-12-23T02:41:29+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season",
-   "title": "The hazy supply chain behind Chiang Mai’s smoke season",
-   "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "CHIANG MAI, Thailand — “Our traditional way of life changed,” said Ahliang, bobbing on a wooden boat as plumes of smoke rose along the lake’s shore. The amoeba-shaped lake swells during the monsoon season and all but disappears during the hot, dry season. But in recent years, Thailand’s northern capital Chiang Mai has …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22092312/54855895591_1a59e291c2_o-768x512.jpg",
-   "published": "2026-12-23T02:25:35+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge",
-   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
-   "url": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive areas. Satellite image analysis found that …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22094500/peatland-deforestation-in-west-kalimantan-768x512.jpg",
-   "published": "2026-12-23T01:50:33+00:00",
    "first_seen": "2026-12-23T09:51:40.757118+00:00"
   },
   {
@@ -1642,52 +1520,6 @@
    "image": null,
    "published": "2026-12-23T00:00:00+00:00",
    "first_seen": "2026-12-23T21:55:59.247394+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains",
-   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-   "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often narrow road linking Peru’s coast to cities in …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22221317/AP23038644332181-768x512.jpg",
-   "published": "2026-12-22T22:56:18+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns",
-   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
-   "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22195332/Amanda_Magnani_-9-768x512.jpg",
-   "published": "2026-12-22T21:15:13+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection",
-   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
-   "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22210346/Kelp-1-Helen-Walne-768x512.jpg",
-   "published": "2026-12-22T21:08:05+00:00",
-   "first_seen": "2026-12-22T21:57:17.045871+00:00"
   },
   {
    "id": "https://truthout.org/articles/climate-activists-can-help-unions-win-contracts-that-benefit-workers-and-earth",
@@ -2080,54 +1912,6 @@
    "image": null,
    "published": "2026-12-20T09:22:17-05:00",
    "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
-   "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-20T00:00:00-08:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
-   "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-20T00:00:00-08:00",
-   "first_seen": "2026-12-21T10:25:08.020758+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04281-6",
-   "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
-   "url": "https://www.nature.com/articles/s43247-026-04281-6",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-20T00:00:00+00:00",
-   "first_seen": "2026-12-20T09:15:10.612160+00:00"
   },
   {
    "id": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
