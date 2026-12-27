@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-27T10:07:31.360839+00:00",
- "count": 153,
+ "updated": "2026-12-27T17:22:23.011187+00:00",
+ "count": 144,
  "items": [
+  {
+   "id": "https://www.youtube.com/shorts/Gb0wm8xvqSY",
+   "title": "Iran's dust problem",
+   "url": "https://www.youtube.com/shorts/Gb0wm8xvqSY",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video",
+    "extremwetter"
+   ],
+   "summary": "Dust doesn't stop at borders. So how do countries like Iran tackle worsening storms when they can originate thousands of kilometers away? #Iran #DustStorms #Hamun #DWEnvironment #DWEcoPersia",
+   "image": "https://i4.ytimg.com/vi/Gb0wm8xvqSY/hqdefault.jpg",
+   "published": "2026-12-27T14:00:17+00:00",
+   "first_seen": "2026-12-27T17:22:23.011187+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+   "published": "2026-12-27T13:34:38+00:00",
+   "first_seen": "2026-12-27T17:22:23.011187+00:00"
+  },
+  {
+   "id": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
+   "title": "Class Politics Is Vital for Struggles Against Oppression",
+   "url": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
+   "source": "Jacobin",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Socialist class politics need not imply any devaluation of struggles against racism, sexism, or ecological destruction. In fact, the right kind of class perspective will see those struggles as an integral part of the fight against class domination itself.",
+   "image": "https://media.jacobin.com/images/2026/12/282459865535.jpg",
+   "published": "2026-12-27T13:30:00.073126+00:00",
+   "first_seen": "2026-12-27T17:22:23.011187+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
@@ -79,7 +126,7 @@
   },
   {
    "id": "https://klimareporter.de/energiewende/die-transformation-laeuft-und-kaum-einer-merkts",
-   "title": "Die Transformation läuft – und kaum einer merkt’s",
+   "title": "Die Transformation läuft – und kaum einer merkt's",
    "url": "https://klimareporter.de/energiewende/die-transformation-laeuft-und-kaum-einer-merkts",
    "source": "Klimareporter°",
    "lang": "de",
@@ -1219,36 +1266,6 @@
    "first_seen": "2026-12-23T21:55:59.247394+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/quaschning-erklaert-solare-wirkungsgrad-erfolge",
-   "title": "Quaschning erklärt: Solare Wirkungsgrad-Erfolge",
-   "url": "https://klimareporter.de/strom/quaschning-erklaert-solare-wirkungsgrad-erfolge",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "28 Prozent Wirkungsgrad bei Solarzellen sind viel zu wenig? Ein Benzinauto schafft das im Alltag nicht, ein Kernkraftwerk gerade mal 33 Prozent. Der Unterschied: Die Sonne schickt keine Brennstoff-Rechnung. Schon heute gehört Solarstrom zu den billigsten Arten der Stromerzeugung.",
-   "image": null,
-   "published": "2026-12-23T17:00:00+01:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026",
-   "title": "Young people take on the challenges of protecting the natural world in 2026",
-   "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild Guardians, a free multimedia educational …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03041259/EBCI_NAIWADaughtersinLongperson-768x512.jpg",
-   "published": "2026-12-23T16:00:33+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/o4M9Xvcyuao",
    "title": "These Christmas wreaths save trees",
    "url": "https://www.youtube.com/shorts/o4M9Xvcyuao",
@@ -1261,114 +1278,6 @@
    "summary": "Millions of trees are cut down for Christmas decorations every year. But in the US state of Maine, people have long practiced a different way to bring holiday cheer without chopping down entire trees. #Maine #Christmas #ChristmasWreath #ChristmasDecoration #DWEnvironment",
    "image": "https://i4.ytimg.com/vi/o4M9Xvcyuao/hqdefault.jpg",
    "published": "2026-12-23T16:00:07+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes",
-   "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
-   "url": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "About 247 sea turtles have washed up dead in central Philippines since Nov. 27, 2026, marking the largest recorded mass turtle mortality event in national history, local media reports. The dead sea turtles have washed ashore across towns in 10 municipalities in the archipelagic Romblon province, located close to the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23062236/Tortuga_carey_Eretmochelys_imbricata_Anilao_Filipinas_2023-08-21_DD_27_optimized_4000-768x512.jpg",
-   "published": "2026-12-23T15:34:56+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture",
-   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-   "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/03/05193930/39575950054_e1c10872ac_k-768x512.jpg",
-   "published": "2026-12-23T15:14:20+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy",
-   "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-   "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own experiences traveling with the tech mogul through some of the world’s most …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17152154/Image-2-768x512.jpg",
-   "published": "2026-12-23T14:49:58+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow",
-   "title": "A trip through a wolf’s gut helps blueberries grow",
-   "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In July and August, the gray wolves of northern Minnesota have a considerable appetite for fruit. At the height of the season, berries can account for 83% of an adult wolf’s weekly diet. Blueberries seem to benefit from being eaten, reports Mongabay’s Liz Kimbrough. Researchers writing in Biology Letters found that …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/11/24102253/RSGray_wolf_Minnesota_dalliedee_CC_BY-2-768x512.jpg",
-   "published": "2026-12-23T14:00:21+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/golf-courses-are-flooding-more-often-as-climate-change-ratchets-up-heavy-rain",
-   "title": "Golf courses are flooding more often as climate change ratchets up heavy rain",
-   "url": "https://yaleclimateconnections.org/2026/12/golf-courses-are-flooding-more-often-as-climate-change-ratchets-up-heavy-rain/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "One course in D.C. is restoring wetlands and streams to help manage runoff.",
-   "image": null,
-   "published": "2026-12-23T11:59:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds",
-   "title": "This ancient plant is saving Mali’s herds",
-   "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23104632/Mongabay_Thumbnail_MaliHerds_Featured-338x512.jpg",
-   "published": "2026-12-23T10:47:32+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-   "title": "Dozens killed in second deadly mudslide in Peru in a week",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-   "published": "2026-12-23T10:18:51+00:00",
    "first_seen": "2026-12-23T17:53:49.351047+00:00"
   },
   {
@@ -1899,21 +1808,6 @@
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
   },
   {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-   "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
-   "image": null,
-   "published": "2026-12-20T09:22:17-05:00",
-   "first_seen": "2026-12-21T20:14:01.178716+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
    "title": "Is AI Killing YouTube?",
    "url": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
@@ -2290,36 +2184,6 @@
    "image": "https://i2.ytimg.com/vi/YBBmfWJwnwo/hqdefault.jpg",
    "published": "2026-12-13T18:00:08+00:00",
    "first_seen": "2026-12-14T02:27:48.733242+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/DUEu6rLwVYY",
-   "title": "How can we live a simple life? #minimalism #poltical #climatechange #climate #socialism",
-   "url": "https://www.youtube.com/shorts/DUEu6rLwVYY",
-   "source": "YouTube – Our Changing Climate",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "I'm feeling overwhelmed by life. So, I made a long form video for Patreon trying to figure out how to live a simple life in an unsimple world : https://www.patreon.com/OurChangingClimate/posts/how-can-i-live-177754499 - - - - #minimalism #overwhelm #zen #politics #burnout #meditation #peace #climate #climatechange …",
-   "image": "https://i1.ytimg.com/vi/DUEu6rLwVYY/hqdefault.jpg",
-   "published": "2026-12-13T15:00:33+00:00",
-   "first_seen": "2026-12-13T17:29:29.783751+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/YAO7x2pGYPY",
-   "title": "Water everywhere, none to drink?",
-   "url": "https://www.youtube.com/shorts/YAO7x2pGYPY",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Climate change is melting Arctic permafrost, making tap water unsafe for drinking. Experts say ever-more communities will have to adapt to similar challenges. #Arctic #Norway #Permafrost #WaterSecurity #Svalbard #DWEnvironment",
-   "image": "https://i2.ytimg.com/vi/YAO7x2pGYPY/hqdefault.jpg",
-   "published": "2026-12-13T14:00:34+00:00",
-   "first_seen": "2026-12-13T17:29:29.783751+00:00"
   }
  ]
 }

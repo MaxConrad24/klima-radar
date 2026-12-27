@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T10:07:34.368039+00:00",
+ "updated": "2026-12-27T17:22:27.215700+00:00",
  "unit": "Gt CO2",
  "source": "Global Carbon Budget (Friedlingstein et al.), aufbereitet von Our World in Data",
  "source_url": "https://github.com/owid/co2-data",
- "data_url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+ "data_url": "https://owid-public.owid.io/data/co2/owid-co2-data.csv",
  "latest_year": 2025,
  "latest_total_year": 2025,
  "series": [
