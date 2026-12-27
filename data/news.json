@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-27T17:22:23.011187+00:00",
- "count": 144,
+ "updated": "2026-12-27T21:26:48.646007+00:00",
+ "count": 145,
  "items": [
+  {
+   "id": "https://taz.de/Netzentgelte-fuer-Sonnenenergie-steigen/!6240999",
+   "title": "Netzentgelte für Sonnenenergie steigen: Millionen Solarstromer sollen mehr für Netze zahlen",
+   "url": "https://taz.de/Netzentgelte-fuer-Sonnenenergie-steigen/!6240999/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Branche rechnet mit bis zu 165 Euro Mehrkosten im Jahr für betroffene Haushalte. Die Rendite sinkt – die Solarwirtschaft kündigt Widerstand an. mehr...",
+   "image": "https://taz.de/picture/8946428/948/42850124.jpeg",
+   "published": "2026-12-27T20:19:00+01:00",
+   "first_seen": "2026-12-27T21:26:48.646007+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=wuVIogDTubE",
+   "title": "US climate policy will change in 2027",
+   "url": "https://www.youtube.com/watch?v=wuVIogDTubE",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Donate and help transform a family's life at: https://www.givedirectly.org/simonclark Let's look to 2027 with some optimism about climate policy in the US (at least, at the state level). REFERENCES 1. https://climateactiontracker.org/countries/usa/ 2. https://www.climatecentral.org/climate-matters/solar-and-wind-2026 …",
+   "image": "https://i4.ytimg.com/vi/wuVIogDTubE/hqdefault.jpg",
+   "published": "2026-12-27T19:34:04+00:00",
+   "first_seen": "2026-12-27T21:26:48.646007+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00CLI-UN-CLIMATE-01-tmbh/00CLI-UN-CLIMATE-01-tmbh-mediumSquareAt3X.jpg",
+   "published": "2026-12-27T19:15:05+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=H9A5lT8VhSI",
+   "title": "When will the World's Major Harvests ALL Fail in the SAME YEAR?",
+   "url": "https://www.youtube.com/watch?v=H9A5lT8VhSI",
+   "source": "YouTube – Just Have a Think",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Our global food supply relies on the assumption that poor harvests in one region can be offset by successful harvests elsewhere. But what if the world's major agricultural regions are far more interconnected than we previously thought? Increasingly concerning scientific research suggests that jet stream patterns, …",
+   "image": "https://i1.ytimg.com/vi/H9A5lT8VhSI/hqdefault.jpg",
+   "published": "2026-12-27T18:00:27+00:00",
+   "first_seen": "2026-12-27T21:26:48.646007+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+   "title": "US northeast braces for another powerful winter storm",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+   "published": "2026-12-27T17:48:06+00:00",
+   "first_seen": "2026-12-27T21:26:48.646007+00:00"
+  },
   {
    "id": "https://www.youtube.com/shorts/Gb0wm8xvqSY",
    "title": "Iran's dust problem",
@@ -61,22 +137,7 @@
    ],
    "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
    "image": null,
-   "published": "2026-12-27T10:01:57+00:00",
-   "first_seen": "2026-12-27T10:07:31.360839+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary-general after António Guterres leaves in a few days.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00CLI-UN-CLIMATE-01-tmbh/00CLI-UN-CLIMATE-01-tmbh-mediumSquareAt3X.jpg",
-   "published": "2026-12-27T10:01:40+00:00",
+   "published": "2026-12-27T10:01:58+00:00",
    "first_seen": "2026-12-27T10:07:31.360839+00:00"
   },
   {
@@ -1236,36 +1297,6 @@
    "first_seen": "2026-12-23T21:55:59.247394+00:00"
   },
   {
-   "id": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088",
-   "title": "Klima: Wohin mit dem CO₂?",
-   "url": "https://www.sueddeutsche.de/projekte/artikel/wissen/ccs-klima-co2-speicherung-infrastruktur-pipelines-e258088/",
-   "source": "Süddeutsche – Wissen",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Manche Treibhausgas-Emissionen werden sich nie vermeiden lassen – das Kohlendioxid muss gespeichert werden. Was das für Deutschland heißt.",
-   "image": null,
-   "published": "2026-12-23T19:04:00+00:00",
-   "first_seen": "2026-12-23T21:55:59.247394+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support",
-   "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-   "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal land-swap bill designed to benefit the company. Board members of the Signal Peak Community …",
-   "image": null,
-   "published": "2026-12-23T19:00:00+00:00",
-   "first_seen": "2026-12-23T21:55:59.247394+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/o4M9Xvcyuao",
    "title": "These Christmas wreaths save trees",
    "url": "https://www.youtube.com/shorts/o4M9Xvcyuao",
@@ -2169,21 +2200,6 @@
    "image": null,
    "published": "2026-12-14T07:00:00+00:00",
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
-   "title": "Why is the 'Electric Vehicle to Grid' revolution failing?",
-   "url": "https://www.youtube.com/watch?v=YBBmfWJwnwo",
-   "source": "YouTube – Just Have a Think",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Millions of electric vehicles spend most of their lives parked, carrying batteries that could potentially power our homes or support the electricity grid. So why hasn't vehicle-to-grid (V2G) technology taken off? We explore the technical and economic barriers holding back bidirectional charging, examine real-world …",
-   "image": "https://i2.ytimg.com/vi/YBBmfWJwnwo/hqdefault.jpg",
-   "published": "2026-12-13T18:00:08+00:00",
-   "first_seen": "2026-12-14T02:27:48.733242+00:00"
   }
  ]
 }
