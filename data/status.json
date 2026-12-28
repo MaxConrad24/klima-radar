@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:26:48.646007+00:00",
+ "updated": "2026-12-28T11:15:03.373355+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -94,8 +94,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 14,
-   "kept": 2
+   "items": 25,
+   "kept": 4
   },
   {
    "name": "Grist",
@@ -186,7 +186,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "Severe Weather Europe",
@@ -214,14 +214,14 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Truthout",
@@ -319,7 +319,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 2
+   "kept": 3
   }
  ]
 }
