@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:48:24.044385+00:00",
+ "updated": "2026-12-29T18:48:10.134022+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -23,30 +23,14 @@
    "ok": false,
    "items": 0,
    "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
-  },
-  {
-   "name": "Nature – Climate change",
-   "url": "https://www.nature.com/subjects/climate-change.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 41,
-   "kept": 5
+   "kept": 7
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -94,8 +78,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 25,
-   "kept": 4
+   "items": 29,
+   "kept": 5
   },
   {
    "name": "Grist",
@@ -130,7 +114,7 @@
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 5
+   "kept": 6
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -154,10 +138,24 @@
    "kept": 0
   },
   {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 2
+  },
+  {
+   "name": "Nature – Climate change",
+   "url": "https://www.nature.com/subjects/climate-change.rss",
+   "ok": true,
+   "items": 30,
+   "kept": 6
+  },
+  {
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 39,
+   "items": 38,
    "kept": 6
   },
   {
@@ -186,7 +184,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Severe Weather Europe",
@@ -200,7 +198,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -221,7 +219,7 @@
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Truthout",
@@ -235,7 +233,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "YouTube – Andrewism",
@@ -312,13 +310,13 @@
    "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
    "ok": true,
    "items": 49,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
-   "items": 50,
+   "items": 48,
    "kept": 3
   }
  ]

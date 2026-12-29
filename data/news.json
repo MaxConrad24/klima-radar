@@ -1,7 +1,176 @@
 {
- "updated": "2026-12-29T10:48:24.044385+00:00",
- "count": 127,
+ "updated": "2026-12-29T18:48:10.134022+00:00",
+ "count": 141,
  "items": [
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+   "published": "2026-12-29T18:33:55+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.tagesschau.de/video/video-1708334.html",
+   "title": "Kriege, Konflikte und Klimawandel gefährden laut UNICEF weltweit das Leben von mehr als 200 Mio. Kindern und Jugendlichen",
+   "url": "https://www.tagesschau.de/video/video-1708334.html",
+   "source": "tagesschau – Wissen",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Kriege, Konflikte und Klimawandel gefährden laut UNICEF weltweit das Leben von mehr als 200 Mio. Kindern und Jugendlichen",
+   "image": null,
+   "published": "2026-12-29T18:28:25+01:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+   "title": "Flooding and power outages as storms hit US coasts",
+   "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-29T18:15:14+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do",
+   "title": "The EUDR is set to commence. Here’s what it will do.",
+   "url": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17201349/RS73878_bolivia_soy_190463-768x512.jpg",
+   "published": "2026-12-29T17:55:17+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom",
+   "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+   "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For much of 2026, conservationists warned that a sweeping political realignment could leave up to 95% of the Amazon under governments favoring mining, agribusiness and deregulation over forest protection. In October, Brazilian voters blunted the so-called worst-case scenario by re-electing left-wing President Luiz …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2023/01/06140129/lula-inauguration-768x512.jpg",
+   "published": "2026-12-29T17:25:59+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods",
+   "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+   "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have lived for decades in La Florida, also known as the Fishermen’s …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656-768x512.jpg",
+   "published": "2026-12-29T16:44:17+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/hf-vZBIVpyM",
+   "title": "The most expensive spice is struggling",
+   "url": "https://www.youtube.com/shorts/hf-vZBIVpyM",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video",
+    "extremwetter"
+   ],
+   "summary": "Saffron has long been a high-end spice. It takes thousands of flowers and painstaking work to harvest. But now it could become even more of a luxury. Here's why. #Saffron #Iran #Drought #DWEcoPersia",
+   "image": "https://i1.ytimg.com/vi/hf-vZBIVpyM/hqdefault.jpg",
+   "published": "2026-12-29T16:00:28+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles …",
+   "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
+   "published": "2026-12-29T16:00:04+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine",
+   "title": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
+   "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "MINGOMBA, Zambia — Kasumbalesa, a town on Zambia’s border with the Democratic Republic of Congo, is one of Africa’s busiest and most economically strategic crossing points. A few hundred meters from the town’s bustling market, William Lloyd has built a life growing crops on fertile farmland spanning 8 hectares (20 …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29120225/IMG_0957-768x512.jpeg",
+   "published": "2026-12-29T15:15:12+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/erdsystem/der-schutz-durch-natuerliche-infrastruktur-wird-in-deutschland-uebersehen",
+   "title": "\"Der Schutz durch natürliche Infrastruktur wird in Deutschland übersehen\"",
+   "url": "https://klimareporter.de/erdsystem/der-schutz-durch-natuerliche-infrastruktur-wird-in-deutschland-uebersehen",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "\"Graue\" wie \"grüne\" Infrastruktur dienen gleichrangig der Grundversorgung und Daseinsvorsorge der Bevölkerung, betont Anna-Katharina Hornidge , Mitautorin des WBGU-Gutachtens \"Umwelt prägt Sicherheit\". Dieses plädiert dafür, dem Erhalt der natürlichen Infrastruktur ein überragendes öffentliches Interesse zuzubilligen. …",
+   "image": null,
+   "published": "2026-12-29T14:43:03+01:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear",
+   "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+   "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29003324/98_EUDR_04_beige-768x512.jpg",
+   "published": "2026-12-29T14:27:34+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
    "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
@@ -13,9 +182,148 @@
     "news"
    ],
    "summary": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
-   "published": "2026-12-29T10:01:20+00:00",
+   "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
+   "published": "2026-12-29T13:35:23+00:00",
    "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost",
+   "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
+   "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out camera trap surveys out across three sites in Cambodia between 2021 to 2023. Combining their results with data collected during earlier surveys, they estimated a countrywide …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
+   "published": "2026-12-29T13:08:51+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671",
+   "title": "Schäden durch Extremwetter 2026: Klimabedingte Katastrophen kosten über 136 Milliarden Dollar",
+   "url": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Extremwetter verursachte 2026 wieder Schäden in Milliardenhöhe. Doch die direkten Kosten zeigen nur einen Bruchteil der Folgen der Klimakrise. mehr...",
+   "image": "https://taz.de/picture/8951204/948/sturm.jpeg",
+   "published": "2026-12-29T12:09:00+01:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities",
+   "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+   "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1-768x512.jpg",
+   "published": "2026-12-29T12:06:25+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026",
+   "title": "Stunning photos from a hot, flooded, and fiery 2026",
+   "url": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "A visual look at a climate-changed year.",
+   "image": null,
+   "published": "2026-12-29T12:00:00+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/how-superhero-mangroves-protect-coastlines-from-flooding",
+   "title": "How ‘superhero’ mangroves protect coastlines from flooding",
+   "url": "https://yaleclimateconnections.org/2026/12/how-superhero-mangroves-protect-coastlines-from-flooding/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Thickets of mangroves break up strong waves as they hit the coast, limiting damaging and deadly floods.",
+   "image": null,
+   "published": "2026-12-29T11:59:00+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+   "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than …",
+   "image": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=95a63d6cce224f8d3c7dc91b22add87d",
+   "published": "2026-12-29T11:00:51+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+   "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal. New technology – drones and hydrophones, electronic tagging and …",
+   "image": "https://i.guim.co.uk/img/media/c28bc263d5e2a4396f34e767a3a781da88a349c9/1199_0_6738_5390/master/6738.jpg?width=140&quality=85&auto=format&fit=max&s=8b3854e127613a4f31f5c7406845e745",
+   "published": "2026-12-29T11:00:51+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife",
+   "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+   "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-768x512.jpg",
+   "published": "2026-12-29T10:58:53+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+   "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Michael Shanks says government is ‘facing a line in the sand’ over whether to allow drilling in North Sea oilfield The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield. In …",
+   "image": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e33d7a13dea2af8489b892b6113e2386",
+   "published": "2026-12-29T10:45:23+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
   },
   {
    "id": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown",
@@ -168,6 +476,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27025544/FWS_Directer_Dan_Ashe_visits_Tanzania_18711181066-768x512.jpg",
    "published": "2026-12-29T02:53:44+00:00",
    "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123667?af=R",
+   "title": "Understanding Mechanisms of the Zero Emission Commitment Using MIROC‐ES2L",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123667?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+   "image": null,
+   "published": "2026-12-29T02:10:59-08:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026",
@@ -1129,96 +1452,6 @@
    "first_seen": "2026-12-26T09:47:30.590231+00:00"
   },
   {
-   "id": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d",
-   "title": "Lawinen-Gefahr in den Alpen: Dauerregen und Neuschnee lassen Risiko steigen",
-   "url": "https://www.spiegel.de/panorama/lawinen-gefahr-in-den-alpen-dauerregen-und-neuschnee-lassen-risiko-steigen-a-176c68bd-b057-4399-bd34-35ba5198cf5d#ref=rss",
-   "source": "Spiegel – Klimawandel",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Nach kräftigen Schneefällen nimmt die Lawinengefahr vor allem in den Alpenregionen sprunghaft zu. Bayern und Österreich sind besonders betroffen. Experten mahnen Wintersportler eindringlich.",
-   "image": "https://cdn.prod.www.spiegel.de/images/ad3aade8-66b1-4b0b-97f2-40eed63a3450_w520_r2.08_fpx47.33_fpy45.jpg",
-   "published": "2026-12-25T19:02:00+01:00",
-   "first_seen": "2026-12-25T21:57:02.937897+00:00"
-  },
-  {
-   "id": "https://taz.de/Biologe-ueber-Entleerung-der-Tierwelt/!6235394",
-   "title": "Biologe über Entleerung der Tierwelt: „Wir Menschen denken, wir seien etwas ganz Besonderes“",
-   "url": "https://taz.de/Biologe-ueber-Entleerung-der-Tierwelt/!6235394/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Matthias Glaubrecht forscht zu Biodiversität. Ein Gespräch über Schnecken und Elefanten, die Grenzen der Zivilisation – und Optimismus. mehr...",
-   "image": "https://taz.de/picture/8931670/948/41553147.jpeg",
-   "published": "2026-12-25T18:16:00+01:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align",
-   "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-   "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24165706/CumberlandForestEntry-768x512.jpg",
-   "published": "2026-12-25T14:50:45+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight",
-   "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-   "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at least the fourth in two years, which released mining waste …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25052142/View-of-collapsed-tailings-dam-in-Kitwe.-Image-courtesy-of-the-Zambian-Ministry-of-Green-Economy-and-Environment-768x512.jpeg",
-   "published": "2026-12-25T14:43:02+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/an-electric-bus-for-dogs-is-turning-heads-in-savannah-georgia",
-   "title": "An electric bus for dogs is turning heads in Savannah, Georgia",
-   "url": "https://yaleclimateconnections.org/2026/12/an-electric-bus-for-dogs-is-turning-heads-in-savannah-georgia/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A bright blue-and-white electric Volkswagen ID Buzz in the city transports lucky dogs to daycare.",
-   "image": null,
-   "published": "2026-12-25T11:59:00+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal",
-   "title": "In 2026, tigers grab headlines among big cats in Nepal",
-   "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials announced that Nepal is now home to an estimated 429 wild tigers …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27112901/original2-768x512.jpg",
-   "published": "2026-12-25T11:25:47+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
@@ -1310,6 +1543,36 @@
    "first_seen": "2026-12-24T21:58:59.302238+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s41558-026-02828-1",
+   "title": "Global coal mine methane and technological pathways to a 1.5 °C future",
+   "url": "https://www.nature.com/articles/s41558-026-02828-1",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 24 December 2026; doi:10.1038/s41558-026-02828-1 Methane emissions from coal mines are critical to Paris Agreement-aligned mitigation, but current estimates overlook mine-level heterogeneity and dynamic processes. The researchers construct high-resolution datasets and model …",
+   "image": null,
+   "published": "2026-12-24T00:00:00+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02798-4",
+   "title": "A global urban typology supporting coordinated climate action",
+   "url": "https://www.nature.com/articles/s41558-026-02798-4",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-24T00:00:00+00:00",
+   "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
    "id": "https://www.youtube.com/watch?v=_GT4cXYOum8",
    "title": "Imagining a world without the USA",
    "url": "https://www.youtube.com/watch?v=_GT4cXYOum8",
@@ -1388,13 +1651,13 @@
    "id": "https://www.nature.com/articles/d41586-026-04180-y",
    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
    "url": "https://www.nature.com/articles/d41586-026-04180-y",
-   "source": "Nature",
+   "source": "Nature – Climate change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
+   "summary": "",
    "image": null,
    "published": "2026-12-23T00:00:00+00:00",
    "first_seen": "2026-12-23T17:53:49.351047+00:00"
@@ -1578,21 +1841,6 @@
    "image": null,
    "published": "2026-12-22T07:00:00+00:00",
    "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-   "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
-   "image": null,
-   "published": "2026-12-22T06:51:55-05:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
   },
   {
    "id": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
@@ -1896,37 +2144,6 @@
    "image": null,
    "published": "2026-12-16T07:00:00+00:00",
    "first_seen": "2026-12-16T08:03:58.326210+00:00"
-  },
-  {
-   "id": "https://truthout.org/articles/los-angeles-wildfires-unleashed-toxic-forever-chemicals-harvard-study-finds",
-   "title": "Los Angeles Wildfires Unleashed Toxic Forever Chemicals, Harvard Study Finds",
-   "url": "https://truthout.org/articles/los-angeles-wildfires-unleashed-toxic-forever-chemicals-harvard-study-finds/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse",
-    "extremwetter"
-   ],
-   "summary": "Urban wildfires unleash high levels of PFAS, a class of persistent chemicals linked to health harms.",
-   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2192352223-1200x900.jpg",
-   "published": "2026-12-15T16:30:20+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/-gD4lcCM9H8",
-   "title": "Tree loss for this",
-   "url": "https://www.youtube.com/shorts/-gD4lcCM9H8",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Cocoa is responsible for massive deforestation in the Ivory Coast and Ghana, two of the world’s leading cocoa producers. But there is a better way. #Chocolate #CocoaFarming #Deforestation #FairTrade #SustainableFood #DWEnvironment",
-   "image": "https://i2.ytimg.com/vi/-gD4lcCM9H8/hqdefault.jpg",
-   "published": "2026-12-15T16:00:08+00:00",
-   "first_seen": "2026-12-15T22:56:17.618971+00:00"
   }
  ]
 }
