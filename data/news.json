@@ -1,7 +1,204 @@
 {
- "updated": "2026-12-29T01:06:10.103365+00:00",
- "count": 130,
+ "updated": "2026-12-29T10:48:24.044385+00:00",
+ "count": 127,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+   "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
+   "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
+   "published": "2026-12-29T10:01:20+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown",
+   "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
+   "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Captive: Thirteenth in a series about the wildlife trade. IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The small wooden boat she sat in drifted down Line Creek, a narrow waterway on the border with Venezuela. …",
+   "image": null,
+   "published": "2026-12-29T10:00:00+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed",
+   "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
+   "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Department of Environmental Protection Police, the agency tasked with safeguarding the city’s water supply. …",
+   "image": null,
+   "published": "2026-12-29T09:55:00+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026",
+   "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+   "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03053019/Foto-3-Rahmi-Carolina-768x512.jpeg",
+   "published": "2026-12-29T09:12:42+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026",
+   "title": "Watch Mongabay’s top videos of 2026",
+   "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took viewers from Patagonia to the forests of Central Africa and the islands …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/15034603/Mongabay_Thumbnail_VuduBenin_Featured-768x512.jpg",
+   "published": "2026-12-29T08:30:31+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking",
+   "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+   "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the last patches of native forest in parts of Ethiopia are found around churches. In India’s Western Ghats, some communities have long considered groves of trees the domain of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03093042/Osun-Sacred-Forest-768x512.jpg",
+   "published": "2026-12-29T06:17:55+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/erdsystem/klimawandel-der-groessere-godzilla",
+   "title": "Klimawandel – der größere Godzilla",
+   "url": "https://klimareporter.de/erdsystem/klimawandel-der-groessere-godzilla",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Eine alarmierende Bilanz des Extremwetterjahres 2026 zieht die Forschungsgruppe World Weather Attribution. Klimaanpassung stößt zunehmend an Grenzen und hängt immer stärker von der Finanzkraft ab.",
+   "image": null,
+   "published": "2026-12-29T06:01:01+01:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026",
+   "title": "Climate change amplified most extreme weather events studied in 2026",
+   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was released today by World Weather Attribution (WWA), a global network of researchers who analyze the influence of climate change in extreme weather events. The report …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24172305/study_map_2026-768x512.png",
+   "published": "2026-12-29T05:12:19+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award",
+   "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
+   "url": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A Mongabay investigation that mapped mercury contamination across three connected Amazonian river systems — the Madeira River in Brazil, Madre de Dios in Peru, and Beni in Bolivia — has won first place at a major journalism prize in Brazil. The 68th ARI/Banrisul Journalism Award ceremony, held Dec. 16, recognized the …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29045613/Premio-ARI-2026-Coletiva-Dez26-1-768x512.jpg",
+   "published": "2026-12-29T04:59:48+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal",
+   "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
+   "url": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Community leaders on the Indonesian island of Bali have renewed their opposition to a planned offshore liquefied natural gas terminal, saying the project threatens sacred sites and vital fishing grounds, reports contributor Luh De Suriyani for Mongabay Indonesia. In February 2026, Indonesia’s environment ministry …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24074009/Foto-Luh-De-Suriyani-768x512.jpg",
+   "published": "2026-12-29T03:42:27+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees",
+   "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
+   "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Neighboring countries Rwanda and Tanzania look very different from above: Smaller Rwanda is hilly, densely populated and peppered with small farms; Tanzania is larger and flatter, with thick woodlands and vast savannas. Despite these differences, these two countries share an aim: Both are trying to increase the number …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27025544/FWS_Directer_Dan_Ashe_visits_Tanzania_18711181066-768x512.jpg",
+   "published": "2026-12-29T02:53:44+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026",
+   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
+   "published": "2026-12-29T01:41:18+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026",
+   "title": "Mongabay’s 10 most-read stories of 2026",
+   "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Mongabay’s 10 most-read English-language stories in 2026 generated a combined 8.27 million sessions. Four were shorts, including an abridged version of another story on the list. Overall, Mongabay’s websites attracted more than 240 million visitors in 2026, more than double last year’s 111 million. We produced nearly …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/29161942/LionFish-768x512.png",
+   "published": "2026-12-29T00:02:21+00:00",
+   "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
   {
    "id": "https://truthout.org/articles/2027-is-virtually-certain-to-become-hottest-year-in-recorded-history-report",
    "title": "2027 Is “Virtually Certain” to Become Hottest Year in Recorded History — Report",
@@ -1022,21 +1219,6 @@
    "first_seen": "2026-12-25T17:42:07.108648+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/gegen-die-dunkelflaute-im-hirn",
-   "title": "\"Gegen die Dunkelflaute im Hirn\"",
-   "url": "https://klimareporter.de/strom/gegen-die-dunkelflaute-im-hirn",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Für ein vollständig erneuerbares Stromsystem ist auch eine Energieeffizienz-Revolution nötig, sagt Michael Müller , SPD-Umweltexperte und Vorsitzender der Naturfreunde Deutschlands. Keine Bundesregierung habe bisher ein Gesamtkonzept der Energiewende gehabt. Die Kosten trügen die Verbraucher.",
-   "image": null,
-   "published": "2026-12-25T11:07:27+01:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
    "id": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
    "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
@@ -1050,174 +1232,6 @@
    "image": null,
    "published": "2026-12-25T10:33:18-05:00",
    "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
-   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
-   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "As climate change brings balmier winters with dwindling snow, some resorts are pinning their fortunes on access to higher slopes. It may not be enough.",
-   "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25trav-alps-snow-zcpl/25trav-alps-snow-zcpl-mediumSquareAt3X-v2.jpg",
-   "published": "2026-12-25T10:00:10+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer",
-   "title": "Rare Earths Versus Reindeer",
-   "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it …",
-   "image": null,
-   "published": "2026-12-25T10:00:00+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope",
-   "title": "Congo’s endangered gorillas get a ray of hope",
-   "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/25092114/Mongabay_Thumbnail_Gorilas_Featured-338x512.jpg",
-   "published": "2026-12-25T09:22:07+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent",
-   "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-   "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17075005/image005-scaled-1-768x512.jpg",
-   "published": "2026-12-25T07:04:29+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation",
-   "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-   "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23232847/a.-BANNER-Punta-Frances.-Photo-Credit-CIM-UHe-768x512.jpg",
-   "published": "2026-12-25T07:00:39+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
-   "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
-   "url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A course in a skill that dates back to the bronze age brings stories, solace and wildlife encounters After three hours, there is a rhythm developing. Cut near the base of the stem at a 45-degree angle, insert a billhook to prise open the split, flop the trunk down across the soil bank, still attached by a sliver of …",
-   "image": "https://i.guim.co.uk/img/media/70f4ee1787db949a7e88db58978584afc729294e/391_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bcbca4c842f73c5900bd39351b548888",
-   "published": "2026-12-25T06:00:46+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-   "published": "2026-12-25T05:40:21+00:00",
-   "first_seen": "2026-12-22T17:57:45.867212+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
-   "published": "2026-12-25T05:01:18+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change",
-   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1-768x512.jpg",
-   "published": "2026-12-25T04:37:44+00:00",
-   "first_seen": "2026-12-25T10:20:06.906062+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests",
-   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24041805/Chimps-in-Tai-National-Park-768x512.jpg",
-   "published": "2026-12-25T04:26:48+00:00",
-   "first_seen": "2026-12-25T17:42:07.108648+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-   "published": "2026-12-25T01:21:15+00:00",
-   "first_seen": "2026-12-24T21:58:59.302238+00:00"
   },
   {
    "id": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy",
@@ -1581,52 +1595,6 @@
    "first_seen": "2026-12-22T17:57:45.867212+00:00"
   },
   {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127193?af=R",
-   "title": "Summer Monsoon Patterns Shape Western North Pacific Multiple Tropical Cyclogenesis via Tropical Cyclone Seed Survival",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127193?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft",
-    "extremwetter"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-22T00:00:00-08:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL128545?af=R",
-   "title": "A Two‐Stage Tectonic Control on the Cenozoic Climate Shift: From Degassing to Weathering Dominance",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL128545?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-22T00:00:00-08:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126826?af=R",
-   "title": "Dynamical–Radiative Coupling in the Asymmetric Warm Arctic–Cold Eurasian Pattern",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126826?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-   "image": null,
-   "published": "2026-12-22T00:00:00-08:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
    "id": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
    "title": "Lawsuit Demands Permian Oil Company Clean Up Inactive Wells",
    "url": "https://www.commondreams.org/newswire/lawsuit-demands-permian-oil-company-clean-up-inactive-wells",
@@ -1959,21 +1927,6 @@
    "image": "https://i2.ytimg.com/vi/-gD4lcCM9H8/hqdefault.jpg",
    "published": "2026-12-15T16:00:08+00:00",
    "first_seen": "2026-12-15T22:56:17.618971+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/15/cocoa-prices-eating-christmas-budgets",
-   "title": "Cocoa prices eating into Christmas budgets",
-   "url": "https://theecologist.org/2026/dec/15/cocoa-prices-eating-christmas-budgets",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Cocoa prices eating into Christmas budgets Channel News brendan 15th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-15T07:00:00+00:00",
-   "first_seen": "2026-12-15T08:38:16.533658+00:00"
   }
  ]
 }
