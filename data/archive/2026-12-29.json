@@ -580,6 +580,36 @@
    "image": "https://i1.ytimg.com/vi/hf-vZBIVpyM/hqdefault.jpg",
    "published": "2026-12-29T16:00:28+00:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "title": "Dirtier Air, Dirtier Water",
+   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/cli-newsletter-series1-gqpw/cli-newsletter-series1-gqpw-mediumSquareAt3X.jpg",
+   "published": "2026-12-29T19:53:48+00:00",
+   "first_seen": "2026-12-29T22:43:11.600473+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds",
+   "title": "EPA Rollback of Biden-Era Methane Rules Could Cause 8,350 Deaths, Analysis Finds",
+   "url": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "The EPA proposal would also cost $159 billion, three times the savings the methane industry would see.",
+   "image": "https://truthout.org/app/uploads/2026/12/2026-1229-methane-1200x900.jpg",
+   "published": "2026-12-29T21:01:15+00:00",
+   "first_seen": "2026-12-29T22:43:11.600473+00:00"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T18:48:10.134022+00:00",
- "count": 141,
+ "updated": "2026-12-29T22:43:11.600473+00:00",
+ "count": 143,
  "items": [
   {
    "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC – Science & Environment",
    "lang": "en",
@@ -14,9 +14,54 @@
     "extremwetter"
    ],
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
-   "published": "2026-12-29T18:33:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+   "published": "2026-12-29T22:06:58+00:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds",
+   "title": "EPA Rollback of Biden-Era Methane Rules Could Cause 8,350 Deaths, Analysis Finds",
+   "url": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "The EPA proposal would also cost $159 billion, three times the savings the methane industry would see.",
+   "image": "https://truthout.org/app/uploads/2026/12/2026-1229-methane-1200x900.jpg",
+   "published": "2026-12-29T21:01:15+00:00",
+   "first_seen": "2026-12-29T22:43:11.600473+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "title": "Dirtier Air, Dirtier Water",
+   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/cli-newsletter-series1-gqpw/cli-newsletter-series1-gqpw-mediumSquareAt3X.jpg",
+   "published": "2026-12-29T19:53:48+00:00",
+   "first_seen": "2026-12-29T22:43:11.600473+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
+   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00CLI-UN-CLIMATE-01-tmbh/00CLI-UN-CLIMATE-01-tmbh-mediumSquareAt3X.jpg",
+   "published": "2026-12-29T19:06:43+00:00",
+   "first_seen": "2026-12-27T10:07:31.360839+00:00"
   },
   {
    "id": "https://www.tagesschau.de/video/video-1708334.html",
@@ -74,7 +119,7 @@
    "tags": [
     "news"
    ],
-   "summary": "For much of 2026, conservationists warned that a sweeping political realignment could leave up to 95% of the Amazon under governments favoring mining, agribusiness and deregulation over forest protection. In October, Brazilian voters blunted the so-called worst-case scenario by re-electing left-wing President Luiz …",
+   "summary": "Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.",
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2023/01/06140129/lula-inauguration-768x512.jpg",
    "published": "2026-12-29T17:25:59+00:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
@@ -994,21 +1039,6 @@
    "first_seen": "2026-12-27T21:26:48.646007+00:00"
   },
   {
-   "id": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-   "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "For the first time in more than a half-century, the U.N. will find itself without a permanent secretary general after António Guterres leaves in a few days.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00CLI-UN-CLIMATE-01-tmbh/00CLI-UN-CLIMATE-01-tmbh-mediumSquareAt3X.jpg",
-   "published": "2026-12-27T19:15:05+00:00",
-   "first_seen": "2026-12-27T10:07:31.360839+00:00"
-  },
-  {
    "id": "https://www.youtube.com/watch?v=H9A5lT8VhSI",
    "title": "When will the World's Major Harvests ALL Fail in the SAME YEAR?",
    "url": "https://www.youtube.com/watch?v=H9A5lT8VhSI",
@@ -1651,13 +1681,13 @@
    "id": "https://www.nature.com/articles/d41586-026-04180-y",
    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
    "url": "https://www.nature.com/articles/d41586-026-04180-y",
-   "source": "Nature – Climate change",
+   "source": "Nature",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
    "image": null,
    "published": "2026-12-23T00:00:00+00:00",
    "first_seen": "2026-12-23T17:53:49.351047+00:00"
