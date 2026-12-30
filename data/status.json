@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:43:11.600473+00:00",
+ "updated": "2026-12-30T10:36:36.424042+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,19 +18,11 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 41,
-   "kept": 7
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -78,8 +70,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 29,
-   "kept": 5
+   "items": 32,
+   "kept": 7
   },
   {
    "name": "Grist",
@@ -142,21 +134,28 @@
    "url": "https://www.nature.com/nature.rss",
    "ok": true,
    "items": 75,
-   "kept": 5
+   "kept": 0
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": true,
+   "items": 8,
+   "kept": 2
   },
   {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 6
+   "kept": 1
   },
   {
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 38,
-   "kept": 7
+   "items": 37,
+   "kept": 6
   },
   {
    "name": "RealClimate",
@@ -212,14 +211,14 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 10
+   "kept": 11
   },
   {
    "name": "Truthout",
@@ -316,8 +315,8 @@
    "name": "taz – Öko",
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
-   "items": 48,
-   "kept": 3
+   "items": 49,
+   "kept": 4
   }
  ]
 }

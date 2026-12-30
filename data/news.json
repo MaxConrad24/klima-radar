@@ -1,10 +1,252 @@
 {
- "updated": "2026-12-29T22:43:11.600473+00:00",
- "count": 143,
+ "updated": "2026-12-30T10:36:36.424042+00:00",
+ "count": 146,
  "items": [
   {
+   "id": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi",
+   "title": "The Environmental Consequences of Desalination in Corpus Christi",
+   "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thin ribbon guarding the delicate bay systems and mainland of Texas from the sea at its east. As children chase bottlenose dolphins along the park’s concrete ledge, pods of …",
+   "image": null,
+   "published": "2026-12-30T10:30:00+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection",
+   "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
+   "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny federally permitted projects and delay the adoption of new water quality recommendations. The Bipartisan American Affordability and Jobs Act, or BAAJA, clears the way for …",
+   "image": null,
+   "published": "2026-12-30T09:55:00+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
+   "title": "Mit guten Nachrichten Kraft sammeln für kommende Auseinandersetzungen",
+   "url": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Die ernüchternde Klimaschutz-Bilanz von 2026 erzählt nur einen Teil der Geschichte. Das Jahr hat auch gezeigt, wie viel sich trotz politischer Widerstände bewegen lässt. Eine kurzsichtige Wirtschaftsministerin wurde gestoppt, Erneuerbare boomen weltweit, und Bürgerenergie funktioniert.",
+   "image": null,
+   "published": "2026-12-30T09:40:55+01:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning",
+   "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+   "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-known mammals — and the fact that Indonesia still doesn’t have an active conservation action plan for this “forgotten” species. “The tapir is a protected and endangered …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30083044/54129929696_d53afc9a0a_malayan-tapir-768x512.jpg",
+   "published": "2026-12-30T08:43:35+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. …",
+   "image": "https://i.guim.co.uk/img/media/fb21addab73f0e4c6bd1708eee233f59537b2d8a/393_0_3589_2871/master/3589.jpg?width=140&quality=85&auto=format&fit=max&s=d0b43180bfea5402954197587ed87e12",
+   "published": "2026-12-30T08:00:15+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://taz.de/Schmaehpreis-fuer-Wirtschaftsministerin/!6241783",
+   "title": "„Dinosaurier des Jahres“: Katherina Reiche schon jetzt ein Fossil",
+   "url": "https://taz.de/Schmaehpreis-fuer-Wirtschaftsministerin/!6241783/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Der Umweltverband Nabu vergibt den „Dinosaurier des Jahres“ an Katherina Reiche. Er kritisiert die Rückwärtsrolle in der Energiepolitik. mehr...",
+   "image": "https://taz.de/picture/8951941/948/katherina-reiche-dino-fossil.jpeg",
+   "published": "2026-12-30T08:00:00+01:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands",
+   "title": "Polluted soils release arsenic into water at old mine site on northern Canada’s Indigenous lands",
+   "url": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "More than two decades after Giant Mine, a former gold mine in Canada’s Northwest Territories, ceased operations, contaminated soils near the territory’s capital Yellowknife continue to release toxic arsenic into surrounding waterways through rainfall and snowmelt, according to recent research. Analysis published in …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28161635/Giant-mine-6-768x512.jpg",
+   "published": "2026-12-30T07:00:18+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year",
+   "title": "Why ‘storm’ is Japan’s kanji of the year",
+   "url": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "A combination of warmer ocean temperatures and a super El Niño made for a typhoon season characterized by some monster storms. Thirty-two typhoons wreaked havoc across Asia, causing more than $10 billion in damage and leaving more than 340 dead.",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30061011/Mongabay_Thumbnail_JapanLetter_Featured-338x512.jpg",
+   "published": "2026-12-30T06:10:55+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada",
+   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27005046/0_Behind-the-scenes_skates_credit-NEPDEP-partners-ROPOS_3-768x512.jpg",
+   "published": "2026-12-30T06:10:50+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change",
+   "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+   "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about deep-sea nurseries holding millions of skate eggs and how a collaborative project is uncovering the secrets of the deep. When glass sponge reefs were discovered off the coast of British Columbia in …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28112033/4_Alejandro-Frid-over-Halkett-Bioherm-768x512.jpg",
+   "published": "2026-12-30T06:10:41+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep",
+   "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+   "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29100149/6_Behind-the-scenes_2024-expedition_credit-overlaid_29-768x512.jpg",
+   "published": "2026-12-30T06:10:31+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land",
+   "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+   "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/16171123/TI-Ituna-Itata-PA_20260903.jpg-1-e1798564367528-768x512.jpeg",
+   "published": "2026-12-30T06:00:07+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say",
+   "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+   "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30043037/RS97611_maui_170129-768x512.jpg",
+   "published": "2026-12-30T05:32:17+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers",
+   "title": "An Australian lizard finds allies in Indigenous rangers",
+   "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
+   "published": "2026-12-30T04:59:45+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication",
+   "title": "Giving our journalism a life beyond publication",
+   "url": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. At Mongabay, we tend to talk about growth in terms of our team, the breadth of our coverage, our impact, and our output. 2026 set records on all four fronts. Our staff grew from 136 to …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/10150256/Proboscis-monkey_RhettAB-768x512.jpg",
+   "published": "2026-12-30T04:28:04+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally",
+   "title": "EU antideforestation law goes into effect — finally",
+   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30041004/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal-768x512.jpg",
+   "published": "2026-12-30T04:12:21+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
    "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC – Science & Environment",
    "lang": "en",
@@ -15,8 +257,23 @@
    ],
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-29T22:06:58+00:00",
+   "published": "2026-12-30T02:28:36+00:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns",
+   "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+   "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "For now, ice, whale song, and the curious clicks and buzzes of narwhals dominate the underwater soundscape of Foxe Basin and Hudson Strait, south of Baffin Island in the Canadian territory of Nunavut. But that could change if a mine expansion goes ahead, said Sam Davin, senior specialist in marine conservation and …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27031210/Bowhead_Whale_NOAA-768x512.jpg",
+   "published": "2026-12-30T01:01:23+00:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
   },
   {
    "id": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds",
@@ -431,6 +688,21 @@
    "first_seen": "2026-12-29T10:48:24.044385+00:00"
   },
   {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
+   "title": "Changes in the Seasonal Migration of Atlantic Intertropical Convergence Zone Under Global Warming",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+   "image": null,
+   "published": "2026-12-29T06:43:58-08:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+  },
+  {
    "id": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking",
    "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
    "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
@@ -521,6 +793,21 @@
    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27025544/FWS_Directer_Dan_Ashe_visits_Tanzania_18711181066-768x512.jpg",
    "published": "2026-12-29T02:53:44+00:00",
    "first_seen": "2026-12-29T10:48:24.044385+00:00"
+  },
+  {
+   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122094?af=R",
+   "title": "Marine Cold Air Outbreaks Along the Gulf Stream and Kuroshio Current in a Warmer Climate",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122094?af=R",
+   "source": "Geophysical Research Letters",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+   "image": null,
+   "published": "2026-12-29T02:53:27-08:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123667?af=R",
@@ -1330,36 +1617,6 @@
    "first_seen": "2026-12-26T16:50:51.628584+00:00"
   },
   {
-   "id": "https://klimareporter.de/finanzen-wirtschaft/quaschning-erklaert-soeder-will-fracken",
-   "title": "Quaschning erklärt: Söder will fracken",
-   "url": "https://klimareporter.de/finanzen-wirtschaft/quaschning-erklaert-soeder-will-fracken",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Hohe Gaspreise, ziemlich leere Gasspeicher? Markus Söder will in Deutschland Erdgas fracken. Die Potenziale sind begrenzt, die Förderung würde Jahre dauern, die Wirtschaftlichkeit ist fraglich, die Zustimmung vor Ort auch. Gut für den Ministerpräsidenten, dass es in Bayern kaum Vorkommen gibt.",
-   "image": null,
-   "published": "2026-12-26T11:00:00+01:00",
-   "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
-   "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-   "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg",
-   "published": "2026-12-26T10:00:19+00:00",
-   "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/2fuN-no2PO0",
    "title": "The best use for a xmas tree",
    "url": "https://www.youtube.com/shorts/2fuN-no2PO0",
@@ -1373,68 +1630,6 @@
    "image": "https://i3.ytimg.com/vi/2fuN-no2PO0/hqdefault.jpg",
    "published": "2026-12-26T10:00:09+00:00",
    "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees",
-   "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
-   "url": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A helicopter buzzed over Kayla Mabesoone’s house in the coastal community of Hudson in west central Florida, spraying a fine mist of pesticides over her acre of land and flying just over her backyard beehive. Honeybees traveling home for the night, she said, flew under the helicopter’s fog before their fuzzy bodies …",
-   "image": null,
-   "published": "2026-12-26T10:00:00+00:00",
-   "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple",
-   "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
-   "url": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about whether the program’s governance, policies and progress indicators are adequate for attaining cleanup successes that have remained elusive for the past four decades. The …",
-   "image": null,
-   "published": "2026-12-26T09:55:00+00:00",
-   "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove …",
-   "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=1505704a0f1560847820ec946fa5eb38",
-   "published": "2026-12-26T08:00:17+00:00",
-   "first_seen": "2026-12-26T09:47:30.590231+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-   "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
-   "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "In one 24-hour period in August, multiple wildfires raged across the UK – and when the call came in about an inferno in Stourbridge, there was only a single engine available. How can we adapt to this new normal? At 1.27pm on the hottest day of the hottest summer ever recorded in Britain , a call came in to West …",
-   "image": "https://i.guim.co.uk/img/media/1da966418a574f51d7f0d4f312e96c271020cb51/110_7_4116_3293/master/4116.jpg?width=140&quality=85&auto=format&fit=max&s=4a9867b3f14db44de5d7ec174f3ad61e",
-   "published": "2026-12-26T06:00:15+00:00",
-   "first_seen": "2026-12-26T09:47:30.590231+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
@@ -1646,141 +1841,6 @@
    "image": null,
    "published": "2026-12-23T08:20:19+00:00",
    "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04272-7",
-   "title": "Divergent hydroclimate responses to natural and anthropogenic warming in the continental United States",
-   "url": "https://www.nature.com/articles/s43247-026-04272-7",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04352-8",
-   "title": "Assessing the climate drivers of global electricity demand",
-   "url": "https://www.nature.com/articles/s43247-026-04352-8",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T09:51:40.757118+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04180-y",
-   "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-   "url": "https://www.nature.com/articles/d41586-026-04180-y",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s43247-026-04342-w",
-   "title": "Planned local climate actions in European cities are associated with improved air quality and human health",
-   "url": "https://www.nature.com/articles/s43247-026-04342-w",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-03609-8",
-   "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-   "url": "https://www.nature.com/articles/d41586-026-03609-8",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The …",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/d41586-026-04096-7",
-   "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-   "url": "https://www.nature.com/articles/d41586-026-04096-7",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11442-2",
-   "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-   "url": "https://www.nature.com/articles/s41586-026-11442-2",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of …",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T17:53:49.351047+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41467-026-80946-2",
-   "title": "Indo-Pacific ocean heat transport lessens Atlantic Meridional overturning circulation effect on tropical rainfall",
-   "url": "https://www.nature.com/articles/s41467-026-80946-2",
-   "source": "Nature – Climate change",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T21:55:59.247394+00:00"
-  },
-  {
-   "id": "https://www.nature.com/articles/s41586-026-11573-6",
-   "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-   "url": "https://www.nature.com/articles/s41586-026-11573-6",
-   "source": "Nature",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
-   "image": null,
-   "published": "2026-12-23T00:00:00+00:00",
-   "first_seen": "2026-12-23T21:55:59.247394+00:00"
   },
   {
    "id": "https://truthout.org/articles/climate-activists-can-help-unions-win-contracts-that-benefit-workers-and-earth",
@@ -2159,21 +2219,6 @@
    "image": null,
    "published": "2026-12-16T13:21:00+00:00",
    "first_seen": "2026-12-16T14:13:46.096403+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
-   "title": "Oil recruitment pipelines shut off",
-   "url": "https://theecologist.org/2026/dec/16/oil-recruitment-pipelines-shut",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Oil recruitment pipelines shut off Channel News brendan 16th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-16T07:00:00+00:00",
-   "first_seen": "2026-12-16T08:03:58.326210+00:00"
   }
  ]
 }
