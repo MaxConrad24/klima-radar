@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:26:13.093773+00:00",
+ "updated": "2026-12-30T23:07:17.576303+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,11 +18,19 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 508: Loop Detected"
+  },
+  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 41,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -154,8 +162,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 36,
-   "kept": 7
+   "items": 37,
+   "kept": 8
   },
   {
    "name": "RealClimate",
@@ -207,13 +215,6 @@
    "kept": 0
   },
   {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 5
-  },
-  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
@@ -239,7 +240,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN__G2hSqRKuqedN3M0JCDg",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "YouTube – Climate Adam",
@@ -316,7 +317,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 5
+   "kept": 6
   }
  ]
 }

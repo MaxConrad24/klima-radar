@@ -1,7 +1,114 @@
 {
- "updated": "2026-12-30T18:26:13.093773+00:00",
- "count": 152,
+ "updated": "2026-12-30T23:07:17.576303+00:00",
+ "count": 155,
  "items": [
+  {
+   "id": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The Mongabay Newscast hit a milestone this year by producing 50 interviews. Many episodes resonated with listeners, but downloads alone don’t tell the whole story of how an episode lands. Listener retention was particularly high on many episodes, some of which weren’t the most popular by download numbers. So, with …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/14032725/p174_p175_MM7666_110121_0717_89344-768x512.jpg",
+   "published": "2026-12-30T21:56:33+00:00",
+   "first_seen": "2026-12-30T23:07:17.576303+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+   "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+   "published": "2026-12-30T21:31:57+00:00",
+   "first_seen": "2026-12-30T23:07:17.576303+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html",
+   "title": "Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area",
+   "url": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The move escalated a fight with Minnesota Democrats over a proposed mine near the Boundary Waters Canoe Area Wilderness.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30cli-mining-leases-cwfg/30cli-mining-leases-cwfg-mediumSquareAt3X.jpg",
+   "published": "2026-12-30T21:18:40+00:00",
+   "first_seen": "2026-12-30T23:07:17.576303+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire",
+   "title": "What birds teach us about Colombia’s dry forest recovery after fire",
+   "url": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "In the tropical dry forest of Honda, department of Tolima, central Colombia, bird songs echo along the trail. If they are not around, vegetation remains silent. Thick-trunked trees shelter mammals such as margays and deer in some areas; in others, fires have left behind hollow, charred trunks and few signs of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30202049/01_colibries-polinizadores-bosque-Colombia-768x512.jpg",
+   "published": "2026-12-30T20:46:45+00:00",
+   "first_seen": "2026-12-30T23:07:17.576303+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
+   "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
+   "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
+   "image": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
+   "published": "2026-12-30T20:33:21+00:00",
+   "first_seen": "2026-12-30T18:26:13.093773+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods …",
+   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
+   "published": "2026-12-30T19:50:05+00:00",
+   "first_seen": "2026-12-30T18:26:13.093773+00:00"
+  },
+  {
+   "id": "https://taz.de/Klimabilanz-2026/!6235591",
+   "title": "Klimabilanz 2026: Bitte mal das Momentum nutzen",
+   "url": "https://taz.de/Klimabilanz-2026/!6235591/",
+   "source": "taz – Öko",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Ja, die Klimabilanz des Jahres ist desaströs. Doch 2026 hat auch gezeigt, dass Veränderung auf verschiedenen Ebenen möglich ist. mehr...",
+   "image": "https://taz.de/picture/8955257/948/40799980.jpeg",
+   "published": "2026-12-30T19:50:00+01:00",
+   "first_seen": "2026-12-30T23:07:17.576303+00:00"
+  },
   {
    "id": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
@@ -48,22 +155,6 @@
    "summary": "Hitze und Trockenheit haben das Wetter in diesem Jahr bestimmt. Der Deutsche Wetterdienst registrierte gleich mehrere Extreme. Der Klimawandel trägt daran einen großen Anteil.",
    "image": "https://cdn.prod.www.spiegel.de/images/23c1b534-2151-451f-8123-5a02d287454c_w520_r2.08_fpx54.97_fpy65.23.jpg",
    "published": "2026-12-30T16:37:00+01:00",
-   "first_seen": "2026-12-30T18:26:13.093773+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year buffeted by deadly floods …",
-   "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
-   "published": "2026-12-30T16:02:15+00:00",
    "first_seen": "2026-12-30T18:26:13.093773+00:00"
   },
   {
@@ -125,21 +216,6 @@
    "summary": "Eine frühe Hitzewelle, zu wenig oder zu viel Wasser, mehr Tropennächte und Hitzetote als jemals zuvor: So war das Klima 2026 in Deutschland. mehr...",
    "image": "https://taz.de/picture/8953540/948/Klimawandel-Deutschland-2026.jpeg",
    "published": "2026-12-30T14:36:00+01:00",
-   "first_seen": "2026-12-30T18:26:13.093773+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
-   "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
-   "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A highly efficient and climate friendly heater that works much like a window air-conditioner is taking off after a test run in New York City public housing apartments.",
-   "image": "https://static01.nyt.com/images/2026/12/15/climate/00CLI-WINDOW-HEAT-PUMPS/00CLI-WINDOW-HEAT-PUMPS-mediumSquareAt3X.jpg",
-   "published": "2026-12-30T14:33:07+00:00",
    "first_seen": "2026-12-30T18:26:13.093773+00:00"
   },
   {
@@ -327,7 +403,7 @@
   },
   {
    "id": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada",
-   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
    "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
    "source": "Mongabay",
    "lang": "en",
@@ -2283,37 +2359,6 @@
    "image": null,
    "published": "2026-12-17T11:04:18+00:00",
    "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
-   "title": "Are We Living In A New Feudal Age?",
-   "url": "https://www.youtube.com/watch?v=vcPVKhHGu9U",
-   "source": "YouTube – Andrewism",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Are we living in a new feudal age? From corporate landlords and debt dependency to company towns and tech monopolies, the parallels between feudalism and modern capitalism are hard to ignore. But what was the feudal system? And just how “feudal” is our contemporary capitalist world? Thumbnail art by …",
-   "image": "https://i3.ytimg.com/vi/vcPVKhHGu9U/hqdefault.jpg",
-   "published": "2026-12-16T20:40:38+00:00",
-   "first_seen": "2026-12-16T23:26:39.935295+00:00"
-  },
-  {
-   "id": "https://truthout.org/articles/californias-next-drought-may-hit-harder-than-ever-the-states-not-ready",
-   "title": "California’s Next Drought May Hit Harder Than Ever. The State’s Not Ready.",
-   "url": "https://truthout.org/articles/californias-next-drought-may-hit-harder-than-ever-the-states-not-ready/",
-   "source": "Truthout",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse",
-    "extremwetter"
-   ],
-   "summary": "The state has made progress on sustainability, but more work is needed to protect vulnerable communities and ecosystems.",
-   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-1493683098-1200x900.jpg",
-   "published": "2026-12-16T19:23:02+00:00",
-   "first_seen": "2026-12-16T20:16:28.171200+00:00"
   }
  ]
 }
