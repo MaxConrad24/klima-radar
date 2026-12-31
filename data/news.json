@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-31T18:41:48.444345+00:00",
- "count": 165,
+ "updated": "2026-12-31T22:39:33.324756+00:00",
+ "count": 164,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+   "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+   "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
+   "published": "2026-12-31T21:26:23+00:00",
+   "first_seen": "2026-12-31T22:39:33.324756+00:00"
+  },
   {
    "id": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026",
    "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
@@ -1981,37 +1997,6 @@
    "image": null,
    "published": "2026-12-28T00:55:48-08:00",
    "first_seen": "2026-12-28T11:15:03.373355+00:00"
-  },
-  {
-   "id": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
-   "title": "US northeast braces for another powerful winter storm",
-   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-   "published": "2026-12-27T22:04:40+00:00",
-   "first_seen": "2026-12-27T21:26:48.646007+00:00"
-  },
-  {
-   "id": "https://taz.de/Netzentgelte-fuer-Sonnenenergie-steigen/!6240999",
-   "title": "Netzentgelte für Sonnenenergie steigen: Millionen Solarstromer sollen mehr für Netze zahlen",
-   "url": "https://taz.de/Netzentgelte-fuer-Sonnenenergie-steigen/!6240999/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Branche rechnet mit bis zu 165 Euro Mehrkosten im Jahr für betroffene Haushalte. Die Rendite sinkt – die Solarwirtschaft kündigt Widerstand an. mehr...",
-   "image": "https://taz.de/picture/8946428/948/42850124.jpeg",
-   "published": "2026-12-27T20:19:00+01:00",
-   "first_seen": "2026-12-27T21:26:48.646007+00:00"
   },
   {
    "id": "https://www.youtube.com/watch?v=wuVIogDTubE",
