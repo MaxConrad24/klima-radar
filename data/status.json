@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:40:23.564577+00:00",
+ "updated": "2026-12-31T18:41:48.444345+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,11 +18,27 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
+  },
+  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 6
+   "kept": 4
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -92,7 +108,7 @@
    "url": "https://jacobin.com/feed/",
    "ok": true,
    "items": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Jacobin (DE)",
@@ -106,7 +122,7 @@
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 7
+   "kept": 8
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -130,20 +146,6 @@
    "kept": 0
   },
   {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
-   "ok": true,
-   "items": 75,
-   "kept": 0
-  },
-  {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
-   "ok": true,
-   "items": 8,
-   "kept": 0
-  },
-  {
    "name": "Nature – Climate change",
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
@@ -154,7 +156,7 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 36,
+   "items": 35,
    "kept": 9
   },
   {
@@ -183,7 +185,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Severe Weather Europe",
@@ -211,7 +213,7 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 5
+   "kept": 4
   },
   {
    "name": "The Guardian – Climate crisis",
@@ -225,14 +227,14 @@
    "url": "https://truthout.org/feed/",
    "ok": true,
    "items": 100,
-   "kept": 6
+   "kept": 8
   },
   {
    "name": "Yale Climate Connections",
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 7
   },
   {
    "name": "YouTube – Andrewism",

@@ -1,7 +1,158 @@
 {
- "updated": "2026-12-31T10:40:23.564577+00:00",
- "count": 159,
+ "updated": "2026-12-31T18:41:48.444345+00:00",
+ "count": 165,
  "items": [
+  {
+   "id": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026",
+   "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+   "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31154647/IMG_6559-2-768x512.jpg",
+   "published": "2026-12-31T15:54:23+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/deutschland/nach-red-bull-kommt-amazon",
+   "title": "Nach Red Bull kommt Amazon",
+   "url": "https://klimareporter.de/deutschland/nach-red-bull-kommt-amazon",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Amazon will im brandenburgischen Baruth ein großes Rechenzentrum bauen, teils in einem Wasserschutzgebiet. Die Stadt sieht Grundwasser im Überfluss, eine lokale Initiative und Umweltschützer:innen haben Zweifel. Wichtige Daten fehlen.",
+   "image": null,
+   "published": "2026-12-31T15:40:04+01:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/el-nino-is-scrambling-the-animal-kingdom",
+   "title": "El Niño Is Scrambling the Animal Kingdom",
+   "url": "https://truthout.org/articles/el-nino-is-scrambling-the-animal-kingdom/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "Ecological changes unfolding along the West Coast may offer a glimpse of conditions decades from now, said an expert.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2311468529-1200x900.jpg",
+   "published": "2026-12-31T15:26:43+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses …",
+   "image": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=140&quality=85&auto=format&fit=max&s=3332a6af6b3657bb050b10c600ba2b39",
+   "published": "2026-12-31T14:46:28+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://truthout.org/articles/as-europes-far-right-surges-meloni-faces-new-challenges-in-italy",
+   "title": "As Europe’s Far Right Surges, Meloni Faces New Challenges in Italy",
+   "url": "https://truthout.org/articles/as-europes-far-right-surges-meloni-faces-new-challenges-in-italy/",
+   "source": "Truthout",
+   "lang": "en",
+   "category": "analyse",
+   "tags": [
+    "analyse"
+   ],
+   "summary": "A center-left coalition could win the 2027 general election as military support for Ukraine divides the left and right.",
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2307804153-1200x900.jpg",
+   "published": "2026-12-31T14:03:44+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+   "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+   "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed …",
+   "image": "https://i.guim.co.uk/img/media/372b472ebcb99e121649edb43f5abc1429f2670c/1_0_4189_3351/master/4189.jpg?width=140&quality=85&auto=format&fit=max&s=441bf34a2704e3d26eefdeb655086c5e",
+   "published": "2026-12-31T13:30:45+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/RFd7dQanGw0",
+   "title": "Did I predict all of 2026's climate news?",
+   "url": "https://www.youtube.com/shorts/RFd7dQanGw0",
+   "source": "YouTube – Simon Clark",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Last year I made predictions for 2026's climate change news! Did I get them all right? Let's find out...",
+   "image": "https://i3.ytimg.com/vi/RFd7dQanGw0/hqdefault.jpg",
+   "published": "2026-12-31T12:30:09+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north",
+   "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+   "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led conservation, instead of relying on a collection of small grants that …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30164023/Caribou_forestier_2017_Parc_National_des_Grands_Jardins_47.6833%C2%B0N_70.85%C2%B0W_270-768x512.jpeg",
+   "published": "2026-12-31T12:28:31+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026",
+   "title": "In a boost to renewables, grid-scale batteries boomed in 2026",
+   "url": "https://yaleclimateconnections.org/2026/12/in-a-boost-to-renewables-grid-scale-batteries-boomed-in-2026/",
+   "source": "Yale Climate Connections",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "The U.S. now has enough battery storage to power 7 million homes for a full day.",
+   "image": null,
+   "published": "2026-12-31T11:59:00+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
+  {
+   "id": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk",
+   "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+   "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+   "source": "Mongabay",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Every winter, the oyamel fir forests of Central Mexico undergo a surreal transformation. Brilliant orange monarch butterflies fly south and envelop the trunks of towering trees, creating an illusion of living leaves. Scientists observed eight such migratory colonies in the mountainous region during the winter of …",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30231614/7-BANNER-IMAGE-1280px-Roosting_Monarch_Butterflies_37043659021-768x512.jpg",
+   "published": "2026-12-31T11:23:42+00:00",
+   "first_seen": "2026-12-31T18:41:48.444345+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
    "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
@@ -463,7 +614,7 @@
   },
   {
    "id": "https://taz.de/Deutsche-Klimabilanz-2026/!6241939",
-   "title": "Deutsche Klimabilanz 2026: Ein Jahr der Extreme",
+   "title": "Deutsche Wetterbilanz 2026: Ein Jahr der Extreme",
    "url": "https://taz.de/Deutsche-Klimabilanz-2026/!6241939/",
    "source": "taz – Öko",
    "lang": "de",
@@ -472,7 +623,7 @@
     "news",
     "extremwetter"
    ],
-   "summary": "Eine frühe Hitzewelle, zu wenig oder zu viel Wasser, mehr Tropennächte und Hitzetote als jemals zuvor: So war das Klima 2026 in Deutschland. mehr...",
+   "summary": "Eine frühe Hitzewelle, zu wenig oder zu viel Wasser, mehr Tropennächte und Hitzetote als jemals zuvor: So war das Wetter 2026 in Deutschland. mehr...",
    "image": "https://taz.de/picture/8953540/948/Klimawandel-Deutschland-2026.jpeg",
    "published": "2026-12-30T14:36:00+01:00",
    "first_seen": "2026-12-30T18:26:13.093773+00:00"
@@ -1909,22 +2060,6 @@
    "first_seen": "2026-12-27T17:22:23.011187+00:00"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-   "published": "2026-12-27T13:34:38+00:00",
-   "first_seen": "2026-12-27T17:22:23.011187+00:00"
-  },
-  {
    "id": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
    "title": "Class Politics Is Vital for Struggles Against Oppression",
    "url": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
@@ -2059,21 +2194,6 @@
    "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2228625349-1200x900.jpg",
    "published": "2026-12-24T16:30:41+00:00",
    "first_seen": "2026-12-24T17:42:03.673140+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to …",
-   "image": null,
-   "published": "2026-12-24T12:40:53-05:00",
-   "first_seen": "2026-12-24T21:58:59.302238+00:00"
   },
   {
    "id": "https://www.youtube.com/watch?v=_GT4cXYOum8",
@@ -2391,36 +2511,6 @@
    "image": null,
    "published": "2026-12-18T07:00:00+00:00",
    "first_seen": "2026-12-18T09:27:38.147425+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=yMF3P1lc__M",
-   "title": "How trains started the climate crisis",
-   "url": "https://www.youtube.com/watch?v=yMF3P1lc__M",
-   "source": "YouTube – Simon Clark",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "I like trains. Get Nebula using my link for 50% off an annual subscription: http://go.nebula.tv/simonclark Check out the behind-the-scenes making of video: https://nebula.tv/videos/simonclark-how-i-spent-18-months-building-model-trains The Himalayas Restoration Project: https://zooreach.org/projects/hlp/ You can …",
-   "image": "https://i2.ytimg.com/vi/yMF3P1lc__M/hqdefault.jpg",
-   "published": "2026-12-17T11:48:39+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
-  },
-  {
-   "id": "https://theecologist.org/2026/dec/17/too-late-now",
-   "title": "Too late now?",
-   "url": "https://theecologist.org/2026/dec/17/too-late-now",
-   "source": "The Ecologist",
-   "lang": "en",
-   "category": "analyse",
-   "tags": [
-    "analyse"
-   ],
-   "summary": "Too late now? Channel News brendan 17th December 2026 Teaser Media",
-   "image": null,
-   "published": "2026-12-17T11:04:18+00:00",
-   "first_seen": "2026-12-17T17:13:09.348880+00:00"
   }
  ]
 }
