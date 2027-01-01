@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:39:33.324756+00:00",
+ "updated": "2027-01-01T10:56:02.014040+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -18,8 +18,8 @@
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
   },
   {
-   "name": "Nature Climate Change",
-   "url": "https://www.nature.com/nclimate.rss",
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
    "ok": false,
    "items": 0,
    "kept": 0,
@@ -44,7 +44,7 @@
    "url": "https://www.carbonbrief.org/feed/",
    "ok": true,
    "items": 12,
-   "kept": 0
+   "kept": 1
   },
   {
    "name": "Common Dreams",
@@ -78,8 +78,8 @@
    "name": "Geophysical Research Letters",
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
-   "items": 34,
-   "kept": 8
+   "items": 37,
+   "kept": 9
   },
   {
    "name": "Grist",
@@ -93,7 +93,7 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Jacobin",
@@ -114,7 +114,7 @@
    "url": "https://www.klimareporter.de/?format=feed&type=rss",
    "ok": true,
    "items": 11,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Le Monde diplomatique (EN)",
@@ -138,10 +138,10 @@
    "kept": 0
   },
   {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
+   "name": "Nature Climate Change",
+   "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
-   "items": 75,
+   "items": 8,
    "kept": 0
   },
   {
@@ -155,8 +155,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 33,
-   "kept": 10
+   "items": 32,
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -212,7 +212,7 @@
    "url": "https://theecologist.org/whats_new/feed",
    "ok": true,
    "items": 10,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "The Guardian – Climate crisis",
@@ -317,7 +317,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 49,
-   "kept": 5
+   "kept": 4
   }
  ]
 }
