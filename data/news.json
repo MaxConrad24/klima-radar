@@ -1,7 +1,38 @@
 {
- "updated": "2027-01-01T18:50:44.101027+00:00",
- "count": 158,
+ "updated": "2027-01-01T22:45:04.585026+00:00",
+ "count": 166,
  "items": [
+  {
+   "id": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
+   "url": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "As climate change brings balmier winters with dwindling snow, some resorts are pinning their fortunes on access to higher slopes. It may not be enough.",
+   "image": "https://static01.nyt.com/images/2027/01/02/travel/25trav-alps-snow-zcpl/25trav-alps-snow-zcpl-mediumSquareAt3X-v2.jpg",
+   "published": "2027-01-01T21:51:22+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news",
+    "extremwetter"
+   ],
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+   "published": "2027-01-01T21:48:47+00:00",
+   "first_seen": "2027-01-01T10:56:02.014040+00:00"
+  },
   {
    "id": "https://truthout.org/articles/climate-policy-setbacks-in-2026-make-breakthroughs-this-year-more-urgent",
    "title": "Climate Policy Setbacks in 2026 Make Breakthroughs This Year Even More Urgent",
@@ -18,20 +49,19 @@
    "first_seen": "2027-01-01T18:50:44.101027+00:00"
   },
   {
-   "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC – Science & Environment",
+   "id": "https://www.realclimate.org/index.php/archives/2027/01/unforced-variations-jan-2027",
+   "title": "Unforced variations: Jan 2027",
+   "url": "https://www.realclimate.org/index.php/archives/2027/01/unforced-variations-jan-2027/?utm_source=rss&utm_medium=rss&utm_campaign=unforced-variations-jan-2027",
+   "source": "RealClimate",
    "lang": "en",
-   "category": "news",
+   "category": "wissenschaft",
    "tags": [
-    "news",
-    "extremwetter"
+    "wissenschaft"
    ],
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-   "published": "2027-01-01T16:37:30+00:00",
-   "first_seen": "2027-01-01T10:56:02.014040+00:00"
+   "summary": "Welcome to a New Year, and a new month’s open thread on climate topics. As an aside, the updates to the annual surface temperature datasets will be released on 10pm Jan 13 EST/04:00 Jan 14th CET. It will take a week or so to update all our model-observations comparison graphics and surface temperature plots. We’ll […] …",
+   "image": null,
+   "published": "2027-01-01T13:24:13+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
   },
   {
    "id": "https://yaleclimateconnections.org/2027/01/old-solar-panels-find-new-life-in-school-classrooms",
@@ -168,6 +198,67 @@
    "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9",
    "published": "2027-01-01T08:00:13+00:00",
    "first_seen": "2027-01-01T10:56:02.014040+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R",
+   "title": "Rare species advantage in Antarctic lakes",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 13, Issue 1, January 2027.",
+   "image": null,
+   "published": "2027-01-01T08:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej0236?af=R",
+   "title": "Precession dominates hydroclimate variability at the edge of the tropics",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej0236?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 13, Issue 1, January 2027.",
+   "image": null,
+   "published": "2027-01-01T08:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+   "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Science Advances, Volume 13, Issue 1, January 2027.",
+   "image": null,
+   "published": "2027-01-01T08:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
+  },
+  {
+   "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei9645?af=R",
+   "title": "The conundrum of Holocene East Asian summer monsoon evolution",
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei9645?af=R",
+   "source": "Science Advances",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft",
+    "extremwetter"
+   ],
+   "summary": "Science Advances, Volume 13, Issue 1, January 2027.",
+   "image": null,
+   "published": "2027-01-01T08:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
   },
   {
    "id": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026",
@@ -1919,6 +2010,36 @@
    "image": null,
    "published": "2026-12-29T00:00:00+00:00",
    "first_seen": "2027-01-01T18:50:44.101027+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02823-6",
+   "title": "High potential for bold actions for blue carbon under the Paris Agreement",
+   "url": "https://www.nature.com/articles/s41558-026-02823-6",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 29 December 2026; doi:10.1038/s41558-026-02823-6 Nationally determined contributions capture only 9–14% of the global mitigation potential of mangroves, seagrass, tidal marshes and tidal flats. Countries can raise their ambition by advancing mapping and monitoring, integrating …",
+   "image": null,
+   "published": "2026-12-29T00:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41558-026-02820-9",
+   "title": "Ambition disparity reveals unlocked blue carbon potential in the Paris Agreement",
+   "url": "https://www.nature.com/articles/s41558-026-02820-9",
+   "source": "Nature Climate Change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Nature Climate Change, Published online: 29 December 2026; doi:10.1038/s41558-026-02820-9 Blue carbon ecosystems are essential for mitigation, yet they are substantially underused in national climate accounting. Researchers find this is driven by technical, financial and accounting constraints, while current pledges …",
+   "image": null,
+   "published": "2026-12-29T00:00:00+00:00",
+   "first_seen": "2027-01-01T22:45:04.585026+00:00"
   },
   {
    "id": "https://truthout.org/articles/2027-is-virtually-certain-to-become-hottest-year-in-recorded-history-report",
