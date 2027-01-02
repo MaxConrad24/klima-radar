@@ -1,0 +1,115 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:45:00+01:00",
+  "lede": "Das neue Jahr beginnt, wie das alte aufgehört hat: im Schatten des stärksten je gemessenen El Niño. Der soll im Januar seinen Höhepunkt erreichen, doch seine Folgen wirken bis weit in 2027 hinein. In Kalifornien haben Sturzregen, Überflutungen und eine Tornadowarnung erstmals überhaupt das Rose Bowl-Spiel verschoben, in Indien gerät der Darjeeling-Tee unter Druck. Die World Weather Attribution erinnert daran, dass viele der schlimmsten Extreme 2026 auch ohne El Niño passiert wären, und danach könnte schon bald ein La Niña folgen.\n\nPolitisch geht es um die Frage, wer zahlt. Laut Greenpeace blockieren reiche Staaten bei der UN-Steuerkonvention eine Abgabe auf die Gewinne von Öl- und Gaskonzernen, die jährlich Milliarden für verwundbare Länder einbringen könnte. Großbritannien erhebt seit dem 1. Januar einen CO₂-Grenzausgleich auf Stahl, Zement und Dünger, und Fachleute warnen, dass das Länder des Globalen Südens benachteiligen könnte.\n\nIn der Forschung geht es heute um die Küsten und die Pole: Die Staaten nutzen in ihren Klimaplänen nur einen Bruchteil des Potenzials von Mangroven, Seegras und Salzwiesen, und zerfallendes Festeis in der Antarktis setzt schlagartig große Mengen Schwefelgase frei. Zum Nachdenken gibt es einen SPIEGEL-Rückblick auf 40 Jahre verspielten Klimavorsprung und ein Gedankenexperiment im Guardian: Was müsste geschehen, damit die Temperaturen ab 2050 wieder sinken?",
+  "items": [
+    {
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Bei den Verhandlungen über die UN-Rahmenkonvention zur internationalen Steuerkooperation ließe sich eine Sonderabgabe auf die Gewinne großer Öl- und Gaskonzerne verankern. Das Geld soll an arme, von der Klimakrise getroffene Länder gehen. Laut Greenpeace hängt das Vorhaben fest, weil führende Industriestaaten um bestehende Steuerregeln streiten. Die Umweltorganisation hält in der Anfangsphase mehr als 100 Milliarden US-Dollar pro Jahr für möglich.",
+      "why": "Zeigt, wie eng Klimagerechtigkeit mit globaler Steuer- und Machtpolitik verknüpft ist, gerade bei Rekordgewinnen der fossilen Industrie."
+    },
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Überflutungen, Evakuierungen und eine Tornadogefahr haben das traditionelle Neujahrsspiel in Pasadena zum ersten Mal in seiner über 100-jährigen Geschichte unterbrochen. Zuvor war bereits die Rose Parade abgesagt worden. Eine Serie atmosphärischer Flüsse hatte Kalifornien seit Weihnachten mit Starkregen, Schneestürmen in den Bergen und Schlammlawinen überzogen.",
+      "why": "Die Sturmserie passt zu dem, was bei einem sehr starken El Niño für Südkalifornien erwartet wird, und trifft eine Region, in der frühere Brandflächen die Gefahr von Schlammlawinen erhöhen."
+    },
+    {
+      "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+      "url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+      "source": "The New York Times",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "In den Teegärten von Darjeeling bringt der Klimawandel die gewohnten Regen- und Temperaturmuster durcheinander. Das verschärft die Probleme einer Branche, die ohnehin mit Arbeitskräftemangel und sinkenden Erträgen kämpft. Die Reportage zeigt, wie Klimafolgen und wirtschaftlicher Druck zusammenwirken.",
+      "why": "Ein konkretes Beispiel dafür, wie die Erwärmung Lebensgrundlagen in Anbauregionen des Globalen Südens untergräbt."
+    },
+    {
+      "title": "High potential for bold actions for blue carbon under the Paris Agreement",
+      "url": "https://www.nature.com/articles/s41558-026-02823-6",
+      "source": "Nature Climate Change",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die nationalen Klimaziele (NDCs) erfassen nur etwa 9 bis 14 Prozent des weltweiten Minderungspotenzials von Mangroven, Seegraswiesen, Salzmarschen und Wattflächen. Laut den Autorinnen und Autoren könnten Staaten mehr herausholen, wenn sie diese Ökosysteme besser kartieren, überwachen und in ihre Klimabilanzen aufnehmen. Eine Begleitstudie im selben Heft führt die Lücke auf technische, finanzielle und bilanzielle Hürden zurück.",
+      "why": "Küstenökosysteme sind Kohlenstoffspeicher und Küstenschutz zugleich, und in der Klimapolitik wird dieses Potenzial bisher kaum genutzt."
+    },
+    {
+      "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+      "source": "Science Advances",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Die Studie beschreibt, dass das Aufbrechen von küstennahem Festeis in der Antarktis extreme Ausstöße biogener Schwefelgase auslöst, die von Algen stammen. Solche Verbindungen bilden in der Atmosphäre Aerosole und Wolkenkeime und beeinflussen so die Wolken über dem Südpolarmeer. Schrumpft das Meereis, verändert sich damit auch eine schlecht verstandene Rückkopplung im Klimasystem.",
+      "why": "Das antarktische Meereis erreichte zuletzt Rekordtiefstände. Die Studie zeigt eine Folge davon, die Klimamodelle bisher kaum abbilden."
+    },
+    {
+      "title": "Living on a shifting baseline: Extremes, El Niño and the humanitarian cost of severe weather in 2026",
+      "url": "https://worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/",
+      "source": "World Weather Attribution",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "In ihrer Jahresbilanz hat die WWA 24 Extremereignisse auf sechs Kontinenten untersucht und bei 19 davon einen klaren Einfluss des Klimawandels gefunden. Der starke El Niño hat zusätzlich eingeheizt, doch viele der schlimmsten Extreme traten unabhängig davon auf. Zur Katastrophe wird ein Extrem vor allem durch Verwundbarkeit, etwa schlechte Stadtplanung, schwache Infrastruktur und soziale Ungleichheit. Für manche Gefahren sind die Grenzen der Anpassung laut der WWA bereits überschritten.",
+      "why": "Der Bericht ordnet die Extreme des Jahres 2026 wissenschaftlich ein und stellt die humanitären Folgen in den Mittelpunkt."
+    },
+    {
+      "title": "What is La Niña? All you need to know about El Niño’s cool counterpart in 2027",
+      "url": "https://www.euronews.com/2027/01/02/will-la-nina-strike-in-2027-everything-you-need-to-know-about-el-ninos-cool-counterpart",
+      "source": "Euronews",
+      "lang": "en",
+      "category": "news",
+      "summary": "Der Rekord-El-Niño soll im Januar seinen Höhepunkt erreichen, bleibt aber wohl bis mindestens März bestimmend. Eine im Dezember in PNAS erschienene Studie schätzt die Wahrscheinlichkeit für einen La Niña im Jahr 2027 auf 55 bis 78 Prozent, gegenüber etwa 34 Prozent im Normalfall. Die NOAA sieht 51 Prozent für den Spätsommer. Die WMO erwartet trotzdem, dass 2027 insgesamt noch wärmer wird als 2026.",
+      "why": "Der Artikel erklärt, warum 2027 trotz eines möglichen La Niña ein Rekordjahr werden kann."
+    },
+    {
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "news",
+      "summary": "Seit dem 1. Januar müssen Importeure in Großbritannien für die CO₂-Last bestimmter Waren zahlen. Zunächst betroffen sind Aluminium, Zement, Dünger, Wasserstoff, Eisen und Stahl. Der Grenzausgleich soll heimische Firmen vor billigerer, emissionsintensiver Konkurrenz schützen. Fachleute warnen jedoch, dass Entwicklungsländer dadurch benachteiligt werden könnten.",
+      "why": "Nach der EU führt nun auch Großbritannien einen CO₂-Grenzausgleich ein, mit Verteilungsfragen für den Globalen Süden."
+    },
+    {
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Ajit Niranjan spielt mit Fachleuten ein Zukunftsszenario durch: Die Menschheit hat bis 2050 die fossilen Brennstoffe hinter sich gelassen, die Erwärmung liegt bei etwa 1,6 Grad und beginnt zu sinken. Der Text fragt, welche technischen, politischen und gesellschaftlichen Umbrüche dafür nötig wären und wie realistisch sie sind.",
+      "why": "Zeigt konstruktiv, was ein echter Wendepunkt erfordern würde, statt nur Risiken aufzuzählen."
+    },
+    {
+      "title": "Klimawandel: Vom SPIEGEL-Titelbild 1986 zum verlorenen Vorsprung beim Klima",
+      "url": "https://www.spiegel.de/panorama/gesellschaft/klimawandel-vom-spiegel-titelbild-1986-zum-verlorenen-vorsprung-beim-klima-a-742d18ea-b4e4-4ee5-8f31-766e9322e164#ref=rss",
+      "source": "Der Spiegel",
+      "lang": "de",
+      "category": "analyse",
+      "summary": "1986 warnte der SPIEGEL mit einem bekannten Titelbild erstmals vor dem menschengemachten Klimawandel, und die Politik reagierte zunächst. Der Rückblick zeichnet nach, wie Geschäftsinteressen, nationale Egoismen und politische Bequemlichkeit den frühen Vorsprung danach verspielten.",
+      "why": "Eine historische Einordnung, die zeigt, dass es nie am Wissen gefehlt hat, sondern am politischen Willen gegen wirtschaftliche Interessen."
+    },
+    {
+      "title": "Climate Policy Setbacks in 2026 Make Breakthroughs This Year Even More Urgent",
+      "url": "https://truthout.org/articles/climate-policy-setbacks-in-2026-make-breakthroughs-this-year-more-urgent/",
+      "source": "Truthout",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Beitrag bilanziert die Rückschläge des Jahres 2026, von den Deregulierungen der Trump-Regierung bis zu den enttäuschenden Ergebnissen der COP31. Er folgert daraus, dass 2027 umso dringender Durchbrüche braucht, und fragt, wo politischer Druck jetzt ansetzen müsste.",
+      "why": "Eine kritische Sicht von links auf die Klimapolitik des vergangenen Jahres (Meinungsbeitrag)."
+    },
+    {
+      "title": "Neue Faktenlage beim Klima",
+      "url": "https://klimareporter.de/gesellschaft/neue-faktenlage-beim-klima",
+      "source": "Klimareporter°",
+      "lang": "de",
+      "category": "news",
+      "summary": "Die Förderstiftungen sind ausgestiegen, doch das Portal Klimafakten.de macht weiter: Es startet neu als Klimafakten.plus. Getragen wird es von einem länderübergreifenden Bündnis aus Wissenschaft und Zivilgesellschaft, das faktenbasierte Klimakommunikation weiterführen will.",
+      "why": "Verlässliche Wissenschaftskommunikation ist in Zeiten gezielter Desinformation wichtige Infrastruktur."
+    }
+  ]
+}
