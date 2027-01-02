@@ -1,7 +1,127 @@
 {
- "updated": "2027-01-01T22:45:04.585026+00:00",
- "count": 166,
+ "updated": "2027-01-02T10:13:45.144137+00:00",
+ "count": 160,
  "items": [
+  {
+   "id": "https://www.spiegel.de/panorama/gesellschaft/klimawandel-vom-spiegel-titelbild-1986-zum-verlorenen-vorsprung-beim-klima-a-742d18ea-b4e4-4ee5-8f31-766e9322e164",
+   "title": "Klimawandel: Vom SPIEGEL-Titelbild 1986 zum verlorenen Vorsprung beim Klima",
+   "url": "https://www.spiegel.de/panorama/gesellschaft/klimawandel-vom-spiegel-titelbild-1986-zum-verlorenen-vorsprung-beim-klima-a-742d18ea-b4e4-4ee5-8f31-766e9322e164#ref=rss",
+   "source": "Spiegel – Klimawandel",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Mit einem spektakulären Titelbild warnte der SPIEGEL 1986 erstmals vor dem menschengemachten Klimawandel. Die Politik reagierte. Doch dann kamen Geschäftsinteressen, nationale Egoismen und politische Bequemlichkeit dazwischen.",
+   "image": "https://cdn.prod.www.spiegel.de/images/26b81490-cd38-412a-a02e-11c7cdf3e72b_w520_r2.08_fpx50_fpy49.png",
+   "published": "2027-01-02T10:28:00+01:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/climate/plug-in-solar-kits-safety-new-york.html",
+   "title": "New York Veto’d Plug-In Solar. Is It Dangerous?",
+   "url": "https://www.nytimes.com/2027/01/02/climate/plug-in-solar-kits-safety-new-york.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Small solar kits that plug straight into a wall outlet could help cut people’s energy bills, but can have “serious potential hazards,” a safety expert said.",
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00CLI-PLUG-IN-SOLAR/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
+   "published": "2027-01-02T10:01:19+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+   "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+   "url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+   "source": "New York Times – Climate",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+   "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-india-darjeeling-01-mqcp/30int-india-darjeeling-01-mqcp-mediumSquareAt3X.jpg",
+   "published": "2027-01-02T10:00:39+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback",
+   "title": "Can Plant-Based Meat Make a Comeback?",
+   "url": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+   "source": "Inside Climate News",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring. But within a few years, it all toppled, in part because of high costs and slumping consumer demand. The stock crashed. The company restructured this year, dropping “meat” from its …",
+   "image": null,
+   "published": "2027-01-02T10:00:00+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/gesellschaft/neue-faktenlage-beim-klima",
+   "title": "Neue Faktenlage beim Klima",
+   "url": "https://klimareporter.de/gesellschaft/neue-faktenlage-beim-klima",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Für den Klimaschutz beginnt 2027 mit einer guten Nachricht: Nach dem Ausstieg der Förderstiftungen startet das Portal Klimafakten.de jetzt neu als Klimafakten.plus – dank einer länderübergreifenden wie einmaligen Allianz von Wissenschaft und Zivilgesellschaft.",
+   "image": null,
+   "published": "2027-01-02T08:01:54+01:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has …",
+   "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=140&quality=85&auto=format&fit=max&s=786b67566b7beb6f97e3b06276a72bbf",
+   "published": "2027-01-02T08:00:45+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal",
+   "title": "‘He wanted to help’: how a 2002 report kickstarted the transformation of a Malawi village",
+   "url": "https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Guardian charity appeal’s support for Gumbi Education Fund has roots in a visit by journalist John Vidal Donate to the 2026 Guardian charity appeal here James Gomani had no idea the stranger who walked into his classroom 24 years ago would transform his life. After all, they never even exchanged a word and Gomani …",
+   "image": "https://i.guim.co.uk/img/media/08ca9a66c4d170a3b0d5a9aabe20b4a777763800/571_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=abe0fabdf949ded20e951ca1c41a0bc4",
+   "published": "2027-01-02T08:00:43+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC – Science & Environment",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+   "published": "2027-01-02T01:17:07+00:00",
+   "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
   {
    "id": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
    "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",
@@ -1770,66 +1890,6 @@
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
   },
   {
-   "id": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown",
-   "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
-   "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Captive: Thirteenth in a series about the wildlife trade. IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The small wooden boat she sat in drifted down Line Creek, a narrow waterway on the border with Venezuela. …",
-   "image": null,
-   "published": "2026-12-29T10:00:00+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed",
-   "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
-   "url": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
-   "source": "Inside Climate News",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Department of Environmental Protection Police, the agency tasked with safeguarding the city’s water supply. …",
-   "image": null,
-   "published": "2026-12-29T09:55:00+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026",
-   "title": "Mongabay’s most-read Southeast Asia stories of 2026",
-   "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03053019/Foto-3-Rahmi-Carolina-768x512.jpeg",
-   "published": "2026-12-29T09:12:42+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026",
-   "title": "Watch Mongabay’s top videos of 2026",
-   "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took viewers from Patagonia to the forests of Central Africa and the islands …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/15034603/Mongabay_Thumbnail_VuduBenin_Featured-768x512.jpg",
-   "published": "2026-12-29T08:30:31+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
    "title": "Changes in the Seasonal Migration of Atlantic Intertropical Convergence Zone Under Global Warming",
    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
@@ -1843,98 +1903,6 @@
    "image": null,
    "published": "2026-12-29T06:43:58-08:00",
    "first_seen": "2026-12-30T10:36:36.424042+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking",
-   "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
-   "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Some of the last patches of native forest in parts of Ethiopia are found around churches. In India’s Western Ghats, some communities have long considered groves of trees the domain of …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03093042/Osun-Sacred-Forest-768x512.jpg",
-   "published": "2026-12-29T06:17:55+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/klimawandel-der-groessere-godzilla",
-   "title": "Klimawandel – der größere Godzilla",
-   "url": "https://klimareporter.de/erdsystem/klimawandel-der-groessere-godzilla",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Eine alarmierende Bilanz des Extremwetterjahres 2026 zieht die Forschungsgruppe World Weather Attribution. Klimaanpassung stößt zunehmend an Grenzen und hängt immer stärker von der Finanzkraft ab.",
-   "image": null,
-   "published": "2026-12-29T06:01:01+01:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026",
-   "title": "Climate change amplified most extreme weather events studied in 2026",
-   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Human-caused climate change significantly intensified at least 19 major extreme weather events in 2026, according to a recent analysis. The report was released today by World Weather Attribution (WWA), a global network of researchers who analyze the influence of climate change in extreme weather events. The report …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24172305/study_map_2026-768x512.png",
-   "published": "2026-12-29T05:12:19+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award",
-   "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
-   "url": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "A Mongabay investigation that mapped mercury contamination across three connected Amazonian river systems — the Madeira River in Brazil, Madre de Dios in Peru, and Beni in Bolivia — has won first place at a major journalism prize in Brazil. The 68th ARI/Banrisul Journalism Award ceremony, held Dec. 16, recognized the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29045613/Premio-ARI-2026-Coletiva-Dez26-1-768x512.jpg",
-   "published": "2026-12-29T04:59:48+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal",
-   "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
-   "url": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Community leaders on the Indonesian island of Bali have renewed their opposition to a planned offshore liquefied natural gas terminal, saying the project threatens sacred sites and vital fishing grounds, reports contributor Luh De Suriyani for Mongabay Indonesia. In February 2026, Indonesia’s environment ministry …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/24074009/Foto-Luh-De-Suriyani-768x512.jpg",
-   "published": "2026-12-29T03:42:27+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees",
-   "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
-   "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Neighboring countries Rwanda and Tanzania look very different from above: Smaller Rwanda is hilly, densely populated and peppered with small farms; Tanzania is larger and flatter, with thick woodlands and vast savannas. Despite these differences, these two countries share an aim: Both are trying to increase the number …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27025544/FWS_Directer_Dan_Ashe_visits_Tanzania_18711181066-768x512.jpg",
-   "published": "2026-12-29T02:53:44+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
   },
   {
    "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122094?af=R",
@@ -1965,36 +1933,6 @@
    "image": null,
    "published": "2026-12-29T02:10:59-08:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026",
-   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/19143502/Azman-Shah-PHOTO-2026-05-18-06-30-16-768x512.jpg",
-   "published": "2026-12-29T01:41:18+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026",
-   "title": "Mongabay’s 10 most-read stories of 2026",
-   "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Mongabay’s 10 most-read English-language stories in 2026 generated a combined 8.27 million sessions. Four were shorts, including an abridged version of another story on the list. Overall, Mongabay’s websites attracted more than 240 million visitors in 2026, more than double last year’s 111 million. We produced nearly …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/29161942/LionFish-768x512.png",
-   "published": "2026-12-29T00:02:21+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
   },
   {
    "id": "https://www.nature.com/articles/s41558-026-02803-w",
@@ -2223,36 +2161,6 @@
    "image": null,
    "published": "2026-12-26T04:26:38-08:00",
    "first_seen": "2026-12-27T10:07:31.360839+00:00"
-  },
-  {
-   "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-   "title": "Arctic sea ice is hiding far more life than scientists expected",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
-   "source": "ScienceDaily – Climate",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
-   "image": null,
-   "published": "2026-12-26T01:29:17-05:00",
-   "first_seen": "2026-12-26T20:53:40.049298+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
-   "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125017?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
-   "image": null,
-   "published": "2026-12-25T23:46:00-08:00",
-   "first_seen": "2026-12-26T09:47:30.590231+00:00"
   },
   {
    "id": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy",

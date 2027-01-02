@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:45:04.585026+00:00",
+ "updated": "2027-01-02T10:13:45.144137+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -26,11 +26,19 @@
    "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": false,
+   "items": 0,
+   "kept": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+  },
+  {
    "name": "BBC – Science & Environment",
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "ok": true,
    "items": 42,
-   "kept": 3
+   "kept": 2
   },
   {
    "name": "Blätter für deutsche und internationale Politik",
@@ -79,7 +87,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 37,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Grist",
@@ -93,7 +101,7 @@
    "url": "https://insideclimatenews.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "Jacobin",
@@ -155,8 +163,8 @@
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 31,
-   "kept": 11
+   "items": 32,
+   "kept": 13
   },
   {
    "name": "RealClimate",
@@ -184,7 +192,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Severe Weather Europe",
@@ -198,7 +206,7 @@
    "url": "https://www.spiegel.de/thema/klimawandel/index.rss",
    "ok": true,
    "items": 50,
-   "kept": 2
+   "kept": 3
   },
   {
    "name": "Süddeutsche – Wissen",
@@ -206,13 +214,6 @@
    "ok": true,
    "items": 15,
    "kept": 0
-  },
-  {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": true,
-   "items": 10,
-   "kept": 3
   },
   {
    "name": "The Guardian – Climate crisis",
