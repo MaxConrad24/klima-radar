@@ -1,106 +1,115 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T19:25:00+01:00",
-  "lede": "Zum Jahresende liegen die Bilanzen auf dem Tisch: Die Forschungsgruppe World Weather Attribution hat 142 Extremereignisse des Jahres 2026 erfasst und in 19 von 24 genauer untersuchten Fällen einen klaren Fingerabdruck des menschengemachten Klimawandels gefunden. Ihre Botschaft: Das Rekord-El-Niño verstärkt die Lage, erklärt aber die wachsende Wucht der Extreme nicht.\n\nWas das kostet, rechnet Christian Aid vor: Klimakatastrophen haben 2026 Tausende Menschenleben gefordert und Schäden von fast 300 Milliarden Euro angerichtet – während die Ärmsten am wenigsten abgesichert sind. Wie aktuell das bleibt, zeigen die Meldungen der letzten Tage: tödliche Hitze in Bolivien, Überschwemmungen in Paraguay und ein schwerer Nor'easter an der US-Ostküste.\n\nDazu kommen Geschichten, die Klimakrise und politische Ökonomie verbinden: Modemarken, deren Viskose-Lieferketten mit Waldrodung in Indonesien verknüpft sind, ein US-Kohlekraftwerk, das wegen Rechenzentren länger laufen soll, und die Frage, wie sich die festgefahrene Debatte um Klimafinanzierung lösen lässt.",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:40:00+01:00",
+  "lede": "Zum Jahresende fällt die Bilanz für Deutschland deutlich aus: 2026 brachte einen Rekordwert von 41,7 Grad, den trockensten Frühling seit Messbeginn in Bayern, nach RKI-Schätzung rund 16.000 Hitzetote und ein Niedrigwasser, das die Binnenschifffahrt so stark lahmlegte wie nie. Weltweit treibt der stärkste je gemessene El Niño die Temperaturen erneut nach oben. In Kalifornien läutet eine Serie atmosphärischer Flüsse das neue Jahr mit Starkregen und Schnee ein, und nach Einschätzung der WMO werden die Folgen dieses El Niño bis weit ins Jahr 2027 zu spüren sein.\n\nIn der Forschung zeigt eine Nature-Studie, dass Kakteen, eigentlich Spezialisten für Trockenheit, durch schwere Dürren und Erwärmung massenhaft Lebensraum verlieren könnten. Gleichzeitig werden neue Satellitenkarten genauer: Sie unterscheiden Urwald von Plantagen, und das wird wichtig, weil die EU-Entwaldungsverordnung jetzt greift.\n\nPolitisch bleibt das Bild gemischt. Die US-Regierung öffnet ein Schutzgebiet in Minnesota wieder für den Bergbau, Kanadas Premier Carney setzt auf Öl und Gas, und Wirtschaftsministerin Reiche erhält einen Negativpreis. Ein indonesisches Gericht stärkt dagegen Umwelt- und Gemeinschaftsrechte. Zwei Kommentare zum Jahreswechsel blicken auf die Erfolge des Jahres und auf die Gefahr, dass Finanzblasen und Klimarisiken 2027 zusammenkommen.",
   "items": [
     {
-      "title": "Klimawandel – der größere Godzilla",
-      "url": "https://klimareporter.de/erdsystem/klimawandel-der-groessere-godzilla",
-      "source": "Klimareporter° (zu World Weather Attribution)",
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+      "source": "Mongabay (zu einer Studie in Nature)",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Ein Team um Brian Enquist hat für fast 1.000 Kakteenarten erstmals auch schwere Dürreszenarien in Verbreitungsmodelle eingerechnet. Demnach könnte mehr als ein Viertel der Arten bis 2100 mindestens 80 Prozent seines geeigneten Lebensraums verlieren, besonders in Chile, Peru und Nordostbrasilien. Damit würde sich die Zahl der als vom Aussterben bedroht eingestuften Kakteen mehr als verdoppeln.",
+      "why": "Die Studie zeigt, dass selbst an Trockenheit angepasste Pflanzen an die Grenzen ihrer Anpassungsfähigkeit stoßen; sie fließt in neue Bewertungen der Roten Liste ein."
+    },
+    {
+      "title": "Satellites are getting better at telling forests from plantations",
+      "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
+      "source": "Mongabay",
+      "lang": "en",
+      "category": "wissenschaft",
+      "summary": "Google DeepMind, das World Resources Institute und IIASA haben eine globale Karte mit 10 Metern Auflösung vorgelegt. Sie unterscheidet Primärwald, natürlich nachwachsenden Wald, Forste, Plantagen und Baumkulturen und erreicht laut den Entwicklern rund 90 Prozent Genauigkeit. Von 2021 bis 2025 entfielen 38 Prozent des weltweiten Baumverlusts auf Primärwälder; Grenzen hat die Karte etwa bei altem Sekundärwald und bei Agroforst.",
+      "why": "Die Karte nutzt das Stichjahr 2020 der EU-Entwaldungsverordnung und kann deshalb helfen, die Verordnung in der Praxis durchzusetzen."
+    },
+    {
+      "title": "Deutsche Klimabilanz 2026: Ein Jahr der Extreme",
+      "url": "https://taz.de/Deutsche-Klimabilanz-2026/!6241939/",
+      "source": "taz",
       "lang": "de",
-      "category": "wissenschaft",
-      "summary": "Die Jahresbilanz von World Weather Attribution zählt für 2026 insgesamt 142 Extremereignisse; in 19 von 24 detailliert untersuchten Fällen war der Einfluss der Erwärmung nachweisbar. Erstmals analysierte die Gruppe auch marine Hitzewellen; Feuerwetter in Zentralspanien wurde demnach mindestens 20-mal wahrscheinlicher. Zugleich zeigt der Bericht, dass etwa bei den Fluten in Assam Entwaldung und Bauen in Überschwemmungsgebieten entscheidender waren.",
-      "why": "Die wichtigste wissenschaftliche Jahresbilanz zur Rolle des Klimawandels bei Extremwetter – und zur Abgrenzung vom El-Niño-Effekt."
+      "category": "extremwetter",
+      "summary": "Die taz blickt auf ein Jahr mit dem trockensten Frühling in Bayern seit 1881, örtlichen Überschwemmungen und einem neuen deutschen Hitzerekord von 41,7 Grad in der Lausitz. Das Robert Koch-Institut schätzt die Zahl der Hitzetoten auf rund 16.000, so hoch wie in keinem Sommer zuvor. Das Niedrigwasser verursachte laut einem Gutachten Produktionsausfälle von knapp einer Milliarde Euro.",
+      "why": "Der Rückblick zeigt in Zahlen, was die Klimakrise in Deutschland schon heute an Menschenleben und Geld kostet."
     },
     {
-      "title": "Climate change amplified most extreme weather events studied in 2026",
-      "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+      "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+      "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+      "source": "New York Times",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Mehrere atmosphärische Flüsse hintereinander bringen Kalifornien zum Jahreswechsel in wenigen Tagen so viel Regen, wie sonst in einem ganzen Monat fällt, und in der Sierra Nevada starken Schneefall. Hochwasserwarnungen gelten von Nord- bis Südkalifornien. Der Höhepunkt wird für die Silvesternacht bis zum Morgen der Rose Parade erwartet.",
+      "why": "Das Unwetter passt zu dem nassen Muster, das der Rekord-El-Niño für den Südwesten der USA erwarten lässt."
+    },
+    {
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "source": "The Guardian",
+      "lang": "en",
+      "category": "extremwetter",
+      "summary": "Der Guardian berichtet, dass die globalen Temperaturen unter dem Einfluss des stärksten bisher gemessenen El Niño wieder steigen und der Pazifikraum besonders hart getroffen wird. Die WMO erwartet den Höhepunkt um den Jahreswechsel und sehr starke Bedingungen bis mindestens März 2027. Weil El Niño die globale Mitteltemperatur meist mit einigen Monaten Verzögerung beeinflusst, gilt 2027 als Kandidat für ein neues Rekordjahr.",
+      "why": "El Niño ist die wichtigste kurzfristige Ursache für Extremwetter und Temperaturrekorde zu Beginn des Jahres 2027."
+    },
+    {
+      "title": "EU antideforestation law goes into effect — finally",
+      "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
       "source": "Mongabay",
       "lang": "en",
-      "category": "extremwetter",
-      "summary": "Die englischsprachige Zusammenfassung des WWA-Berichts betont die Hitzefolgen: Im Nordsommer erlebten über 44 Prozent der untersuchten Städte Rekord-Hitzestress, rund 50.000 zusätzliche Hitzetote werden genannt. Laut Mitautorin Friederike Otto gehen etwa zwei Drittel davon direkt auf den Klimawandel zurück.",
-      "why": "Macht die menschlichen Kosten der Rekordhitze 2026 greifbar und ergänzt den deutschen Bericht um Opferzahlen."
+      "category": "news",
+      "summary": "Nach mehreren Verschiebungen tritt die EU-Verordnung gegen Entwaldung zum Jahresende in Kraft. Wer Rohstoffe wie Soja, Palmöl, Kakao, Kaffee oder Holz in die EU einführt, muss dann nachweisen, dass dafür nach 2020 kein Wald gerodet wurde. Der Beitrag ordnet den langen politischen Streit um das Gesetz ein.",
+      "why": "Das Gesetz ist eines der wichtigsten Instrumente, mit denen die EU die Entwaldung bekämpft, die ihr eigener Konsum in anderen Ländern verursacht."
     },
     {
-      "title": "Climate disasters killed thousands and inflicted almost €300bn of damage in 2026",
-      "url": "https://www.irishtimes.com/environment/climate-crisis/2026/12/29/climate-disasters-killed-thousands-and-inflicted-almost-300bn-of-damage-in-2026/",
-      "source": "The Irish Times (zu Christian Aid „Counting the Cost 2026“)",
+      "title": "Trump Administration Reinstates Mining Leases Near Boundary Waters Canoe Area",
+      "url": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html",
+      "source": "New York Times",
       "lang": "en",
-      "category": "extremwetter",
-      "summary": "Christian Aid hat versicherte Schäden nach Fluten, Stürmen, Bränden, Hitze und Dürren ausgewertet: Zusammen kommen fast 300 Milliarden Euro zusammen, allein die zehn teuersten Ereignisse verursachten rund 125 Milliarden Euro. Die tödlichste Katastrophe waren die Fluten in Nepal im August mit über 5.000 Toten; Europas Hitzesommer wird mit gut 51.000 vorzeitigen Todesfällen in Verbindung gebracht.",
-      "why": "Zeigt, dass Versicherungsschäden die tatsächlichen Verluste – besonders im globalen Süden – systematisch unterschätzen."
+      "category": "news",
+      "summary": "Die US-Regierung setzt Bergbaupachten nahe dem Schutzgebiet Boundary Waters in Minnesota wieder in Kraft. Das Gebiet besteht aus Seen und Wäldern und gilt als eines der meistbesuchten Wildnisgebiete der USA. Umweltgruppen fürchten, dass Schwermetalle aus Kupfer-Nickel-Minen das Wasser belasten könnten.",
+      "why": "Die Entscheidung gehört zu einer Reihe von Schritten der Trump-Regierung, mit denen Schutzgebiete für Rohstoffabbau geöffnet werden."
     },
     {
-      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-      "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-      "source": "Euronews",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Im Süden Boliviens starben binnen drei Tagen 13 Menschen während einer Hitzewelle mit Temperaturen über 40 Grad, darunter Obdachlose und ältere Menschen; ob die Hitze jeweils direkte Ursache war, wird noch geprüft. In Paraguay mussten wegen des steigenden Río Paraguay Tausende ihre Häuser verlassen. Lateinamerikaweit werden dem El Niño bereits über 200 Tote zugeschrieben.",
-      "why": "Aktuelles Beispiel dafür, wie das Rekord-El-Niño auf eine bereits erhitzte Welt trifft – mit Hitze und Flut zugleich."
-    },
-    {
-      "title": "Several dead as powerful storm hits East Coast with rain and snow",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
-      "source": "NPR",
-      "lang": "en",
-      "category": "extremwetter",
-      "summary": "Ein kräftiger Sturm hat am Montag die US-Ostküste mit Starkregen, Schnee und Orkanböen überzogen; mindestens drei Menschen starben durch umstürzende Bäume. Für rund 60 Millionen Menschen zwischen North Carolina und Maine galten Hochwasserwarnungen, Stromleitungen und Reiseverkehr wurden schwer beeinträchtigt. Das nächste Sturmsystem wurde bereits für Nordkalifornien erwartet.",
-      "why": "Zeigt die Verwundbarkeit der Infrastruktur bei Winterstürmen, die durch wärmere, feuchtere Luft mehr Niederschlag bringen können."
-    },
-    {
-      "title": "Bug splats show large-scale insect decline in the UK",
-      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
-      "source": "Mongabay (zu Buglife / Kent Wildlife Trust „Bugs Matter“)",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Im Bürgerforschungsprojekt Bugs Matter zählen Freiwillige Insekten auf ihren Nummernschildern; die Daten von 25.000 Fahrten zeigen einen Rückgang fliegender Insekten um rund 18 Prozent pro Jahr über sechs Jahre. Am stärksten fiel der Rückgang zuletzt in England und Wales aus. Erstmals beteiligten sich auch Irland und Frankreich.",
-      "why": "Ein weiteres Warnsignal für das Insektensterben, das Klima- und Biodiversitätskrise miteinander verknüpft."
-    },
-    {
-      "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
-      "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
-      "source": "Mongabay (zu Journal of Remote Sensing)",
-      "lang": "en",
-      "category": "wissenschaft",
-      "summary": "Ein Team um die Universität Kopenhagen zählt mit einem Machine-Learning-Modell und frei verfügbaren Sentinel-Satellitendaten Bäume auf nationaler Ebene – ohne teure kommerzielle Bilder. In Ruanda und Tansania kamen rund 5,25 Milliarden Bäume heraus, gut die Hälfte davon außerhalb offiziell als Wald klassifizierter Flächen.",
-      "why": "Günstigere Methoden zur Erfassung von Bäumen stärken Länder des globalen Südens bei CO₂-Bilanzen und Waldschutz."
-    },
-    {
-      "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-      "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+      "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
       "source": "Mongabay",
       "lang": "en",
-      "category": "analyse",
-      "summary": "Eine Mongabay-Recherche verfolgt Viskose aus dem Firmengeflecht des Konzerns RGE bis zu Marken wie H&M, Zara, Primark und Adidas. Lieferanten des Zellstoffproduzenten APRIL verloren in Kalimantan zwischen 2015 und 2024 fast 80.000 Hektar Wald, der Großteil nach 2020. Kritik gibt es auch daran, dass RGE seinen Stichtag für Entwaldung von 2015 auf 2020 verschoben hat.",
-      "why": "Zeigt, wie globale Lieferketten und Konzernstrategien Entwaldung im globalen Süden in den Kleiderschrank des Nordens verlagern."
+      "category": "news",
+      "summary": "Ein indonesisches Gericht hat entschieden, dass Projekte, die die Regierung als „national strategisch“ einstuft, sich nicht über Umweltauflagen und die Rechte betroffener Gemeinschaften hinwegsetzen dürfen. Unter diesem Label wurden bisher Großvorhaben wie Bergbau, Industrieparks und Agrarprojekte beschleunigt genehmigt. Das Urteil könnte die Verhandlungsposition indigener und lokaler Gruppen stärken.",
+      "why": "In einem Land mit Rohstoff-Boom und schneller Entwaldung ist das ein seltener juristischer Erfolg für Umwelt- und Landrechte."
     },
     {
-      "title": "Life Near America’s Deadliest Coal Plant",
-      "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-      "source": "Inside Climate News",
+      "title": "„Dinosaurier des Jahres“: Katherina Reiche schon jetzt ein Fossil",
+      "url": "https://taz.de/Schmaehpreis-fuer-Wirtschaftsministerin/!6241783/",
+      "source": "taz",
+      "lang": "de",
+      "category": "news",
+      "summary": "Der Naturschutzbund NABU vergibt seinen Schmähpreis „Dinosaurier des Jahres“ an Bundeswirtschaftsministerin Katherina Reiche. Kritisiert wird ihre Energie- und Klimapolitik, die nach Ansicht der Umweltschützer fossile Strukturen stützt und die Energiewende bremst. Der Preis bündelt die Kritik von Umweltverbänden an der schwarz-roten Regierung, die 2026 erstmals ihr Klimaziel zu verfehlen droht.",
+      "why": "Der Preis zeigt, wie angespannt das Verhältnis zwischen Umweltbewegung und Wirtschaftsministerium zum Jahresende ist."
+    },
+    {
+      "title": "Year in Review: Carney’s Climate Betrayal",
+      "url": "https://www.desmog.com/2026/12/29/year-in-review-carneys-climate-betrayal/",
+      "source": "DeSmog",
       "lang": "en",
       "category": "analyse",
-      "summary": "Das Kohlekraftwerk Labadie bei St. Louis wird laut Clean Air Task Force für über 300 Todesfälle im Jahr 2024 verantwortlich gemacht; es hat keine Entschwefelungsanlage und ist der größte Schwefeldioxid-Emittent unter den US-Kohlekraftwerken. Wegen des Strombedarfs von Rechenzentren sollen zwei Blöcke nun bis 2042 laufen. Die Reportage zeigt, wie schwarze Kinder in St. Louis überproportional unter Asthma leiden.",
-      "why": "Verbindet KI-Boom, fossile Lock-ins, Deregulierung und Umweltrassismus in einer konkreten Geschichte."
+      "summary": "DeSmog wirft Kanadas Premier Mark Carney vor, sein Klimaprofil mit beschleunigten Öl- und Gasprojekten und neuen Gasmärkten untergraben zu haben, darunter Gas für KI-Rechenzentren. Die Recherche verweist auf fast tägliche Treffen von Lobbyisten der Ölsandindustrie mit der Regierung und auf ein CO₂-Abscheidungsprojekt, dessen erwartete Emissionsminderung um 76 Prozent nach unten korrigiert wurde. Ein Umweltgesetzespaket wird als großer Rückschritt beschrieben.",
+      "why": "Der Fall zeigt, wie Interessen der fossilen Industrie und der Energiehunger der KI-Branche die Klimapolitik einer Regierung prägen können, die mit grünen Versprechen angetreten ist."
     },
     {
-      "title": "\"Wir müssen den Deadlock in der Finanzdebatte auflösen\"",
-      "url": "https://klimareporter.de/finanzen-wirtschaft/wir-muessen-den-deadlock-in-der-finanzdebatte-aufloesen",
+      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "source": "The Guardian (Larry Elliott)",
+      "lang": "en",
+      "category": "analyse",
+      "summary": "Der Wirtschaftskommentator Larry Elliott blickt auf ein riskantes Jahr 2026 zurück und sieht 2027 vor einer Weichenstellung zwischen Boom und Absturz. Er bringt den Investitionsrausch um KI, wachsende Klimarisiken und die Möglichkeit einer neuen globalen Finanzkrise miteinander in Verbindung. Der Text fragt, wie anfällig eine Weltwirtschaft ist, die auf spekulative Erwartungen setzt, während die Schäden durch das Klima zunehmen.",
+      "why": "Die Analyse verbindet Klimakrise und politische Ökonomie und blickt auf die Risiken des neuen Jahres (Meinungsbeitrag)."
+    },
+    {
+      "title": "Nicht alles war schlecht – im Gegenteil",
+      "url": "https://klimareporter.de/deutschland/nicht-alles-war-schlecht-im-gegenteil",
       "source": "Klimareporter°",
       "lang": "de",
       "category": "analyse",
-      "summary": "Anna-Katharina Hornidge, Direktorin des Bonner Instituts IDOS, plädiert dafür, Klimarisiken fest in öffentliche Haushaltsentscheidungen einzubeziehen. Den Umbau von Energie, Verkehr und Ernährung könne öffentliches Geld allein nicht stemmen; staatliches gegen privates Kapital oder Nord gegen Süd auszuspielen, führe aber in die Blockade. Klimaschutz und Armutsbekämpfung seien kein Widerspruch.",
-      "why": "Einordnung der festgefahrenen Klimafinanzierung nach dem gescheiterten COP31 (Interview, Teil 1)."
-    },
-    {
-      "title": "WWF-Artenliste zu Gewinnern und Verlierern 2026: Der Kakapo erholt sich. Für den Aal ist die Lage dramatisch",
-      "url": "https://www.spiegel.de/wissenschaft/natur/wwf-artenliste-zu-gewinnern-und-verlierern-2026-der-kakapo-erholt-sich-fuer-den-aal-ist-die-lage-dramatisch-a-61b8355e-a504-47c6-8a91-faa1bfc3bd19",
-      "source": "Der Spiegel",
-      "lang": "de",
-      "category": "news",
-      "summary": "Der WWF zieht seine jährliche Bilanz zu Gewinnern und Verlierern im Tierreich. Positiv sticht der neuseeländische Kakapo hervor – sein Bestand erholt sich; für den Europäischen Aal sieht die Organisation dagegen eine dramatische Lage.",
-      "why": "Ein Jahresüberblick, der neben Verlusten auch Erfolge des Artenschutzes sichtbar macht."
+      "summary": "Joachim Wille stellt dem gescheiterten Klimagipfel in Antalya und den Temperaturrekorden die Erfolge des Jahres gegenüber. Solarstrom lieferte erstmals mehr als die Atomkraft, Chinas Kohleanteil im Stromsektor fiel unter 50 Prozent, und die Abholzung in Brasilien erreichte einen Tiefstand. Sein Fazit ist, dass Umweltschutz kein Luxus ist und Resignation nicht weiterhilft.",
+      "why": "Der Text ist ein bewusst optimistischer Gegenakzent zu den Jahresbilanzen voller Katastrophen (Meinungsbeitrag)."
     }
   ]
 }
