@@ -1,7 +1,67 @@
 {
- "updated": "2027-01-02T10:13:45.144137+00:00",
- "count": 160,
+ "updated": "2027-01-02T17:23:28.587634+00:00",
+ "count": 161,
  "items": [
+  {
+   "id": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+   "title": "Climate denial thinktank advising Reform UK on environment policy",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+   "source": "The Guardian – Climate crisis",
+   "lang": "en",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry A climate denial thinktank with close ties to the Trump administration is advising Reform UK at the highest level on environmental policies, the Guardian can reveal. Nigel Farage, the Reform leader, …",
+   "image": "https://i.guim.co.uk/img/media/fc224d1dea45db71e9cf7eab8a05a09d0841b44a/817_0_5152_4122/master/5152.jpg?width=140&quality=85&auto=format&fit=max&s=e75737cb774873a56b2b713ce10e39bc",
+   "published": "2027-01-02T16:00:52+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://klimareporter.de/international/klimaschutz-geraet-aufs-abstellgleis",
+   "title": "Klimaschutz gerät aufs Abstellgleis",
+   "url": "https://klimareporter.de/international/klimaschutz-geraet-aufs-abstellgleis",
+   "source": "Klimareporter°",
+   "lang": "de",
+   "category": "news",
+   "tags": [
+    "news"
+   ],
+   "summary": "Hatten die Staaten in den 1980er Jahren Kurs auf eine Weltpolitik der Aufklärung und Vernunft genommen, auf Nord-Süd-Solidarität, gemeinsame Sicherheit und Nachhaltigkeit, ist heute davon nichts mehr zu sehen. Kriege, Gleichgültigkeit und Verantwortungslosigkeit hinterlassen immer tiefere Spuren.",
+   "image": null,
+   "published": "2027-01-02T15:00:00+01:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.youtube.com/shorts/SIF5-GR05qg",
+   "title": "Leave no trace",
+   "url": "https://www.youtube.com/shorts/SIF5-GR05qg",
+   "source": "YouTube – DW Planet A",
+   "lang": "en",
+   "category": "video",
+   "tags": [
+    "video"
+   ],
+   "summary": "Spectacular views, fresh mountain air and ... plastic waste and human feces in mountain springs? India's trekking boom has a dirty side. Here's how hikers are tackling it. #Himalayas #DWEnvironment #wastereuseideas #hiking",
+   "image": "https://i4.ytimg.com/vi/SIF5-GR05qg/hqdefault.jpg",
+   "published": "2027-01-02T14:00:13+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely unknown.",
+   "image": null,
+   "published": "2027-01-02T10:37:19-05:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
   {
    "id": "https://www.spiegel.de/panorama/gesellschaft/klimawandel-vom-spiegel-titelbild-1986-zum-verlorenen-vorsprung-beim-klima-a-742d18ea-b4e4-4ee5-8f31-766e9322e164",
    "title": "Klimawandel: Vom SPIEGEL-Titelbild 1986 zum verlorenen Vorsprung beim Klima",
@@ -29,7 +89,7 @@
    ],
    "summary": "Small solar kits that plug straight into a wall outlet could help cut people’s energy bills, but can have “serious potential hazards,” a safety expert said.",
    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00CLI-PLUG-IN-SOLAR/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
-   "published": "2027-01-02T10:01:19+00:00",
+   "published": "2027-01-02T10:01:20+00:00",
    "first_seen": "2027-01-02T10:13:45.144137+00:00"
   },
   {
@@ -44,7 +104,7 @@
    ],
    "summary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-india-darjeeling-01-mqcp/30int-india-darjeeling-01-mqcp-mediumSquareAt3X.jpg",
-   "published": "2027-01-02T10:00:39+00:00",
+   "published": "2027-01-02T10:00:40+00:00",
    "first_seen": "2027-01-02T10:13:45.144137+00:00"
   },
   {
@@ -61,6 +121,21 @@
    "image": null,
    "published": "2027-01-02T10:00:00+00:00",
    "first_seen": "2027-01-02T10:13:45.144137+00:00"
+  },
+  {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+   "title": "A 4.1-billion-year-old meteorite reveals a time when Mars was more like Earth",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+   "source": "ScienceDaily – Climate",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "A rare 4.1-billion-year-old meteorite offers an unprecedented window into a warmer, wetter, and potentially habitable Mars. Its unusual chemical signatures reveal evidence of ancient water activity, providing valuable clues about when and where life might once have emerged on the Red Planet.",
+   "image": null,
+   "published": "2027-01-02T09:41:40-05:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
   },
   {
    "id": "https://klimareporter.de/gesellschaft/neue-faktenlage-beim-klima",
@@ -139,7 +214,7 @@
   },
   {
    "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC – Science & Environment",
    "lang": "en",
@@ -1142,19 +1217,19 @@
    "first_seen": "2026-12-30T18:26:13.093773+00:00"
   },
   {
-   "id": "https://klimareporter.de/verkehr/deutsche-automobilkonzerne-ohne-idee-fuer-die-zukunft",
-   "title": "Deutsche Automobilkonzerne ohne Idee für die Zukunft",
-   "url": "https://klimareporter.de/verkehr/deutsche-automobilkonzerne-ohne-idee-fuer-die-zukunft",
+   "id": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
+   "title": "Mit guten Nachrichten Kraft sammeln für kommende Auseinandersetzungen",
+   "url": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
    "source": "Klimareporter°",
    "lang": "de",
    "category": "news",
    "tags": [
     "news"
    ],
-   "summary": "Volkswagen und Co fällt nichts mehr ein – außer weitermachen und sparen. Selbstkritik an der verfehlten Produktplanung findet ebenso wenig statt wie ein Aufbruch zu neuen Nutzungsformen. Die Autokonzerne werden weiter schrumpfen.",
+   "summary": "Die ernüchternde Klimaschutz-Bilanz von 2026 erzählt nur einen Teil der Geschichte. Das Jahr hat auch gezeigt, wie viel sich trotz politischer Widerstände bewegen lässt. Eine kurzsichtige Wirtschaftsministerin wurde gestoppt, Erneuerbare boomen weltweit, und Bürgerenergie funktioniert.",
    "image": null,
-   "published": "2026-12-30T15:30:10+01:00",
-   "first_seen": "2026-12-30T18:26:13.093773+00:00"
+   "published": "2026-12-30T15:40:55+01:00",
+   "first_seen": "2026-12-30T10:36:36.424042+00:00"
   },
   {
    "id": "https://www.youtube.com/shorts/4wpEJAvWs28",
@@ -1280,19 +1355,19 @@
    "first_seen": "2026-12-30T10:36:36.424042+00:00"
   },
   {
-   "id": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
-   "title": "Mit guten Nachrichten Kraft sammeln für kommende Auseinandersetzungen",
-   "url": "https://klimareporter.de/strom/mit-guten-nachrichten-kraft-sammeln-fuer-kommende-auseinandersetzungen",
+   "id": "https://klimareporter.de/verkehr/deutsche-automobilkonzerne-ohne-idee-fuer-die-zukunft",
+   "title": "Deutsche Automobilkonzerne ohne Idee für die Zukunft",
+   "url": "https://klimareporter.de/verkehr/deutsche-automobilkonzerne-ohne-idee-fuer-die-zukunft",
    "source": "Klimareporter°",
    "lang": "de",
    "category": "news",
    "tags": [
     "news"
    ],
-   "summary": "Die ernüchternde Klimaschutz-Bilanz von 2026 erzählt nur einen Teil der Geschichte. Das Jahr hat auch gezeigt, wie viel sich trotz politischer Widerstände bewegen lässt. Eine kurzsichtige Wirtschaftsministerin wurde gestoppt, Erneuerbare boomen weltweit, und Bürgerenergie funktioniert.",
+   "summary": "Volkswagen und Co fällt nichts mehr ein – außer weitermachen und sparen. Selbstkritik an der verfehlten Produktplanung findet ebenso wenig statt wie ein Aufbruch zu neuen Nutzungsformen. Die Autokonzerne werden weiter schrumpfen.",
    "image": null,
-   "published": "2026-12-30T09:40:55+01:00",
-   "first_seen": "2026-12-30T10:36:36.424042+00:00"
+   "published": "2026-12-30T09:30:10+01:00",
+   "first_seen": "2026-12-30T18:26:13.093773+00:00"
   },
   {
    "id": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning",
@@ -1523,6 +1598,231 @@
    "first_seen": "2026-12-30T10:36:36.424042+00:00"
   },
   {
+   "id": "https://www.nature.com/articles/s43247-026-04106-6",
+   "title": "Climate warming amplifies coastal hypoxia response to extreme river discharge",
+   "url": "https://www.nature.com/articles/s43247-026-04106-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-79797-8",
+   "title": "Observationally-constrained CMIP6 projections of a snow-free Northern Hemisphere",
+   "url": "https://www.nature.com/articles/s41467-026-79797-8",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-80370-6",
+   "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+   "url": "https://www.nature.com/articles/s41467-026-80370-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04018-5",
+   "title": "North Atlantic chlorophyll blooms modulate European hydroclimate and terrestrial productivity",
+   "url": "https://www.nature.com/articles/s43247-026-04018-5",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04136-0",
+   "title": "Assessing the potential and cost of enhanced rock weathering in China",
+   "url": "https://www.nature.com/articles/s43247-026-04136-0",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-80562-0",
+   "title": "Rising heat under climate change undermines progress in reducing child mortality",
+   "url": "https://www.nature.com/articles/s41467-026-80562-0",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s41467-026-79475-9",
+   "title": "Diminished subsurface oxygen maximum linked to rapid decline of the North Pacific Central Mode Water",
+   "url": "https://www.nature.com/articles/s41467-026-79475-9",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04238-9",
+   "title": "Storyline attribution of fire weather during the 2025 Mediterranean summer",
+   "url": "https://www.nature.com/articles/s43247-026-04238-9",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04156-w",
+   "title": "Loss of snow persistence during late season drives snow-season shortening in Northeast China under global warming",
+   "url": "https://www.nature.com/articles/s43247-026-04156-w",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-03872-7",
+   "title": "Arctic climate tipping points under delayed CO2 emissions mitigation",
+   "url": "https://www.nature.com/articles/s43247-026-03872-7",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04132-4",
+   "title": "Global ice loss drives source-independent amplification of sea-level rise at Pacific and Indian Ocean Small Island Developing States",
+   "url": "https://www.nature.com/articles/s43247-026-04132-4",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04114-6",
+   "title": "Seasonal predictability of spring solar resources and wind-solar variability across the United States",
+   "url": "https://www.nature.com/articles/s43247-026-04114-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04265-6",
+   "title": "The effects of global climate change on forest carbon sequestration potential in vegetation",
+   "url": "https://www.nature.com/articles/s43247-026-04265-6",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04185-5",
+   "title": "Inter-hemispheric contrast in the sensitivity of polar amplification to sea-ice coverage conditions",
+   "url": "https://www.nature.com/articles/s43247-026-04185-5",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
+   "id": "https://www.nature.com/articles/s43247-026-04296-z",
+   "title": "A three-dimensional circulation pathway reinforces successive winter–spring quasi-biweekly oscillations over the Northwest Pacific",
+   "url": "https://www.nature.com/articles/s43247-026-04296-z",
+   "source": "Nature – Climate change",
+   "lang": "en",
+   "category": "wissenschaft",
+   "tags": [
+    "wissenschaft"
+   ],
+   "summary": "",
+   "image": null,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2027-01-02T17:23:28.587634+00:00"
+  },
+  {
    "id": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds",
    "title": "EPA Rollback of Biden-Era Methane Rules Could Cause 8,350 Deaths, Analysis Finds",
    "url": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds/",
@@ -1644,21 +1944,6 @@
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
   },
   {
-   "id": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods",
-   "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
-   "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have lived for decades in La Florida, also known as the Fishermen’s …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656-768x512.jpg",
-   "published": "2026-12-29T16:44:17+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
    "id": "https://www.youtube.com/shorts/hf-vZBIVpyM",
    "title": "The most expensive spice is struggling",
    "url": "https://www.youtube.com/shorts/hf-vZBIVpyM",
@@ -1672,221 +1957,6 @@
    "summary": "Saffron has long been a high-end spice. It takes thousands of flowers and painstaking work to harvest. But now it could become even more of a luxury. Here's why. #Saffron #Iran #Drought #DWEcoPersia",
    "image": "https://i1.ytimg.com/vi/hf-vZBIVpyM/hqdefault.jpg",
    "published": "2026-12-29T16:00:28+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of Highway 1 carved through the remote coastal cliffs of Big Sur between Los Angeles …",
-   "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&quality=85&auto=format&fit=max&s=009de0eb58085d0844ee02512d68674c",
-   "published": "2026-12-29T16:00:04+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine",
-   "title": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
-   "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "MINGOMBA, Zambia — Kasumbalesa, a town on Zambia’s border with the Democratic Republic of Congo, is one of Africa’s busiest and most economically strategic crossing points. A few hundred meters from the town’s bustling market, William Lloyd has built a life growing crops on fertile farmland spanning 8 hectares (20 …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29120225/IMG_0957-768x512.jpeg",
-   "published": "2026-12-29T15:15:12+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://klimareporter.de/erdsystem/der-schutz-durch-natuerliche-infrastruktur-wird-in-deutschland-uebersehen",
-   "title": "\"Der Schutz durch natürliche Infrastruktur wird in Deutschland übersehen\"",
-   "url": "https://klimareporter.de/erdsystem/der-schutz-durch-natuerliche-infrastruktur-wird-in-deutschland-uebersehen",
-   "source": "Klimareporter°",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "\"Graue\" wie \"grüne\" Infrastruktur dienen gleichrangig der Grundversorgung und Daseinsvorsorge der Bevölkerung, betont Anna-Katharina Hornidge , Mitautorin des WBGU-Gutachtens \"Umwelt prägt Sicherheit\". Dieses plädiert dafür, dem Erhalt der natürlichen Infrastruktur ein überragendes öffentliches Interesse zuzubilligen. …",
-   "image": null,
-   "published": "2026-12-29T14:43:03+01:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear",
-   "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
-   "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29003324/98_EUDR_04_beige-768x512.jpg",
-   "published": "2026-12-29T14:27:34+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-   "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-   "source": "New York Times – Climate",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-   "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
-   "published": "2026-12-29T13:35:23+00:00",
-   "first_seen": "2026-12-29T10:48:24.044385+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost",
-   "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
-   "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "There may be just a few dozen fishing cats left in Cambodia, according to a study recently published in the journal Oryx. Researchers carried out camera trap surveys out across three sites in Cambodia between 2021 to 2023. Combining their results with data collected during earlier surveys, they estimated a countrywide …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/28123848/fishing-cat-singapore-zoo-768x512.jpg",
-   "published": "2026-12-29T13:08:51+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671",
-   "title": "Schäden durch Extremwetter 2026: Klimabedingte Katastrophen kosten über 136 Milliarden Dollar",
-   "url": "https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671/",
-   "source": "taz – Öko",
-   "lang": "de",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Extremwetter verursachte 2026 wieder Schäden in Milliardenhöhe. Doch die direkten Kosten zeigen nur einen Bruchteil der Folgen der Klimakrise. mehr...",
-   "image": "https://taz.de/picture/8951204/948/sturm.jpeg",
-   "published": "2026-12-29T12:09:00+01:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities",
-   "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
-   "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing …",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1-768x512.jpg",
-   "published": "2026-12-29T12:06:25+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026",
-   "title": "Stunning photos from a hot, flooded, and fiery 2026",
-   "url": "https://yaleclimateconnections.org/2026/12/stunning-photos-from-a-hot-flooded-and-fiery-2026/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "A visual look at a climate-changed year.",
-   "image": null,
-   "published": "2026-12-29T12:00:00+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://yaleclimateconnections.org/2026/12/how-superhero-mangroves-protect-coastlines-from-flooding",
-   "title": "How ‘superhero’ mangroves protect coastlines from flooding",
-   "url": "https://yaleclimateconnections.org/2026/12/how-superhero-mangroves-protect-coastlines-from-flooding/",
-   "source": "Yale Climate Connections",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "Thickets of mangroves break up strong waves as they hit the coast, limiting damaging and deadly floods.",
-   "image": null,
-   "published": "2026-12-29T11:59:00+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-   "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than …",
-   "image": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=140&quality=85&auto=format&fit=max&s=95a63d6cce224f8d3c7dc91b22add87d",
-   "published": "2026-12-29T11:00:51+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
-   "title": "The secret world of whales: how science is revealing the truth about these extraordinary creatures",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/songs-midwifery-chat-technology-understanding-whales-cetaceans-conservation",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Sentient mammals with an age-old culture, 21st-century technology has shown how whales feel grief, share songs and work together A “super-group” of humpback whales, sperm whales helping a mother give birth and beluga whales that click, whistle and squeal. New technology – drones and hydrophones, electronic tagging and …",
-   "image": "https://i.guim.co.uk/img/media/c28bc263d5e2a4396f34e767a3a781da88a349c9/1199_0_6738_5390/master/6738.jpg?width=140&quality=85&auto=format&fit=max&s=8b3854e127613a4f31f5c7406845e745",
-   "published": "2026-12-29T11:00:51+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife",
-   "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
-   "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
-   "source": "Mongabay",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news",
-    "extremwetter"
-   ],
-   "summary": "BARRANCO ALTO, Brazil — During the worst years of flooding here, ranchers rush to load crops into their boats and lead livestock to higher ground. The floodwaters have been known to reach over a meter high, or more than 3 feet, in the worst years, washing into homes, swallowing up roads, and leaving cattle trying […]",
-   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-768x512.jpg",
-   "published": "2026-12-29T10:58:53+00:00",
-   "first_seen": "2026-12-29T18:48:10.134022+00:00"
-  },
-  {
-   "id": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-   "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-   "source": "The Guardian – Climate crisis",
-   "lang": "en",
-   "category": "news",
-   "tags": [
-    "news"
-   ],
-   "summary": "Michael Shanks says government is ‘facing a line in the sand’ over whether to allow drilling in North Sea oilfield The government is determined to break Britain’s reliance on volatile fossil fuel markets “once and for all”, an energy minister has said, ahead of a policy-defining decision on the Rosebank oilfield. In …",
-   "image": "https://i.guim.co.uk/img/media/b64c3fe1aefbebe79aeb4eb915b234fbdc01f2ad/628_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e33d7a13dea2af8489b892b6113e2386",
-   "published": "2026-12-29T10:45:23+00:00",
    "first_seen": "2026-12-29T18:48:10.134022+00:00"
   },
   {
@@ -1938,13 +2008,13 @@
    "id": "https://www.nature.com/articles/s41558-026-02803-w",
    "title": "Distinct types of urban area require separate sets of climate solutions",
    "url": "https://www.nature.com/articles/s41558-026-02803-w",
-   "source": "Nature – Climate change",
+   "source": "Nature Climate Change",
    "lang": "en",
    "category": "wissenschaft",
    "tags": [
     "wissenschaft"
    ],
-   "summary": "",
+   "summary": "Nature Climate Change, Published online: 29 December 2026; doi:10.1038/s41558-026-02803-w An empirical framework for evidence-based learning links a typology that groups more than 11,000 urban areas globally with more than 100,000 scientific case studies. The results indicate that distinct climate actions (from …",
    "image": null,
    "published": "2026-12-29T00:00:00+00:00",
    "first_seen": "2027-01-01T18:50:44.101027+00:00"
@@ -2146,21 +2216,6 @@
    "image": "https://i3.ytimg.com/vi/2fuN-no2PO0/hqdefault.jpg",
    "published": "2026-12-26T10:00:09+00:00",
    "first_seen": "2026-12-26T16:50:51.628584+00:00"
-  },
-  {
-   "id": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
-   "title": "Distribution of the Basal Conditions at Lake Vostok, Antarctica, From Radar Statistical Reflectometry",
-   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126516?af=R",
-   "source": "Geophysical Research Letters",
-   "lang": "en",
-   "category": "wissenschaft",
-   "tags": [
-    "wissenschaft"
-   ],
-   "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
-   "image": null,
-   "published": "2026-12-26T04:26:38-08:00",
-   "first_seen": "2026-12-27T10:07:31.360839+00:00"
   },
   {
    "id": "https://truthout.org/articles/inaction-on-carbon-emissions-is-tantamount-to-accepting-mass-death-as-policy",
@@ -2387,51 +2442,6 @@
    "image": "https://i2.ytimg.com/vi/ioPA4UKqyJU/hqdefault.jpg",
    "published": "2026-12-20T14:00:28+00:00",
    "first_seen": "2026-12-20T16:06:58.589573+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
-   "title": "Is AI Killing YouTube?",
-   "url": "https://www.youtube.com/watch?v=e5B3in2Pzxk",
-   "source": "YouTube – Our Changing Climate",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "Support the channel on Patreon: https://www.patreon.com/OurChangingClimate Today, I explore the ramifications of AI and generative video and image AI on YouTube channels. For channels like mine in the faceless educational space, AI slop has run rampant and seems to be pushing down views and crowding out my videos and …",
-   "image": "https://i2.ytimg.com/vi/e5B3in2Pzxk/hqdefault.jpg",
-   "published": "2026-12-19T17:15:59+00:00",
-   "first_seen": "2026-12-19T20:15:32.315270+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/x-NUHThItGM",
-   "title": "Cars vs. Bikes: True costs",
-   "url": "https://www.youtube.com/shorts/x-NUHThItGM",
-   "source": "YouTube – DW Planet A",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "When it comes to transport, the cost of car driving is much higher than cycling. That's thanks to infrastructure, construction and maintenance costs. #mobility #cycling #transport #carculture #DWenvironment",
-   "image": "https://i1.ytimg.com/vi/x-NUHThItGM/hqdefault.jpg",
-   "published": "2026-12-19T14:00:34+00:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
-  },
-  {
-   "id": "https://www.youtube.com/shorts/usBO6IbNl2g",
-   "title": "How trains accidentally created climate change...",
-   "url": "https://www.youtube.com/shorts/usBO6IbNl2g",
-   "source": "YouTube – Simon Clark",
-   "lang": "en",
-   "category": "video",
-   "tags": [
-    "video"
-   ],
-   "summary": "I like trains.",
-   "image": "https://i2.ytimg.com/vi/usBO6IbNl2g/hqdefault.jpg",
-   "published": "2026-12-19T12:30:35+00:00",
-   "first_seen": "2026-12-19T15:53:20.495736+00:00"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:13:45.144137+00:00",
+ "updated": "2027-01-02T17:23:28.587634+00:00",
  "sources": [
   {
    "name": "Climate Home News",
@@ -16,22 +16,6 @@
    "items": 0,
    "kept": 0,
    "error": "ParseError: not well-formed (invalid token): line 8, column 45"
-  },
-  {
-   "name": "Nature",
-   "url": "https://www.nature.com/nature.rss",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 303: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nSee Other"
-  },
-  {
-   "name": "The Ecologist",
-   "url": "https://theecologist.org/whats_new/feed",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "name": "BBC – Science & Environment",
@@ -87,7 +71,7 @@
    "url": "https://agupubs.onlinelibrary.wiley.com/feed/19448007/most-recent",
    "ok": true,
    "items": 37,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Grist",
@@ -146,6 +130,13 @@
    "kept": 0
   },
   {
+   "name": "Nature",
+   "url": "https://www.nature.com/nature.rss",
+   "ok": true,
+   "items": 75,
+   "kept": 0
+  },
+  {
    "name": "Nature Climate Change",
    "url": "https://www.nature.com/nclimate.rss",
    "ok": true,
@@ -157,14 +148,14 @@
    "url": "https://www.nature.com/subjects/climate-change.rss",
    "ok": true,
    "items": 30,
-   "kept": 2
+   "kept": 15
   },
   {
    "name": "New York Times – Climate",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
    "ok": true,
-   "items": 32,
-   "kept": 13
+   "items": 31,
+   "kept": 12
   },
   {
    "name": "RealClimate",
@@ -192,7 +183,7 @@
    "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
    "ok": true,
    "items": 60,
-   "kept": 1
+   "kept": 3
   },
   {
    "name": "Severe Weather Europe",
@@ -216,11 +207,18 @@
    "kept": 0
   },
   {
+   "name": "The Ecologist",
+   "url": "https://theecologist.org/whats_new/feed",
+   "ok": true,
+   "items": 10,
+   "kept": 3
+  },
+  {
    "name": "The Guardian – Climate crisis",
    "url": "https://www.theguardian.com/environment/climate-crisis/rss",
    "ok": true,
    "items": 13,
-   "kept": 10
+   "kept": 9
   },
   {
    "name": "Truthout",
@@ -234,7 +232,7 @@
    "url": "https://yaleclimateconnections.org/feed/",
    "ok": true,
    "items": 10,
-   "kept": 6
+   "kept": 4
   },
   {
    "name": "YouTube – Andrewism",
@@ -276,7 +274,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNXvxXpDJXp-mZu3pFMzYHQ",
    "ok": true,
    "items": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "YouTube – Quarks",
@@ -297,7 +295,7 @@
    "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRRr_xrOm66qaigIbwFLvbQ",
    "ok": true,
    "items": 15,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "YouTube – Terra X Lesch & Co",
@@ -318,7 +316,7 @@
    "url": "https://taz.de/Oeko/!p4610;rss/",
    "ok": true,
    "items": 50,
-   "kept": 4
+   "kept": 3
   }
  ]
 }
